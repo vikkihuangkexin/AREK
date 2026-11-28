@@ -1,0 +1,11 @@
+level	comparison	type	status	n	n_case	n_ref	double_arm	units_tested	q020	q020_up	q020_down	reason
+genus	ALD_vs_HEALTH	within-study (FE)	estimable	125	58	67	PRJEB6337;PRJNA690835	84	45	24	21	
+genus	POP_vs_HEALTH	within-study (FE)	estimable	87	20	67	PRJEB36820	73	6	3	3	
+genus	AUD_vs_HEALTH	within-study (FE)	not_estimable									group AUD absent from the example data
+genus	ALD_vs_POP	direct	not_estimable									no study contains both groups (direct comparison not estimable)
+genus	ALD_vs_POP	indirect via HEALTH	estimable					70	27	14	13	
+family	ALD_vs_HEALTH	within-study (FE)	estimable	125	58	67	PRJEB6337;PRJNA690835	51	25	15	10	
+family	POP_vs_HEALTH	within-study (FE)	estimable	87	20	67	PRJEB36820	53	21	10	11	
+family	AUD_vs_HEALTH	within-study (FE)	not_estimable									group AUD absent from the example data
+family	ALD_vs_POP	direct	not_estimable									no study contains both groups (direct comparison not estimable)
+family	ALD_vs_POP	indirect via HEALTH	estimable					47	23	13	10	

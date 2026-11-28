@@ -1,0 +1,387 @@
+{
+  "generated_utc": "2026-11-08T02:52:54.087710+00:00",
+  "status": "FROZEN_SERVER_SIDE_UPDATED_20261115",
+  "note": "Server-side lock for the 4603 reprocessing. B01 (PRJNA575744, PRJNA690835, PRJDB4064, PRJNA634528) is processed on this server with the same routes (user 2026-11-09), not by Biomni; PMC12255058 is external_asv_table_only.",
+  "code": {
+    "reprocess_4603/aggregate_run_exclusion.py": "dda50a41d1accbc6cb8f77b097a1521cece9bdcee39d469859ade6e9d2a6c0aa",
+    "reprocess_4603/audit_16s_local.py": "901e14443d56bfa86bfe2ec8ba61da57919ddb4a18e293828f618c8d8d11efce",
+    "reprocess_4603/audit_prjeb18041_colorspace.py": "6b9419237f98ffbf2ef5100cb82eb902a6a721f7370cf8704f87dca697743ed0",
+    "reprocess_4603/b01/b01_download.py": "8401927470641aae739155a312173b0472c9545cef91172f728b5d27401f09ed",
+    "reprocess_4603/b01/b01_picrust2_one.py": "96cc1b9d64c4ab6d67cf8a1f285f0a9a1147b7fba18b927275c45692111ae6ba",
+    "reprocess_4603/b01/b01_pipeline.py": "d0b9e9dcc38b40103b2b07f72a39ada569eb7d5543ec1fe4d51581c9e4f28f63",
+    "reprocess_4603/b01/b01_pipeline_v2.py": "943981d53f1ac71c86416bbe641deeef0c366b7fa8658f21304693c82ef60149",
+    "reprocess_4603/b01/b01_region_assign.py": "119806e4a4bcd25dffdf8d22cce1b49d7b34c243057f1352d544b5c162065b74",
+    "reprocess_4603/b01/b01_resume_634528.py": "56bc6fd869fb4272222d5723bfd6a4d3d79ce764b16ddac3e4d8f4e5d58fc827",
+    "reprocess_4603/b01/b01_status.py": "c7ffd48de2928b4d66e09ce9ec0e645637e9d8c44161ac6fa332b83eabb0f848",
+    "reprocess_4603/b01/pmc12255058_external.py": "23d2cab756eb3c35cbc8d6130ae91fc33af3bf3c7bca725d1e5e1a46a0f2c50a",
+    "reprocess_4603/bracken_readlen/apply_new_bracken.py": "184d6f4b9bb8b44fd1e430ebfd1a12f4a0c76b39d53cd06a69d66a37647cf5d4",
+    "reprocess_4603/bracken_readlen/measure_clean_median.py": "2cc74f9c2b720f371dc9bb5b9af766a735ab271b9bff9150a45635d9b70454c7",
+    "reprocess_4603/bracken_readlen/recompute_bracken.py": "3b63f57fe12f26db3d1f18833d04ec66ecc3a1d34d83333acc011b35f2995f03",
+    "reprocess_4603/build_group_labels.py": "5fc3c0018a6a20b937f33a3dc0dfe808326344abcddd51b9ed97caa0a935bde2",
+    "reprocess_4603/compare_old_new.py": "cf52d8677569935cbafb703884d42081839a5096bf05e4bd87e97892343f1b81",
+    "reprocess_4603/fetch_biosample_attributes.py": "73c2a7490c9133994f3e96fa81f301f6451879028cfe354321471d092f3a8405",
+    "reprocess_4603/fetch_ena_run_metadata.py": "4c4ba8d873b973b57b4163211f1f081cfe809af964a5f4fb5ea34d5be88440a4",
+    "reprocess_4603/fetch_label_review_attributes.py": "92ef3b76a3585fb86b2dfdbee77c08e23cc063da2708ab58ce6518aeebd8cf47",
+    "reprocess_4603/fix_PRJNA529415_by_body.py": "9fb218e947f6c38256d72aecf6acda469e38baf4d171deb0b01ad9698c361193",
+    "reprocess_4603/humann_pilot.py": "12a0694d8dc26f1c4cf23b0ea4346fa59e64d3e6fcb93eec8ffb6a99e2866aac",
+    "reprocess_4603/humann_throughput_estimate.py": "bfa61b6a278182e5a45d334b4e161b4d83631b0f35938fbab0357cb6b6bdcc66",
+    "reprocess_4603/lock_after_pilot.sh": "dddbbcbc32429d566a546840405b0d897bc4d9e8951f334568b1ddfdaedea231",
+    "reprocess_4603/mark_preliminary_results.py": "145e8eb0a693a629eaef012a0502cc1224733a749c1c1c8c67bbf7203a01d778",
+    "reprocess_4603/memguard.py": "fdc2e9990de91d7faec455f7d7655e5121490e195394a19caa00abd152b7af30",
+    "reprocess_4603/memguard_20261115.py": "81165e9577fc69eefe74b230de153433b3e8ac74b40f955d77f70496fa1b90b8",
+    "reprocess_4603/memguard_20261115_v3.py": "d77cabd9b5097f423d2a858e8ae6dd476704ef737a3c200adb951f5a271eb6d0",
+    "reprocess_4603/merge/cohort_merge.py": "130b7b59c1a7180cb0cf8451e2292e5bb8e18ceed82d86cc7afcaf20913fe89d",
+    "reprocess_4603/merge/metaphlan_harmonize_names.py": "7c9d023d5f099ca75f10d1e9e334ddfc2aa512706768e7c7a8cefee2ddb864dc",
+    "reprocess_4603/merge/metaphlan_merge.py": "f50af9c7b0992aa4b64f0596b442cc8c4f2c178edecc2c9a79870eb5fe501d49",
+    "reprocess_4603/merge/validate_cohort_merge.py": "fc45dc60bf0ef7c52020cd163d436d9f9310f31b939e6fe7ed9a3b72877feb3f",
+    "reprocess_4603/merge_prep/build_cohort_metadata_final.py": "298a5dc5424303fc31e7c69280cf5f89a48c59c8e412650195aecc4381e0d5a2",
+    "reprocess_4603/merge_prep/build_genus_crosswalk.py": "ed1cd11dbade6e11d9ffceb655b772a5ffe3df809fb65893391fd2d960b6f17b",
+    "reprocess_4603/merge_prep/build_merge_inputs.py": "bd10a1d53e71095840ff7ebb306136bed5f55b70da3c5f329757f8880b072588",
+    "reprocess_4603/merge_prep/sample_sizes_final.py": "a941d7ed5a3982cff9c66d35a2c9195466a867a01ca7e902db2b2ecdedb50877",
+    "reprocess_4603/merge_prep/update_protocol_lock.py": "98d9460541c5e1bb5fd6175f8ba67521921c9e15a65b7fe9746a3ca37a7e3eb0",
+    "reprocess_4603/monitor.py": "cf44ecdf2dc39eb6adf33c061901b6c3c5e41432d2e8278c8d60c35ffdc80cff",
+    "reprocess_4603/oneoff_ERR3957690_mixed_as_single.sh": "dc3329e52f4e630c1dfeb7ec8c4889a12afebeee0ac2e5f10c7b2ff4e2661b32",
+    "reprocess_4603/oneoff_ERR3957690_mixed_as_single.v2.sh": "3c7779c9e3d44e2fe47d120dd29d2aebcd073d35ca17787b983afafe6b405b5c",
+    "reprocess_4603/oneoff_ERR3957690_mixed_as_single.v3.sh": "452f92bd58cddf1631ea2c434394bd2a1e32b11f20c9df718a5b3611b08d6032",
+    "reprocess_4603/oneoff_constant_quality.sh": "a035c40a0d17276b880ec386e702b21578f5946ee905736f3416aa1d8c597a0c",
+    "reprocess_4603/oneoff_constant_quality_prepare.py": "5ea8718664108672f2b9f466da6c73ae8bdbda22a8c044f75758c7794e8fb20c",
+    "reprocess_4603/oneoff_specimen_qc_flags.py": "07b28738b9d5e1b5208e33222ef86e531421cd3c33f2b9bec6b5fd9e4c1674c9",
+    "reprocess_4603/orchestrator.py": "cf350a36eeb186cb41f72d10a986c6b7d3d655e1b0a18ab7c2a90b42239cdc82",
+    "reprocess_4603/picrust2_split_pathways.py": "7dba686a8fcbbf353c217c5a0d8cb5ef6c07d044057174e5c39a377174be6b2e",
+    "reprocess_4603/picrust2_v5_v6_compare.py": "28c6c1e37a94bb511c4b6f11a089ce77f8c2cef969cf3a0b49c15f67d6dc0d89",
+    "reprocess_4603/picrust2_v6.py": "40729db9dd4331a6a848b6a305a10e2ee50c13aad4444b817622bbb55c6ac9ee",
+    "reprocess_4603/picrust2_v6_estimate.py": "3cfa9e909cf38fc96958adeeba1890f7c343d0d53bff59d4ac7eca1af5543595",
+    "reprocess_4603/platform_run_exclusion.py": "59f92b545480e9ef487607a8fe3af37021776a907b0a5f464cfade8dbb8cac3b",
+    "reprocess_4603/prjeb18041_analysis.py": "16c9a7cf8765c0ace960658fd8a81ad2d6acf10285505b47e3a00734fa089810",
+    "reprocess_4603/prjeb18041_external.py": "1f8b84d6208cc828d8be096102da3a5bb6f56dae189c55d099b2912599622969",
+    "reprocess_4603/prjna659632_inventory.py": "8430c42786248d5e8065815bc5200838a68234b0df2a4b4c7bff385a05ac52fa",
+    "reprocess_4603/review_health_labels.py": "a93795d75dfa3a89123713afb09c7e9d71618964a272145b82f1fb8bbcaa76dd",
+    "reprocess_4603/review_labels_part2.py": "5f8b9d93060912a7617587a42b156f4810b616a96421f0ed5015802b1c0b298e",
+    "reprocess_4603/review_labels_part3.py": "5aa06c08eb4f1e99f32bfe34c29e51207d5975791fe7a0d99ca11f17c21b3203",
+    "reprocess_4603/run_monitor.sh": "0f918fdb8c97f561e6b820da044944884e8c454c6f502db17a5ae97af6b2e141",
+    "reprocess_4603/run_scheduler.sh": "507b99b5456dd55f5394ac28768290785d5b984db88d169f7e742eb5a4dca6a0",
+    "reprocess_4603/scan_constant_quality.py": "71e364cce8c0ef80b1558a21532eebe957866d15b71b727218cf7e33d0ab3a23",
+    "reprocess_4603/setup_humann_env.20261107.sh": "0d3cc4467ee954d01b48e7592cbc6d5e3238b619512a757352bf9386db521a7b",
+    "reprocess_4603/setup_humann_env.20261108.sh": "da3fa891e30305ffd5834d141146869141dd842d4be4a569a2330d7ac947179d",
+    "reprocess_4603/setup_humann_env.sh": "60e80a873b1d2cc66a018004425a1e0a522341f540c9acee79bf13fade091e9f",
+    "reprocess_4603/short_read_flags.py": "8b4435ece7948453c63402c801d0aecd28df9e899955c4fbeb32456019ddfb07",
+    "reprocess_4603/shotgun_run_worker.sh": "f235b64ff04688ae371421dc557d6d9f5e78b565b25dfe6a43ef45845a7fbd78",
+    "reprocess_4603/stages/_common.py": "bf6d3d17f32616e8fc45336b615ff576431e3f30498f786c34cdc46e98b456fd",
+    "reprocess_4603/stages/functional_analysis.py": "c1f820e8854d5d5e24a4a1b91df823e1160d6ebde45e83b3b0e322eab8ba01b4",
+    "reprocess_4603/stages/humann.py": "3772593524e9f24ee801168a08bcabc101b78f7a9181f4ce021743c6a0466f2a",
+    "reprocess_4603/stages/humann_merge.py": "f59dd2871811a2767266df45a62266697d3778650ca6c306d6635290f4c1300e",
+    "reprocess_4603/stages/humann_merge_lib.py": "fc5950e1134a15e51a0ae6f63ae09c2290b1a4e13fa810947449851498f6bad0",
+    "reprocess_4603/stages/humann_subsample.py": "350a5c6ddb1c7b86d16c155bd25ed4627d4df823ab6476f931803ad71cd2186b",
+    "reprocess_4603/stages/identity_review.py": "a171efeeeafa255b1a08f02abf228ab0e6626ae353362dcc24c600023c667114",
+    "reprocess_4603/stages/picrust2.py": "2f71f75d585ee2a5346be2966ab0209d3d18ed9a7138d01ae4d4b66ff2a037f4",
+    "reprocess_4603/stages/s16_reprocess.py": "a26b9f705e17f0642f5962087f8943e74343e94c847c674639e98f4b0ca933eb",
+    "reprocess_4603/stages/specimen_aggregate.py": "2ab469fc08fb7be6b5bd39d11d4bea627a51be88826ecbd3d6a06b5c311330e6",
+    "reprocess_4603/stages/study_analysis.py": "6e5b915f4b248f2f81983799438fdb915ea33e5f12c5080be6e5c03e377af79b",
+    "reprocess_4603/stages/study_merge.py": "2902a3935928b095aea7f8ce53146b28fb1093f56bdf64330429cc42eaf5e94f",
+    "reprocess_4603/standard_checklist.py": "d6780cf6d0f40ef3cdf90cced72fb659ae93a1dd65fc93d0aa6c6b30e2ce35a1",
+    "reprocess_4603/v6_16s/analyze_orientation_867698.py": "1dddd45b1277c21c8c2bcc8c8bc3e662457e962366023ecb19c430bbcf5a6b0f",
+    "reprocess_4603/v6_16s/compare_v5_v6.py": "3f145da4fa597e1947a1e0045f8ed2928a35e5cfb844593ba0ec53f8af0086b6",
+    "reprocess_4603/v6_16s/run_v6_16s.py": "9ce8673486b9a1c4065db9534f615a78d1520834eb76f96c6c6dc774a3d34c39",
+    "reprocess_4603/v6_16s/run_v6_all.sh": "a311f4c2970b329aff2f8e06a09f30beb20d950944f14e29201d9f91fb3a175a",
+    "reprocess_4603/v6_16s/run_v6_reruns_20261108.sh": "6f4d464f0c3fe6cdb429740c88e688053c0eb1cbb9f2ca9e3352090bcc7b514b",
+    "reprocess_4603/v6_16s/v6_study_params.json": "6f8eaf42199db02457d6fbc9a8a33158ba42bb8e1fa27a6167f042b9a0907aaf",
+    "reprocess_4603/verify_humann_outputs.py": "790a435fd58c0c88e9b12803bbf6df7395b518375560f0c506697eb6b85ce827",
+    "reprocess_4603/vista/compare_humann_outputs.py": "f294a1743d04f83be74d4e79bdd689c464a23b707848ffcc297aac736f5b7783",
+    "reprocess_4603/vista/consistency_evidence.py": "04a762845a21f12de35c93e62044d479b3a370e6f661cb6623bd2a6611d0b8cc",
+    "reprocess_4603/vista/humann_batch.sbatch": "4c1cf8627a45905d5fafa514a6832b7037086226d1d1f98360ed28668e5e0431",
+    "reprocess_4603/vista/humann_batch_v2.sbatch": "6dc35d59610c92811004d0959ca0809f012a7a3881086de997e9b9fcf5aba542",
+    "reprocess_4603/vista/make_batch.py": "d9eab48e04c37b775e125af2307e171d639b00b4c8ef2096e9cb1743946fb373",
+    "reprocess_4603/vista/run_server_bt254_pilot.sh": "b52c0e21fbdd2802c36de8c9c7bd1bd6deffad736c756111e727cdf030b06400",
+    "reprocess_4603/vista/run_server_second_control.sh": "24462d1b36491c0276bfc63356eb1d42f8a3080a769cdf1c495170105f393e62",
+    "reprocess_4603/vista/sens_compare.py": "67323400678f1830cd1ec4cf18796c71965d1fbc87e24b2d2c6fcde1e704b174",
+    "reprocess_4603/vista/sens_full_depth.py": "37d5caedb10d97e3a5e44d44e524a672f1f7e0ca738552f9f3064efe34948b81",
+    "reprocess_4603/vista/three_way_compare.py": "57a4baf97ba319caae28f85ff24a76f23e687bc96879ed05471b5c8c7562e83a",
+    "reprocess_4603/vista/vista_env_setup.sbatch": "1fd400b756a0da203e8bd49dfed6a6d7d78fc04b346f68ed1802d768c51a8c02",
+    "reprocess_4603/vista/vista_job_helper.py": "f966e746339f81e4fbafdd644cedb110c0d8f63546dd10e7bc8b64b682a4c703",
+    "reprocess_4603/vista/vista_manager.py": "dac1ada1be4eedade4ad5eb80ec070754eab9def02f7c53df4b5687c316710c9",
+    "reprocess_4603/write_protocol_lock.py": "8eff4baf705b5006ce142977ee445f0dab13ea4c2423b501ee18079b4fd42ac1",
+    "analysis/03A_run_picrust2_functional_16s_with_links.py": "4937f2a8afcc12f128259a37d354562f164b5cbfe6012eab4c9845694d4560c6",
+    "reprocess_4603/vista/vssh": "457b75aa4099cea6cb8123d6fe30f8f72a6bec3edf09de6e82d99d6ff2cda53d"
+  },
+  "legacy_code": {
+    "run_qiime2_mate_aware_vsearch_prjna_v5.sh": "af22db1ab866a2b57414fbe2e0649f16ccef12205f1bff027f5d84557f9bfa7c",
+    "run_PRJNA613834_metagenome_taxonomy_v2.sh": "e69003201622b836068bfcbcefe7cbfdc2cd3fc6de572977086589656f123ccf",
+    "analysis/02_run_taxonomy_analysis_from_standardized.py": "2f78e2654b9dc23a54790ac5371b7e59724fd1b55b16ea3a5fb6b4b2a2e48a6c",
+    "analysis/02B_pairwise_metadata_interaction_regression.py": "5da6be3744952b15a54dda8d563f9a9b116a6f998d074afef35a94cb1258b05e",
+    "analysis/03A_run_picrust2_functional_16s_with_links.py": "213ef7c3aa5b5ea775c60eb174ec487e441a9b5f4fe4c5adf4788664944a1e2d",
+    "analysis/analysis_manifest.json": "5f8b550d1319748309c74352eaef2a77adf388d40fc5ab970511bd69f3d2d5fe",
+    "analysis/special_dataset_sample_group_map.csv": "d2a103e837b68f40e1722488b80ad21dae7e91f67092f1e3f6b0f34dc30e38cd"
+  },
+  "software": {
+    "fastp": "fastp 1.3.3",
+    "bowtie2": "${CONDA_ROOT}/envs/alcohol/bin/bowtie2-align-s version 2.5.5",
+    "samtools": "samtools 1.23",
+    "kraken2": "Kraken version 2.1.2",
+    "bracken": "Bracken v3.0.1",
+    "qiime2": "QIIME 2 release: 2024.10",
+    "vsearch": "vsearch v2.31.0_linux_x86_64, 503.5GB RAM, 96 cores",
+    "picrust2": "PICRUSt2 2.6.3",
+    "humann": "humann v3.9",
+    "metaphlan": "MetaPhlAn version 4.1.1 (11 Mar 2024)",
+    "sra_tools": "fasterq-dump : 3.2.1",
+    "humann_bowtie2_production": "bowtie2 2.5.4 (TACC Vista aarch64, bioconda; HUMAnN/MetaPhlAn production, all specimens)",
+    "humann_bowtie2_early_server_pilot_only": "bowtie2 2.2.3 (binary bundled in bioconda humann-3.9-py312hdfd78af_0 overwriting the bowtie2 package in env humann39; conda list showed 2.5.4). Used only in the early server runs of PRJNA1172418__SAMN44272032 (pilot) and __SAMN44272035; both re-run on Vista; Vista results are final."
+  },
+  "databases": {
+    "kraken2_standard_8gb_20221209": {
+      "hash.k2d": {
+        "path": "${DB_ROOT}/hash.k2d",
+        "bytes": 8000000032,
+        "mtime": "2022-12-05T18:44:22+00:00"
+      },
+      "opts.k2d_sha256": "5016e1aa7c936f878434e2c5ef074de31b07e2a050409535ed709d5b76398883",
+      "taxo.k2d_sha256": "fbfd6fa9234469f24f6e500c95d9e5a74e3c3c86a493ca5ae22ea667afbd1f1b"
+    },
+    "host_bowtie2_hg38": {
+      "hg38.1.bt2": {
+        "path": "${ALCOHOL_ROOT}/database/human_bowtie2/hg38/hg38.1.bt2",
+        "bytes": 1020663364,
+        "mtime": "2026-06-29T16:07:11.833621+00:00"
+      },
+      "hg38.2.bt2": {
+        "path": "${ALCOHOL_ROOT}/database/human_bowtie2/hg38/hg38.2.bt2",
+        "bytes": 762328952,
+        "mtime": "2026-06-29T16:07:11.517595+00:00"
+      },
+      "hg38.3.bt2": {
+        "path": "${ALCOHOL_ROOT}/database/human_bowtie2/hg38/hg38.3.bt2",
+        "bytes": 15065,
+        "mtime": "2026-06-29T15:40:56.683497+00:00"
+      },
+      "hg38.4.bt2": {
+        "path": "${ALCOHOL_ROOT}/database/human_bowtie2/hg38/hg38.4.bt2",
+        "bytes": 762328946,
+        "mtime": "2026-06-29T15:40:56.683497+00:00"
+      },
+      "hg38.rev.1.bt2": {
+        "path": "${ALCOHOL_ROOT}/database/human_bowtie2/hg38/hg38.rev.1.bt2",
+        "bytes": 1020663364,
+        "mtime": "2026-06-29T16:31:29.093602+00:00"
+      },
+      "hg38.rev.2.bt2": {
+        "path": "${ALCOHOL_ROOT}/database/human_bowtie2/hg38/hg38.rev.2.bt2",
+        "bytes": 762328952,
+        "mtime": "2026-06-29T16:31:28.716572+00:00"
+      }
+    },
+    "silva_138_99_nb_classifier": {
+      "sha256": "c08a1aa4d56b449b511f7215543a43249ae9c54b57491428a7e5548a62613616",
+      "path": "${ALCOHOL_ROOT}/silva/silva-138-99-nb-classifier.qza",
+      "bytes": 218245868,
+      "mtime": "2024-06-24T21:21:16+00:00"
+    },
+    "humann": {
+      "root": "${ALCOHOL_ROOT}/database/humann",
+      "metaphlan_index_used": "mpa_vJun23_CHOCOPhlAnSGB_202307",
+      "metaphlan_index_selection": "explicit --index in stages/humann.py (mpa_latest would resolve to mpa_vJan26_CHOCOPhlAnSGB_202605, rejected by HUMAnN 3.9)",
+      "metaphlan_files": {
+        "mpa_vJun23_CHOCOPhlAnSGB_202307.1.bt2l": {
+          "path": "${ALCOHOL_ROOT}/database/humann/metaphlan/mpa_vJun23_CHOCOPhlAnSGB_202307.1.bt2l",
+          "bytes": 4389008193,
+          "mtime": "2023-08-03T11:44:02+00:00"
+        },
+        "mpa_vJun23_CHOCOPhlAnSGB_202307.2.bt2l": {
+          "path": "${ALCOHOL_ROOT}/database/humann/metaphlan/mpa_vJun23_CHOCOPhlAnSGB_202307.2.bt2l",
+          "bytes": 5634079508,
+          "mtime": "2023-08-03T11:44:01+00:00"
+        },
+        "mpa_vJun23_CHOCOPhlAnSGB_202307.3.bt2l": {
+          "path": "${ALCOHOL_ROOT}/database/humann/metaphlan/mpa_vJun23_CHOCOPhlAnSGB_202307.3.bt2l",
+          "bytes": 126529023,
+          "mtime": "2023-08-03T08:49:41+00:00"
+        },
+        "mpa_vJun23_CHOCOPhlAnSGB_202307.4.bt2l": {
+          "path": "${ALCOHOL_ROOT}/database/humann/metaphlan/mpa_vJun23_CHOCOPhlAnSGB_202307.4.bt2l",
+          "bytes": 2817039751,
+          "mtime": "2023-08-03T08:49:40+00:00"
+        },
+        "mpa_vJun23_CHOCOPhlAnSGB_202307.pkl": {
+          "path": "${ALCOHOL_ROOT}/database/humann/metaphlan/mpa_vJun23_CHOCOPhlAnSGB_202307.pkl",
+          "bytes": 98290559,
+          "mtime": "2023-11-27T11:13:19+00:00"
+        },
+        "mpa_vJun23_CHOCOPhlAnSGB_202307.rev.1.bt2l": {
+          "path": "${ALCOHOL_ROOT}/database/humann/metaphlan/mpa_vJun23_CHOCOPhlAnSGB_202307.rev.1.bt2l",
+          "bytes": 4389008193,
+          "mtime": "2023-08-03T14:28:21+00:00"
+        },
+        "mpa_vJun23_CHOCOPhlAnSGB_202307.rev.2.bt2l": {
+          "path": "${ALCOHOL_ROOT}/database/humann/metaphlan/mpa_vJun23_CHOCOPhlAnSGB_202307.rev.2.bt2l",
+          "bytes": 5634079508,
+          "mtime": "2023-08-03T14:28:21+00:00"
+        },
+        "mpa_vJun23_CHOCOPhlAnSGB_202307_VINFO.csv": {
+          "path": "${ALCOHOL_ROOT}/database/humann/metaphlan/mpa_vJun23_CHOCOPhlAnSGB_202307_VINFO.csv",
+          "bytes": 44092,
+          "mtime": "2023-11-27T11:12:04+00:00"
+        },
+        "mpa_vJun23_CHOCOPhlAnSGB_202307_VSG.fna": {
+          "path": "${ALCOHOL_ROOT}/database/humann/metaphlan/mpa_vJun23_CHOCOPhlAnSGB_202307_VSG.fna",
+          "bytes": 881484571,
+          "mtime": "2026-11-07T03:14:55.947996+00:00"
+        }
+      },
+      "metaphlan_pkl_sha256": "eb909d7ca62930723e5d8ad247e1b6ce02a8471053fc23a25aec3602c97b1841",
+      "metaphlan_other_index_present_unused": [
+        "mpa_vJan26_CHOCOPhlAnSGB_202605"
+      ],
+      "chocophlan": {
+        "version": "full_chocophlan.v201901_v31",
+        "n_files": 12773,
+        "bytes": 16497929304,
+        "all_names_contain_version": true
+      },
+      "uniref": {
+        "uniref90_201901b_full.dmnd": {
+          "path": "${ALCOHOL_ROOT}/database/humann/uniref/uniref90_201901b_full.dmnd",
+          "bytes": 36332007356,
+          "mtime": "2021-03-19T23:12:46+00:00"
+        }
+      },
+      "utility_mapping": {
+        "version": "full_mapping_v201901b",
+        "files": {
+          "map_ec_name.txt.gz": 75265,
+          "map_eggnog_name.txt.gz": 856272,
+          "map_eggnog_uniref50.txt.gz": 12674516,
+          "map_eggnog_uniref90.txt.gz": 35291460,
+          "map_go_name.txt.gz": 503383,
+          "map_go_uniref50.txt.gz": 86147850,
+          "map_go_uniref90.txt.gz": 336458774,
+          "map_ko_name.txt.gz": 287182,
+          "map_ko_uniref50.txt.gz": 3875384,
+          "map_ko_uniref90.txt.gz": 17547123,
+          "map_level4ec_uniref50.txt.gz": 4382396,
+          "map_level4ec_uniref90.txt.gz": 27591865,
+          "map_pfam_name.txt.gz": 219469,
+          "map_pfam_uniref50.txt.gz": 67615567,
+          "map_pfam_uniref90.txt.gz": 241667989,
+          "map_uniref50_name.txt.bz2": 76952418,
+          "map_uniref50_uniref90.txt.gz": 454807863,
+          "map_uniref90_name.txt.bz2": 328238608,
+          "uniref50-tol-lca.dat.bz2": 308851128,
+          "uniref90-tol-lca.dat.bz2": 746734168
+        }
+      },
+      "completion_flags": {
+        "chocophlan.done": "2026-11-07T03:38:50+00:00",
+        "metaphlan.done": "2026-11-06T23:50:46+00:00",
+        "metaphlan_mpa_vJun23_CHOCOPhlAnSGB_202307.done": "2026-11-07T03:15:38+00:00",
+        "uniref.done": "2026-11-07T04:17:21+00:00",
+        "utility_mapping.done": "2026-11-07T04:24:00+00:00"
+      },
+      "humann_config_pins": [
+        "metaphlan_v4_db_version=\"vJun23\"",
+        "metaphlan_v3_db_matching_uniref=\"v201901_v31\"",
+        "matching_uniref=\"201901b\""
+      ],
+      "setup_script": "Scripts/reprocess_4603/setup_humann_env.20261108.sh"
+    }
+  },
+  "routes": {
+    "16S": {
+      "route": "QIIME2 import -> (vsearch merge-pairs if paired and median merge rate >= 0.5, else R1 single-end) -> vsearch dereplicate -> de novo OTU clustering 97% -> uchime-denovo -> SILVA 138-99 naive Bayes",
+      "feature_type": "OTU97 (not ASV)",
+      "primer_trimming": "none in historical route (no cutadapt step)",
+      "quality_filter": "none beyond QIIME2 import; MIN_MEDIAN_LEN=100",
+      "functional": "PICRUSt2 2.6.3 full pipeline --stratified; input rule roster_subset_then_total_ge10_v20261108 (roster runs only, then drop features with total count < 10; zero-read runs dropped and listed; Functional/external_tools/picrust2_input_filtered/FILTER_REPORT.json); v6 rerun done 2026-11-16 (16 datasets incl. PRJNA867698_fwd; Analysis_v3/01_results/<dataset>_16Sv6/Functional/external_tools/picrust2_out; Scripts/reprocess_4603/picrust2_v6.py; v5 outputs unchanged = sensitivity; v5-v6 comparison audit/picrust2_v6_20261115); every conda activate of picrust2 is followed by export PYTHONNOUSERSITE=1 (2026-11-13, ~/.local numpy/pandas conflict; equivalence audit audit/picrust2_nousersite_equivalence_20261113)",
+      "exceptions": {
+        "PRJNA634528": "Ion Torrent multi-region; regions split by read start (b01_region_assign.py); region_used V4 primary, V3 then V6-7 when V4 < 5,000 QC reads (V4 42, V3 2); PICRUSt2 for V4 and V3; regions never clustered together",
+        "PRJNA378267": "old export was DADA2 forward ASV -> re-run with OTU97 route",
+        "PRJNA698746": "old merge-pairs output 1-49 reads/sample -> re-run (merge-rate rule)",
+        "PRJNA575744": "Ion Torrent multi-region, same rule (V4 145/145)",
+        "PRJNA867698": "option a (user 2026-11-15): forward and reverse runs cover different V3-V4 sub-regions (overlap 91-116 bp; audit/v6_16s/orientation_867698). 30 reverse runs: v6 dataset PRJNA867698; 11 forward runs: separate v6 dataset PRJNA867698_fwd (+ reads only, truncation 260, own clustering); combined by sample at genus level; PICRUSt2 run separately per subset, KO/EC/pathway tables combined by sample; metadata column 16S_subregion (V3V4_fwd / V3V4_rev) for sensitivity exclusion"
+      },
+      "main_route_for_merge": "v6 (user 2026-11-15): Scripts/reprocess_4603/v6_16s/run_v6_16s.py \u2014 primer trimming (cutadapt 4.9), maxEE 1, fixed truncation per study (v6_study_params.json), vsearch --orient (+ orientation; reverse runs reverse-complemented), OTU97, SILVA 138-99; v5 (route above) kept as sensitivity analysis"
+    },
+    "shotgun": {
+      "route": "NCBI SRA ODP object (spots == ENA read_count, or paired 2 x spots == ENA read_count; SRA base_count must equal ENA base_count when listed and is mandatory for the 2x rule) or ENA FASTQ (md5) when absent from SRA ODP, or local FASTQ -> fastp (detect_adapter_for_pe, length_required 50) -> bowtie2 --very-sensitive hg38 (keep both-unmapped pairs / unmapped SE) -> Kraken2 standard-8GB-20221209 -> Bracken t=10 at S,G,F,O,C,P (read length = available k-mer distribution nearest to the post-fastp median read length; user 2026-11-15)",
+      "multi_run_rule": "identical read+base counts = duplicate upload (one kept); same BioSample or same subject alias differing only by _RunN = technical runs (Bracken estimates summed); otherwise blocked",
+      "retention": "host-depleted QC reads kept for HUMAnN; fastp-only reads, host BAM and raw downloads removed after verification",
+      "functional": "HUMAnN 3.9 per specimen on concatenated host-depleted reads, subsampled to 10M reads (5M pairs; seqtk seed 4603), on TACC Vista with bowtie2 2.5.4 and DIAMOND 2.0.15; bowtie2 2.2.3 only in the early server pilot runs (see software)",
+      "exceptions": {
+        "PRJEB18041": "ABI SOLiD colour-space (99/99 runs verified) -> blocked; no conversion"
+      },
+      "bracken_read_length_rule": "nearest available distribution (50/75/100/150/200/250/300) to the post-fastp median read length; audit/bracken_readlen_20261115",
+      "humann": "HUMAnN 3.9 (MetaPhlAn 4.1.1, mpa_vJun23_CHOCOPhlAnSGB_202307, ChocoPhlAn v201901_v31, UniRef90 201901b) on TACC Vista (vista/humann_batch_v2.sbatch, bowtie2 2.5.4) on host-depleted reads subsampled to 10,000,000 reads (seqtk, seed 4603; fewer reads kept unchanged); merge per specimen renorm then join (stages/humann_merge_lib.py, 2026-11-15)"
+    }
+  },
+  "inputs": {
+    "SHA256SUMS.tsv": "57678d7445b56adc287de6a33512f97fdd7fe2f48851c902a111b605840b2847",
+    "current_4603_processing_plan.tsv": "2bc707e967b8381f291378f0a20de01645c8b3a7afc2bcd5823b10641946101f",
+    "current_run_manifest.tsv": "92aca875bd0390e637252a67961b82da865db61d6e1f7968d7face369f8791c8",
+    "historical_functional_status.tsv": "45bacb40d5e76552921db0ca52b998fa5d70f646fa8e718b2edcdd6b366bf0e5",
+    "queue_summary.tsv": "8ce89b2911302d864025e71ebe5265e270e8338d7d615df3bcb843b21a8a2a2d",
+    "run_mapping_missing_30.tsv": "3a80a29ee8ed6597541279075e7ff960d8ba7f3cf541e64df55eb016ee948a12",
+    "study_processing_plan.tsv": "57fff1d1b87c1192a16bf7f3cee0132d341af66b3d6ccaf90c38350ce2aae8f8",
+    "B01_external_16S_249.tsv": "843685ced802adcacce107278129007c6c2efecd94dea9a58b65164f2f17819e",
+    "S01_local_16S_audit_1390.tsv": "b2f01c12aba4511b161fbd00d5b7745fc3e7b5e8216d15426d6e9ff78e35706d",
+    "S02_local_shotgun_audit_231.tsv": "72e748f59b11f27dcf6edc3665b468272c656cb5e0d51131fb7a2a2eb18ebbda",
+    "S03_identity_review_64.tsv": "0fb1b77a28facd4a93f49b67142d8d153fe4e8be6df48a1830a401c5480dd75a",
+    "S04_external_shotgun_2669.tsv": "f160788f13271bf2abe0cf44f19bb28de2294d8225b0ee1b51ceb6aa16db8f63"
+  },
+  "parameters": {
+    "slots": {
+      "shotgun_run": 10,
+      "specimen_aggregate": 4,
+      "humann": 4,
+      "study_merge": 1,
+      "picrust2": 1,
+      "s16_reprocess": 1,
+      "study_analysis": 1,
+      "audit": 1,
+      "identity_review": 1,
+      "humann_merge": 1,
+      "functional_analysis": 1
+    },
+    "threads": {
+      "shotgun_run": 8,
+      "humann": 16,
+      "picrust2": 8
+    },
+    "min_free_tb_for_new_download": 2.0,
+    "max_attempts": 3,
+    "poll_seconds": 15,
+    "max_load_per_core": 0.9,
+    "gates": {
+      "humann": [
+        "${ALCOHOL_ROOT}/database/humann/_flags/metaphlan.done",
+        "${ALCOHOL_ROOT}/database/humann/_flags/metaphlan_mpa_vJun23_CHOCOPhlAnSGB_202307.done",
+        "${ALCOHOL_ROOT}/database/humann/_flags/chocophlan.done",
+        "${ALCOHOL_ROOT}/database/humann/_flags/uniref.done",
+        "${ALCOHOL_ROOT}/database/humann/_flags/utility_mapping.done"
+      ]
+    },
+    "inflight_reads_budget_tb": 2.0,
+    "nonhuman_bytes_per_base": 0.6
+  },
+  "bowtie2_correction_note_20261108": "Corrected by user decision 2026-11-08: production bowtie2 = 2.5.4; 2.2.3 only in early server pilot. Code hashes in this lock are not regenerated by this note.",
+  "updated_utc": "2026-11-16T16:16:10.252586+00:00",
+  "runtime_safeguards_20261115": {
+    "PYTHONNOUSERSITE": "exported after every conda activate in pipeline scripts",
+    "memguard": "memguard_20261115_v3.py: pause at MemAvailable < 60 GB; scheduler tasks paused > 30 min terminated to mem_hold and re-queued at > 160 GB"
+  },
+  "changes_20261115": {
+    "code_added": [
+      "reprocess_4603/merge/metaphlan_harmonize_names.py"
+    ],
+    "code_changed": [
+      "reprocess_4603/merge/validate_cohort_merge.py"
+    ],
+    "code_removed_from_lock": [],
+    "descriptions_corrected": [
+      "status",
+      "note",
+      "routes.16S.main_route_for_merge",
+      "routes.16S.functional",
+      "routes.16S.exceptions",
+      "routes.shotgun.bracken_read_length_rule",
+      "routes.shotgun.humann"
+    ]
+  }
+}

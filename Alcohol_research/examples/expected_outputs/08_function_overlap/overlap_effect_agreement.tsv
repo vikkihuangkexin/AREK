@@ -1,0 +1,13 @@
+comparison	kind	subset	n	spearman	spearman_p	sign_agreement
+A_all	main	all common	250	0.0301861	0.634787	0.512
+A_all	main	significant on either side	170	-0.0389008	0.614505	0.488235
+A_all	main	significant on both sides	12	-0.0595447	0.854155	0.5
+A_all	main	significant in query	160	-0.020979	0.792309	0.4875
+B_ALD	main	all common	250	0.468713	4.66008e-15	0.736
+B_ALD	main	significant on either side	171	0.504995	1.87562e-12	0.748538
+B_ALD	main	significant on both sides	44	0.77461	6.84054e-10	1
+B_ALD	main	significant in query	160	0.517676	2.38594e-12	0.76875
+X2b	exploratory	all common	245	-0.474528	3.66992e-15	0.244898
+X2b	exploratory	significant on either side	174	-0.49173	5.56921e-12	0.229885
+X2b	exploratory	significant on both sides	69	-0.22875	0.0586802	0.057971
+X2b	exploratory	significant in query	88	-0.151399	0.159108	0.170455

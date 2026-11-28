@@ -1,0 +1,3 @@
+stratum	distance	permanova_R2	permanova_F	permanova_p	permanova_df_case	permanova_df_resid	permanova_n	permanova_permutations	dispersion_F	dispersion_p	dispersion_mean_dist_case	dispersion_mean_dist_ref
+gut_shotgun	Bray-Curtis	0.0143378	1.58389	0.148	1	77	80	999	7.65056	0.009	0.462419	0.412329
+gut_shotgun	Aitchison	0.0282459	3.07104	0.001	1	77	80	999	5.99184	0.042	16.0685	14.6412

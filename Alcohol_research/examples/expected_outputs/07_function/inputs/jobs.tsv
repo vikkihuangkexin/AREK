@@ -1,0 +1,6 @@
+job	alias_of	line	comparison	n	n_case	n_ref	studies	features	crossval	formula
+PICRUSt2_ALL		PICRUSt2	ALL	65	38	27	1	296	True	~ Case
+PICRUSt2_ALD_vs_HEALTH	PICRUSt2_ALL	PICRUSt2	ALD_vs_HEALTH	65	38	27	1	296	False	~ Case
+HUMAnN_ALL		HUMAnN	ALL	80	40	40	2	303	True	~ Case + Study
+HUMAnN_ALD_vs_HEALTH		HUMAnN	ALD_vs_HEALTH	60	20	40	2	304	False	~ Case + Study
+HUMAnN_POP_vs_HEALTH		HUMAnN	POP_vs_HEALTH	60	20	40	2	300	False	~ Case + Study

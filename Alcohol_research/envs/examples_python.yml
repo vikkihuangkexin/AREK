@@ -1,0 +1,9 @@
+# Minimal environment for the examples and tests (Python part). Versions used to generate examples/expected_outputs.
+name: alcohol-examples
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - numpy=1.26.4
+  - pandas=2.2.3
+  - scipy=1.15.2
+  - matplotlib=3.10.0

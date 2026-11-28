@@ -1,0 +1,39 @@
+analysis	comparison	stratum	n_case	n_reference	units_case	units_reference	studies	double_arm_studies
+main (per stratum)	ALD_vs_health	gut_16S	68	77	68	77	5	PRJNA525701;PRJNA690835
+main (per stratum)	ALD_vs_health	gut_shotgun	241	2079	241	2027	12	PRJEB6337
+main (per stratum)	ALD_vs_health	oral_16S	0	161	0	161	2	
+main (per stratum)	AUD_or_ALD_vs_health	gut_16S	331	77	208	77	7	PRJDB4064;PRJNA525701;PRJNA690835;PRJNA867698
+main (per stratum)	AUD_or_ALD_vs_health	gut_shotgun	308	2079	308	2027	13	PRJEB6337
+main (per stratum)	AUD_or_ALD_vs_health	oral_16S	0	161	0	161	2	
+main (per stratum)	AUD_vs_health	gut_16S	263	77	140	77	7	PRJDB4064;PRJNA525701;PRJNA867698
+main (per stratum)	AUD_vs_health	gut_shotgun	67	2079	67	2027	10	
+main (per stratum)	AUD_vs_health	oral_16S	0	161	0	161	2	
+main (per stratum)	alcohol_vs_health	gut_16S	352	77	229	77	8	PRJDB4064;PRJNA525701;PRJNA690835;PRJNA867698
+main (per stratum)	alcohol_vs_health	gut_shotgun	560	2079	560	2027	13	PRJEB36820;PRJEB6337;PRJEB9576;PRJNA531203
+main (per stratum)	alcohol_vs_health	oral_16S	438	161	438	161	2	PRJNA434300;PRJNA434312
+main (per stratum)	cirrhosis_vs_fatty_liver_ALD	gut_16S	18	21	18	21	2	PRJNA690835
+main (per stratum)	cirrhosis_vs_fatty_liver_ALD	gut_shotgun	34	0	34	0	1	
+disease groups (post-hoc)	AUD_vs_HEALTH	gut_16S	263	77	140	77	7	PRJDB4064;PRJNA525701;PRJNA867698
+disease groups (post-hoc)	AUD_vs_HEALTH	gut_shotgun	67	2079	67	2027	10	
+disease groups (post-hoc)	AUD_vs_HEALTH	gut_merged	330	2156	207	2104	17	PRJDB4064;PRJNA525701;PRJNA867698
+disease groups (post-hoc)	AUD_vs_HEALTH	oral_16S	0	161	0	161	2	
+disease groups (post-hoc)	ALD_vs_HEALTH	gut_16S	68	77	68	77	5	PRJNA525701;PRJNA690835
+disease groups (post-hoc)	ALD_vs_HEALTH	gut_shotgun	241	2079	241	2027	12	PRJEB6337
+disease groups (post-hoc)	ALD_vs_HEALTH	gut_merged	309	2156	309	2104	17	PRJEB6337;PRJNA525701;PRJNA690835
+disease groups (post-hoc)	ALD_vs_HEALTH	oral_16S	0	161	0	161	2	
+disease groups (post-hoc)	POP_vs_HEALTH	gut_16S	0	77	0	77	5	
+disease groups (post-hoc)	POP_vs_HEALTH	gut_shotgun	252	2079	252	2027	10	PRJEB36820;PRJEB9576;PRJNA531203
+disease groups (post-hoc)	POP_vs_HEALTH	gut_merged	252	2156	252	2104	15	PRJEB36820;PRJEB9576;PRJNA531203
+disease groups (post-hoc)	POP_vs_HEALTH	oral_16S	438	161	438	161	2	PRJNA434300;PRJNA434312
+disease groups (post-hoc)	ALD_vs_AUD	gut_16S	68	263	68	140	6	PRJNA525701
+disease groups (post-hoc)	ALD_vs_AUD	gut_shotgun	241	67	241	67	5	
+disease groups (post-hoc)	ALD_vs_AUD	gut_merged	309	330	309	207	11	PRJNA525701
+disease groups (post-hoc)	ALD_vs_AUD	oral_16S	0	0	0	0	0	
+disease groups (post-hoc)	AUD_vs_POP	gut_16S	263	0	140	0	5	
+disease groups (post-hoc)	AUD_vs_POP	gut_shotgun	67	252	67	252	4	PRJNA613834
+disease groups (post-hoc)	AUD_vs_POP	gut_merged	330	252	207	252	9	PRJNA613834
+disease groups (post-hoc)	AUD_vs_POP	oral_16S	0	438	0	438	2	
+disease groups (post-hoc)	ALD_vs_POP	gut_16S	68	0	68	0	2	
+disease groups (post-hoc)	ALD_vs_POP	gut_shotgun	241	252	241	252	8	
+disease groups (post-hoc)	ALD_vs_POP	gut_merged	309	252	309	252	10	
+disease groups (post-hoc)	ALD_vs_POP	oral_16S	0	438	0	438	2	

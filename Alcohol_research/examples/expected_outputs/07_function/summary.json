@@ -1,0 +1,59 @@
+{
+  "HUMAnN_ALD_vs_HEALTH": {
+    "features": 304,
+    "formula": "~ Case + Study",
+    "n": 60,
+    "q005": 35,
+    "q020": 59,
+    "q020_higher": 10,
+    "q020_lower": 49
+  },
+  "HUMAnN_ALL": {
+    "features": 303,
+    "fgsea_categories_padj020": [
+      "amino acid degradation / fermentation",
+      "cofactor / vitamin biosynthesis",
+      "nucleotide metabolism"
+    ],
+    "formula": "~ Case + Study",
+    "n": 80,
+    "q005": 5,
+    "q020": 25,
+    "q020_higher": 9,
+    "q020_lower": 16
+  },
+  "HUMAnN_POP_vs_HEALTH": {
+    "features": 300,
+    "formula": "~ Case + Study",
+    "n": 60,
+    "q005": 63,
+    "q020": 95,
+    "q020_higher": 73,
+    "q020_lower": 22
+  },
+  "PICRUSt2_ALD_vs_HEALTH": {
+    "features": 296,
+    "formula": "~ Case",
+    "n": 65,
+    "q005": 135,
+    "q020": 185,
+    "q020_higher": 81,
+    "q020_lower": 104
+  },
+  "PICRUSt2_ALL": {
+    "features": 296,
+    "fgsea_categories_padj020": [
+      "amino acid biosynthesis",
+      "cell wall / LPS / capsule",
+      "central carbon / energy metabolism / fermentation",
+      "nucleotide metabolism",
+      "tRNA / other"
+    ],
+    "formula": "~ Case",
+    "n": 65,
+    "q005": 135,
+    "q020": 185,
+    "q020_higher": 81,
+    "q020_lower": 104
+  }
+}

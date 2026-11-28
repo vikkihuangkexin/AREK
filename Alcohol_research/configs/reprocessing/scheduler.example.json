@@ -1,0 +1,38 @@
+{
+  "slots": {
+    "shotgun_run": 16,
+    "specimen_aggregate": 4,
+    "humann": 0,
+    "study_merge": 1,
+    "picrust2": 3,
+    "s16_reprocess": 1,
+    "study_analysis": 0,
+    "audit": 1,
+    "identity_review": 1,
+    "humann_merge": 1,
+    "functional_analysis": 0,
+    "humann_subsample": 4
+  },
+  "threads": {
+    "shotgun_run": 8,
+    "humann": 16,
+    "picrust2": 8,
+    "humann_subsample": 4,
+    "humann_merge": 16
+  },
+  "min_free_tb_for_new_download": 2.0,
+  "max_attempts": 3,
+  "poll_seconds": 15,
+  "max_load_per_core": 1.0,
+  "gates": {
+    "humann": [
+      "${ALCOHOL_ROOT}/database/humann/_flags/metaphlan.done",
+      "${ALCOHOL_ROOT}/database/humann/_flags/metaphlan_mpa_vJun23_CHOCOPhlAnSGB_202307.done",
+      "${ALCOHOL_ROOT}/database/humann/_flags/chocophlan.done",
+      "${ALCOHOL_ROOT}/database/humann/_flags/uniref.done",
+      "${ALCOHOL_ROOT}/database/humann/_flags/utility_mapping.done"
+    ]
+  },
+  "inflight_reads_budget_tb": 2.0,
+  "nonhuman_bytes_per_base": 0.6
+}

@@ -1,0 +1,360 @@
+{
+ "_meta": {
+  "route": "16S_v6 (2026-11-08, user decision): primer removal -> quality truncation/filter -> amplicon length filter -> orientation check -> drop unique sequences with total count < 2 -> QIIME2 vsearch 97% de novo OTU + uchime-denovo + SILVA 138-99 NB (same actions/classifier as v5)",
+  "source_reads": "Results/<Study>/01_import/{paired-end,single-end}-demux.qza (QIIME2 import artifacts hold the original FASTQ unchanged; rawdata/ copies no longer exist for 7/9 studies)",
+  "primers": {
+   "515F": "GTGYCAGCMGCCGCGGTAA",
+   "806R": "GGACTACNVGGGTWTCTAAT",
+   "341F": "CCTACGGGNGGCWGCAG",
+   "805R": "GACTACHVGGGTATCTAATCC",
+   "454_fwd_observed": "NNNNNNNNNNGGAGGCAGCAG (10-nt Roche MID + 3' end of 338F/357F, as observed in the reads)"
+  },
+  "primer_detection_probe": "audit/v6_16s/probe_results.json (20,000 reads per study, cutadapt -g ^PRIMER -e 0.15)",
+  "common": {
+   "cutadapt_error_rate": 0.1,
+   "cutadapt_min_overlap_3p": 10,
+   "maxee": 1.0,
+   "maxns": 0,
+   "merge_minovlen": 10,
+   "merge_allow_stagger": true,
+   "orientation": "vsearch --orient against PICRUSt2 2.6.3 bacterial 16S references (database/v6_16s/bac_ref_ungapped.fasta); reads not in + orientation are discarded",
+   "min_unique_total_count": 2,
+   "perc_identity": 0.97,
+   "classifier": "${ALCOHOL_ROOT}/silva/silva-138-99-nb-classifier.qza"
+  },
+  "submitter_trimmed_rule": "Where 5' primers are absent from >99.9% of reads (removed by the submitter), the 'discard reads without primer' rule cannot be applied literally (it would discard everything). Instead reads must (i) be in + orientation against the 16S reference (single-end studies with 50/50 mixed orientation keep the + reads, which start directly after the forward primer site) and (ii) pass the amplicon length window; read-through into the opposite primer is still trimmed."
+ },
+ "PRJNA529415": {
+  "layout": "PE",
+  "region": "V4 515F/806R",
+  "primer_status": "present (R1 99.9%)",
+  "fwd": "GTGYCAGCMGCCGCGGTAA",
+  "rev": "GGACTACNVGGGTWTCTAAT",
+  "require_primers": true,
+  "trunc_r1": null,
+  "trunc_r2": null,
+  "merged_len": [
+   248,
+   258
+  ],
+  "why": "2x153 Illumina, median Q37 to the end -> no truncation; both primers required (pair discarded otherwise); V4 insert without primers is ~253 nt -> window 248-258; overlap only ~14 nt, hence merge_minovlen 10."
+ },
+ "PRJNA698746": {
+  "layout": "PE",
+  "region": "V4 515F/806R",
+  "primer_status": "present (R1 99.1%)",
+  "fwd": "GTGYCAGCMGCCGCGGTAA",
+  "rev": "GGACTACNVGGGTWTCTAAT",
+  "require_primers": true,
+  "trunc_r1": null,
+  "trunc_r2": null,
+  "merged_len": [
+   248,
+   258
+  ],
+  "why": "2x301 reads are longer than the ~253-nt V4 insert: read-through into the opposite primer is trimmed (linked adapters), which also removes the low-quality R2 tail (median Q<25 only after 279); window 248-258."
+ },
+ "PRJNA1065830": {
+  "layout": "PE",
+  "region": "V4 515F/806R",
+  "primer_status": "removed by submitter (0%)",
+  "fwd": "GTGYCAGCMGCCGCGGTAA",
+  "rev": "GGACTACNVGGGTWTCTAAT",
+  "require_primers": false,
+  "trunc_r1": null,
+  "trunc_r2": null,
+  "merged_len": [
+   248,
+   258
+  ],
+  "why": "2x251 with binned qualities (Q30 flat) -> no truncation, maxEE 1 on merged reads; reads start right after 515F/806R (TACG.../CCTGTTTG...); window 248-258."
+ },
+ "PRJNA525701": {
+  "layout": "PE",
+  "region": "V4 515F/806R",
+  "primer_status": "removed by submitter (0%)",
+  "fwd": "GTGYCAGCMGCCGCGGTAA",
+  "rev": "GGACTACNVGGGTWTCTAAT",
+  "require_primers": false,
+  "trunc_r1": null,
+  "trunc_r2": 186,
+  "merged_len": [
+   248,
+   258
+  ],
+  "why": "2x251; R2 median quality falls below Q20 at position 186 (Q2 at 250) -> R2 truncated to 186 (overlap with R1 still ~180 nt); window 248-258."
+ },
+ "PRJNA378267": {
+  "layout": "PE",
+  "region": "V3-V4 341F/805R",
+  "primer_status": "removed by submitter (0%)",
+  "fwd": "CCTACGGGNGGCWGCAG",
+  "rev": "GACTACHVGGGTATCTAATCC",
+  "require_primers": false,
+  "trunc_r1": null,
+  "trunc_r2": 260,
+  "merged_len": [
+   390,
+   440
+  ],
+  "why": "2x301; R2 median quality < Q25 from 260 -> truncate R2 to 260 (overlap with a ~425-nt insert ~135 nt); V3-V4 insert without primers ~400-430 -> window 390-440."
+ },
+ "PRJNA867698": {
+  "layout": "SE",
+  "region": "V3-V4 341F/805R (single reads from both ends)",
+  "primer_status": "removed by submitter (0%)",
+  "fwd": "CCTACGGGNGGCWGCAG",
+  "rev": "GACTACHVGGGTATCTAATCC",
+  "require_primers": false,
+  "trunclen": 260,
+  "keep_orientation": "-",
+  "why": "Single 270-277-nt reads, median Q39; reads are 50% + / 50% - (one file per run containing reads from both amplicon ends, which cover different sub-regions of a ~425-nt insert and cannot be pooled) -> keep + reads (start right after 341F) and truncate to 260 (10th percentile length 270). [2026-11-08 rerun, user decision: orientation is per run, 30 of 41 roster runs are -; the + and reverse-complemented - reads share <100 bp on the amplicon (audit/v6_16s/orientation_867698) so only the - runs are used, reverse-complemented; the 11 + runs are excluded and listed in excluded_plus_runs.tsv. First run archived as 16S_v6_archive_keep_plus_20261108.]",
+  "roster_only": true
+ },
+ "PRJNA895096": {
+  "layout": "SE",
+  "region": "V4 515F/806R (single reads from both ends)",
+  "primer_status": "removed by submitter (0%)",
+  "fwd": "GTGYCAGCMGCCGCGGTAA",
+  "rev": "GGACTACNVGGGTWTCTAAT",
+  "require_primers": false,
+  "trunclen": 200,
+  "keep_orientation": "-",
+  "why": "BGISEQ single reads 210-231 nt (ENA lists PAIRED but only one FASTQ per run), median Q38-39; 50/50 mixed orientation -> keep + reads (start after 515F); truncate to 200 (10th percentile length 210). [2026-11-08 rerun, user decision: orientation is per run (all + or all -), all 61 roster runs are -; roster runs only, reverse-complemented via vsearch --orient, then the same v6 rules. The first run kept only + reads and lost all roster runs (archived in 16S_v6_archive_keep_plus_20261108).]",
+  "roster_only": true
+ },
+ "PRJNA434300": {
+  "layout": "SE",
+  "region": "V3-V4 (454; 338F/357F tail ... 805R)",
+  "primer_status": "present after 10-nt MID (99.6%)",
+  "fwd": "NNNNNNNNNNGGAGGCAGCAG",
+  "rev": "GACTACHVGGGTATCTAATCC",
+  "require_primers": true,
+  "trunclen": 300,
+  "keep_orientation": "+",
+  "why": "Roche 454 reads with constant placeholder qualities (Q30 everywhere) -> maxEE is uninformative, so fixed-length truncation does the error control; after MID+primer removal 76% of reads are >=300 nt and 68% >=400 nt (10th percentile 81 nt = short junk) -> truncate to 300 and discard shorter reads (homopolymer errors accumulate with length)."
+ },
+ "PRJNA434312": {
+  "layout": "SE",
+  "region": "V3-V4 (454; 338F/357F tail ... 805R)",
+  "primer_status": "present after 10-nt MID (99.7%)",
+  "fwd": "NNNNNNNNNNGGAGGCAGCAG",
+  "rev": "GACTACHVGGGTATCTAATCC",
+  "require_primers": true,
+  "trunclen": 300,
+  "keep_orientation": "+",
+  "why": "Same 454 design as PRJNA434300: 85% of primer-passing reads >=300 nt -> truncate to 300."
+ },
+ "PRJNA634528": {
+  "status": "blocked",
+  "why": "Superseded 2026-11-09: processed per region as PRJNA634528_<Region> (B01 region pipeline); no whole-study v6 run."
+ },
+ "PRJNA575744_V2": {
+  "layout": "SE",
+  "region": "V2 amplicon, E. coli 103-354 (Ion 16S Metagenomics kit, region split by read start position)",
+  "primer_status": "not applicable: kit primers are proprietary, reads start at the amplicon ends",
+  "fwd": "",
+  "rev": "",
+  "require_primers": false,
+  "trunclen": 250,
+  "keep_orientation": "both",
+  "source_fastq_dir": "${ALCOHOL_ROOT}/rawdata/human/PRJNA575744_V2/fastq_seq_orient",
+  "why": "Ion Torrent single reads as sequenced; median Q30-31; truncate at about the 10th percentile length of this amplicon (250 nt, reads shorter than that discarded) in sequencing orientation so the true 3' end is removed; common maxEE 1; reads from both strands are then oriented to + with vsearch --orient. No primer step because the kit primers are not published. fastq_qmax 93 added 2026-11-10: Ion quality values exceed vsearch's default limit of 41 and stop --fastq_filter; the empty-primer probe crash fixed the same day was a code bug, not a parameter problem.",
+  "fastq_qmax": 93
+ },
+ "PRJNA575744_V3": {
+  "layout": "SE",
+  "region": "V3 amplicon, E. coli 320-535 (Ion 16S Metagenomics kit, region split by read start position)",
+  "primer_status": "not applicable: kit primers are proprietary, reads start at the amplicon ends",
+  "fwd": "",
+  "rev": "",
+  "require_primers": false,
+  "trunclen": 185,
+  "keep_orientation": "both",
+  "source_fastq_dir": "${ALCOHOL_ROOT}/rawdata/human/PRJNA575744_V3/fastq_seq_orient",
+  "why": "Ion Torrent single reads as sequenced; median Q30-31; truncate at about the 10th percentile length of this amplicon (185 nt, reads shorter than that discarded) in sequencing orientation so the true 3' end is removed; common maxEE 1; reads from both strands are then oriented to + with vsearch --orient. No primer step because the kit primers are not published. fastq_qmax 93 added 2026-11-10: Ion quality values exceed vsearch's default limit of 41 and stop --fastq_filter; the empty-primer probe crash fixed the same day was a code bug, not a parameter problem.",
+  "fastq_qmax": 93
+ },
+ "PRJNA575744_V4": {
+  "layout": "SE",
+  "region": "V4 amplicon, E. coli 517-805 (Ion 16S Metagenomics kit, region split by read start position)",
+  "primer_status": "not applicable: kit primers are proprietary, reads start at the amplicon ends",
+  "fwd": "",
+  "rev": "",
+  "require_primers": false,
+  "trunclen": 280,
+  "keep_orientation": "both",
+  "source_fastq_dir": "${ALCOHOL_ROOT}/rawdata/human/PRJNA575744_V4/fastq_seq_orient",
+  "why": "Ion Torrent single reads as sequenced; median Q30-31; truncate at about the 10th percentile length of this amplicon (280 nt, reads shorter than that discarded) in sequencing orientation so the true 3' end is removed; common maxEE 1; reads from both strands are then oriented to + with vsearch --orient. No primer step because the kit primers are not published. fastq_qmax 93 added 2026-11-10: Ion quality values exceed vsearch's default limit of 41 and stop --fastq_filter; the empty-primer probe crash fixed the same day was a code bug, not a parameter problem.",
+  "fastq_qmax": 93
+ },
+ "PRJNA575744_V6_7": {
+  "layout": "SE",
+  "region": "V6-7 amplicon, E. coli 934-1194 (Ion 16S Metagenomics kit, region split by read start position)",
+  "primer_status": "not applicable: kit primers are proprietary, reads start at the amplicon ends",
+  "fwd": "",
+  "rev": "",
+  "require_primers": false,
+  "trunclen": 255,
+  "keep_orientation": "both",
+  "source_fastq_dir": "${ALCOHOL_ROOT}/rawdata/human/PRJNA575744_V6_7/fastq_seq_orient",
+  "why": "Ion Torrent single reads as sequenced; median Q30-31; truncate at about the 10th percentile length of this amplicon (255 nt, reads shorter than that discarded) in sequencing orientation so the true 3' end is removed; common maxEE 1; reads from both strands are then oriented to + with vsearch --orient. No primer step because the kit primers are not published. fastq_qmax 93 added 2026-11-10: Ion quality values exceed vsearch's default limit of 41 and stop --fastq_filter; the empty-primer probe crash fixed the same day was a code bug, not a parameter problem.",
+  "fastq_qmax": 93
+ },
+ "PRJNA575744_V8": {
+  "layout": "SE",
+  "region": "V8 amplicon, E. coli 1057-1352 (Ion 16S Metagenomics kit, region split by read start position)",
+  "primer_status": "not applicable: kit primers are proprietary, reads start at the amplicon ends",
+  "fwd": "",
+  "rev": "",
+  "require_primers": false,
+  "trunclen": 285,
+  "keep_orientation": "both",
+  "source_fastq_dir": "${ALCOHOL_ROOT}/rawdata/human/PRJNA575744_V8/fastq_seq_orient",
+  "why": "Ion Torrent single reads as sequenced; median Q30-31; truncate at about the 10th percentile length of this amplicon (285 nt, reads shorter than that discarded) in sequencing orientation so the true 3' end is removed; common maxEE 1; reads from both strands are then oriented to + with vsearch --orient. No primer step because the kit primers are not published. fastq_qmax 93 added 2026-11-10: Ion quality values exceed vsearch's default limit of 41 and stop --fastq_filter; the empty-primer probe crash fixed the same day was a code bug, not a parameter problem.",
+  "fastq_qmax": 93
+ },
+ "PRJNA575744_V9": {
+  "layout": "SE",
+  "region": "V9 amplicon, E. coli 1291-1500 (Ion 16S Metagenomics kit, region split by read start position)",
+  "primer_status": "not applicable: kit primers are proprietary, reads start at the amplicon ends",
+  "fwd": "",
+  "rev": "",
+  "require_primers": false,
+  "trunclen": 205,
+  "keep_orientation": "both",
+  "source_fastq_dir": "${ALCOHOL_ROOT}/rawdata/human/PRJNA575744_V9/fastq_seq_orient",
+  "why": "Ion Torrent single reads as sequenced; median Q30-31; truncate at about the 10th percentile length of this amplicon (205 nt, reads shorter than that discarded) in sequencing orientation so the true 3' end is removed; common maxEE 1; reads from both strands are then oriented to + with vsearch --orient. No primer step because the kit primers are not published. fastq_qmax 93 added 2026-11-10: Ion quality values exceed vsearch's default limit of 41 and stop --fastq_filter; the empty-primer probe crash fixed the same day was a code bug, not a parameter problem.",
+  "fastq_qmax": 93
+ },
+ "PRJNA634528_V2": {
+  "layout": "SE",
+  "region": "V2 amplicon, E. coli 103-354 (Ion 16S Metagenomics kit, region split by read start position)",
+  "primer_status": "not applicable: kit primers are proprietary, reads start at the amplicon ends",
+  "fwd": "",
+  "rev": "",
+  "require_primers": false,
+  "trunclen": 250,
+  "keep_orientation": "both",
+  "source_fastq_dir": "${ALCOHOL_ROOT}/rawdata/human/PRJNA634528_V2/fastq_seq_orient",
+  "why": "Ion Torrent single reads as sequenced; median Q30-31; truncate at about the 10th percentile length of this amplicon (250 nt, reads shorter than that discarded) in sequencing orientation so the true 3' end is removed; common maxEE 1; reads from both strands are then oriented to + with vsearch --orient. No primer step because the kit primers are not published. fastq_qmax 93 added 2026-11-10: Ion quality values exceed vsearch's default limit of 41 and stop --fastq_filter; the empty-primer probe crash fixed the same day was a code bug, not a parameter problem.",
+  "fastq_qmax": 93
+ },
+ "PRJNA634528_V3": {
+  "layout": "SE",
+  "region": "V3 amplicon, E. coli 320-535 (Ion 16S Metagenomics kit, region split by read start position)",
+  "primer_status": "not applicable: kit primers are proprietary, reads start at the amplicon ends",
+  "fwd": "",
+  "rev": "",
+  "require_primers": false,
+  "trunclen": 185,
+  "keep_orientation": "both",
+  "source_fastq_dir": "${ALCOHOL_ROOT}/rawdata/human/PRJNA634528_V3/fastq_seq_orient",
+  "why": "Ion Torrent single reads as sequenced; median Q30-31; truncate at about the 10th percentile length of this amplicon (185 nt, reads shorter than that discarded) in sequencing orientation so the true 3' end is removed; common maxEE 1; reads from both strands are then oriented to + with vsearch --orient. No primer step because the kit primers are not published. fastq_qmax 93 added 2026-11-10: Ion quality values exceed vsearch's default limit of 41 and stop --fastq_filter; the empty-primer probe crash fixed the same day was a code bug, not a parameter problem.",
+  "fastq_qmax": 93
+ },
+ "PRJNA634528_V4": {
+  "layout": "SE",
+  "region": "V4 amplicon, E. coli 517-805 (Ion 16S Metagenomics kit, region split by read start position)",
+  "primer_status": "not applicable: kit primers are proprietary, reads start at the amplicon ends",
+  "fwd": "",
+  "rev": "",
+  "require_primers": false,
+  "trunclen": 280,
+  "keep_orientation": "both",
+  "source_fastq_dir": "${ALCOHOL_ROOT}/rawdata/human/PRJNA634528_V4/fastq_seq_orient",
+  "why": "Ion Torrent single reads as sequenced; median Q30-31; truncate at about the 10th percentile length of this amplicon (280 nt, reads shorter than that discarded) in sequencing orientation so the true 3' end is removed; common maxEE 1; reads from both strands are then oriented to + with vsearch --orient. No primer step because the kit primers are not published. fastq_qmax 93 added 2026-11-10: Ion quality values exceed vsearch's default limit of 41 and stop --fastq_filter; the empty-primer probe crash fixed the same day was a code bug, not a parameter problem.",
+  "fastq_qmax": 93
+ },
+ "PRJNA634528_V6_7": {
+  "layout": "SE",
+  "region": "V6-7 amplicon, E. coli 934-1194 (Ion 16S Metagenomics kit, region split by read start position)",
+  "primer_status": "not applicable: kit primers are proprietary, reads start at the amplicon ends",
+  "fwd": "",
+  "rev": "",
+  "require_primers": false,
+  "trunclen": 255,
+  "keep_orientation": "both",
+  "source_fastq_dir": "${ALCOHOL_ROOT}/rawdata/human/PRJNA634528_V6_7/fastq_seq_orient",
+  "why": "Ion Torrent single reads as sequenced; median Q30-31; truncate at about the 10th percentile length of this amplicon (255 nt, reads shorter than that discarded) in sequencing orientation so the true 3' end is removed; common maxEE 1; reads from both strands are then oriented to + with vsearch --orient. No primer step because the kit primers are not published. fastq_qmax 93 added 2026-11-10: Ion quality values exceed vsearch's default limit of 41 and stop --fastq_filter; the empty-primer probe crash fixed the same day was a code bug, not a parameter problem.",
+  "fastq_qmax": 93
+ },
+ "PRJNA634528_V8": {
+  "layout": "SE",
+  "region": "V8 amplicon, E. coli 1057-1352 (Ion 16S Metagenomics kit, region split by read start position)",
+  "primer_status": "not applicable: kit primers are proprietary, reads start at the amplicon ends",
+  "fwd": "",
+  "rev": "",
+  "require_primers": false,
+  "trunclen": 285,
+  "keep_orientation": "both",
+  "source_fastq_dir": "${ALCOHOL_ROOT}/rawdata/human/PRJNA634528_V8/fastq_seq_orient",
+  "why": "Ion Torrent single reads as sequenced; median Q30-31; truncate at about the 10th percentile length of this amplicon (285 nt, reads shorter than that discarded) in sequencing orientation so the true 3' end is removed; common maxEE 1; reads from both strands are then oriented to + with vsearch --orient. No primer step because the kit primers are not published. fastq_qmax 93 added 2026-11-10: Ion quality values exceed vsearch's default limit of 41 and stop --fastq_filter; the empty-primer probe crash fixed the same day was a code bug, not a parameter problem.",
+  "fastq_qmax": 93
+ },
+ "PRJNA634528_V9": {
+  "layout": "SE",
+  "region": "V9 amplicon, E. coli 1291-1500 (Ion 16S Metagenomics kit, region split by read start position)",
+  "primer_status": "not applicable: kit primers are proprietary, reads start at the amplicon ends",
+  "fwd": "",
+  "rev": "",
+  "require_primers": false,
+  "trunclen": 205,
+  "keep_orientation": "both",
+  "source_fastq_dir": "${ALCOHOL_ROOT}/rawdata/human/PRJNA634528_V9/fastq_seq_orient",
+  "why": "Ion Torrent single reads as sequenced; median Q30-31; truncate at about the 10th percentile length of this amplicon (205 nt, reads shorter than that discarded) in sequencing orientation so the true 3' end is removed; common maxEE 1; reads from both strands are then oriented to + with vsearch --orient. No primer step because the kit primers are not published. fastq_qmax 93 added 2026-11-10: Ion quality values exceed vsearch's default limit of 41 and stop --fastq_filter; the empty-primer probe crash fixed the same day was a code bug, not a parameter problem.",
+  "fastq_qmax": 93
+ },
+ "PRJNA690835": {
+  "layout": "PE",
+  "region": "V3-V4 338F/806R",
+  "primer_status": "present after 6-nt inline index (R1 100%, R2 100%)",
+  "fwd": "NNNNNNACTCCTACGGGAGGCAGCAG",
+  "rev": "NNNNNNGGACTACHVGGGTWTCTAAT",
+  "require_primers": true,
+  "trunc_r1": null,
+  "trunc_r2": 240,
+  "merged_len": [
+   395,
+   445
+  ],
+  "why": "2x301 Illumina with a 6-nt inline index before each primer; both primers required. R2 median falls to Q30 near raw position 260-280, so R2 is truncated to 240 after primer removal (about raw position 266); overlap with a ~428-nt insert stays about 87 nt; window 395-445 around the V3-V4 insert without primers."
+ },
+ "PRJDB4064": {
+  "layout": "SE",
+  "region": "V1-V2 27F/338R (454)",
+  "primer_status": "27F present 100%, 338R reverse complement present at the 3' end",
+  "fwd": "AGRGTTTGATYMTGGCTCAG",
+  "rev": "CTGCTGCCTCCCGTAGGAGT",
+  "require_primers": true,
+  "trunclen": 300,
+  "keep_orientation": "+",
+  "why": "Roche 454 reads with nearly constant quality (median Q40), as in PRJNA434300/PRJNA434312: maxEE is little informative, so fixed-length truncation does the error control. Reads are about 304-362 nt after primer removal; truncated to 300 and shorter reads discarded, the same value as PRJNA434300/434312; homopolymer errors accumulate with length. Reads are all + strand."
+ },
+ "PRJNA867698_fwd": {
+  "layout": "SE",
+  "region": "V3-V4 341F/805R, forward sub-region (reads starting after 341F; 16S_subregion V3V4_fwd)",
+  "primer_status": "removed by submitter (0%)",
+  "fwd": "CCTACGGGNGGCWGCAG",
+  "rev": "GACTACHVGGGTATCTAATCC",
+  "require_primers": false,
+  "trunclen": 260,
+  "keep_orientation": "+",
+  "why": "User decision 2026-11-15 (A2 option a): the 11 forward-orientation runs of PRJNA867698 (excluded from PRJNA867698/16S_v6, which holds the 30 reverse runs) are processed as their own dataset: + reads only, truncation 260 as in the main dataset, own OTU clustering; their sub-region overlaps the reverse-complemented reads by <100 bp (audit/v6_16s/orientation_867698), so the two subsets are never clustered or predicted together and are combined only after aggregation to taxonomic level (and per-sample PICRUSt2 tables).",
+  "roster_only": true,
+  "source_study": "PRJNA867698",
+  "run_include": [
+   "SRR20993019",
+   "SRR20993024",
+   "SRR20993025",
+   "SRR20993030",
+   "SRR20993033",
+   "SRR20993038",
+   "SRR20993043",
+   "SRR20993048",
+   "SRR20993057",
+   "SRR20993063",
+   "SRR20993066"
+  ]
+ }
+}
