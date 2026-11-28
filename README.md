@@ -25,7 +25,7 @@ The [Alcohol research package](Alcohol_research/README.md) contains eight analys
 | Merged cohort and disease groups | 05–06 | 16S + shotgun genus/family cohort with MMUPHin parallel version; population drinkers, AUD, and ALD versus Health with indirect comparisons |
 | Functions | 07–08 | MaAsLin 3, ALDEx2, LinDA, fgsea, taxon contributions, and 16S-versus-shotgun pathway overlap |
 
-Each module provides sanitised production scripts and a portable runner for the 145-sample example dataset (`bash Alcohol_research/tests/run_examples.sh`). Main results from the full data are summarised in [results_summary](Alcohol_research/results_summary/README.md). The first (Biomni) version is kept on the branch `archive/v1-biomni-20261101`.
+Each module provides sanitised production scripts and a portable runner for the 145-sample example dataset (`bash Alcohol_research/tests/run_examples.sh`). Main results from the full data are summarised in [results_summary](Alcohol_research/results_summary/README.md).
 
 Start with the [research quick start](Alcohol_research/README.md), [methods](Alcohol_research/docs/METHODS.md), [data availability](Alcohol_research/docs/DATA_AVAILABILITY.md), [example data](Alcohol_research/examples/README.md), and [changes from v1](Alcohol_research/docs/CHANGES_FROM_V1.md).
 

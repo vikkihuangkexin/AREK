@@ -1,7 +1,7 @@
 # Changes from v1 (Biomni version)
 
-The first version of this analysis (v1) was produced with the Biomni agent platform. It is kept in this repository under
-the branch **`archive/v1-biomni-20261101`** and in a private backup repository. The current version replaces
+The first version of this analysis (v1) was produced with the Biomni agent platform. It was removed from this repository and is kept
+in a private backup repository. The current version replaces
 `Alcohol_research/` completely. A sample-by-sample and effect-by-effect comparison was run on the server
 (`04_posthoc_robustness/production/p10_version_comparison.py`).
 
