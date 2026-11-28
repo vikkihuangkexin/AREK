@@ -1,0 +1,12 @@
+# R part of the examples (07 function, optional 05 MMUPHin). Versions used to generate examples/expected_outputs.
+# MaAsLin 3 was installed from Bioconductor 3.20 into a separate library (see 07_function/production/install_maaslin3.R).
+name: alcohol-examples-r
+channels: [conda-forge, bioconda]
+dependencies:
+  - r-base=4.4.2
+  - r-data.table=1.17.8
+  - bioconductor-maaslin3=1.2.0     # or BiocManager::install("maaslin3")
+  - bioconductor-aldex2=1.38.0
+  - r-microbiomestat=1.4            # LinDA
+  - bioconductor-fgsea=1.32.2
+# Optional, separate environment (R 4.3.3): bioconductor-mmuphin=1.16.0, r-vegan=2.7.1

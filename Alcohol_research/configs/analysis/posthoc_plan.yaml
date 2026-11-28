@@ -1,0 +1,57 @@
+# Post-hoc plan ("post-hoc"), written 2026-11-16 before any post-hoc model was fitted.
+# The frozen main analysis (config/analysis_plan.yaml, results/, reports/) is not modified.
+# Every family below is a separate post-hoc BH family; nothing is pooled with the main families.
+status: "post-hoc; requested by user after the main results were delivered"
+input_frozen: "${ALCOHOL_ROOT}/Results/COHORT_MERGED_20261116 (MD5SUMS.txt verified before and after)"
+legacy_inputs: "${ALCOHOL_ROOT}/Results/biomni/Biomni_lab_downloads_20261031_235706.zip (read-only; copies in posthoc/metadata/legacy_sources)"
+seed: 20261117
+cores_max: 16
+
+metadata:
+  transfer: "exact sample_id match (old and new rosters share all 4,603 ids); per-sample values only (study averages never used)"
+  source_priority: "workbook > repository (BioSample/ENA as archived) > legacy curated > curatedMetagenomicData (frozen copy) > BioSample raw attributes > HepatAlc public table"
+  HepatAlc_age_sex: "authors randomly perturbed age/sex; kept, flagged (age_sex_perturbed_by_authors); excluded from M2/interaction age/sex terms"
+  bilirubin: "PRJEB6337 scale not verified -> descriptive only, never modelled"
+  not_found: [WHO-5, number_of_siblings, twin_zygosity]
+
+labels:
+  AUD_positive: "accepted when the current curated alcohol_phenotype is AUD (ENA host_disease / ICD-10 / study design recorded in alcohol_phenotype_detail); old AUD flag on alcoholic-cirrhosis samples without an AUD diagnosis field is not carried over"
+  ALD_positive: "current ALD set (alcoholic_cirrhosis, alcoholic_fatty_liver, alcoholic_hepatitis[_severe], ALD_unspecified, ALD_full_spectrum)"
+  ALD_negative_reference: "only samples whose absence of ALD is defined by the source study design (study-defined normal controls of ALD studies); AUD without liver assessment is NOT ALD-negative; Health from non-ALD studies is NOT used as non-ALD"
+  comparisons: [AUD_vs_Health, ALD_vs_Health, ALD_vs_nonALD_studydesign]
+
+clinical:   # prompt section G
+  M2: "CLR ~ Case + Study + age + sex + BMI; gates >=10 units per arm, residual df >=20, >=1 double-arm study with complete covariates; M1 and M2 refitted on the same complete-case subset"
+  M2_age_sex: "pre-declared secondary variant without BMI (BMI missing for whole studies)"
+  interaction_primary_family: "Case x C for C in {age (centred at 50 y, per 10 y), sex (ref female), BMI (centred at 25, per 5 kg/m2)}; per-variable BH and joint BH over all (genus x variable) tests per stratum"
+  interaction_exploratory_family: "Case x C for C in {smoking_ever, albumin, creatinine, systolic_BP, diastolic_BP} only where both arms are measured with overlapping range; INR/MELD/Child-Pugh measured only in cases -> within-case only"
+  categorical_cell_gate: ">=5 units per category x arm to compute; <10 flagged sparse"
+  continuous_gate: ">=10 units per arm with C measured and overlapping 5-95% range"
+  conditional_effects: "categorical -> Case effect within each category; continuous -> Case effect on a grid within common support (10th..90th percentile of the pooled C)"
+  within_case_family: "CLR ~ C + Study within the parent case set (Alcohol; ALD), C in {age, sex, BMI, smoking_ever, albumin, creatinine, INR, MELD, Child_Pugh, systolic_BP, diastolic_BP, alcohol_g_per_day}; gate >=20 units with C measured; separate BH per stratum x parent set"
+  features: "all label-free-filtered genera of the stratum's main panel (not only M1 hits)"
+
+cross_platform:
+  crosswalk: "SILVA->NCBI; many-to-one summed within study; one-to-many / broad (Peptoclostridium, [Eubacterium] ventriosum->Eubacterium, [Ruminococcus] gauvreauii->Ruminococcus) = uncertain and excluded, and an NCBI genus that receives any uncertain SILVA mapping is excluded as well; bracket groups mapped only when the type species sits in that NCBI genus in the Kraken2 database actually used (inspect.txt); composite SILVA names whose union equals the NCBI union (e.g. Escherichia-Shigella = Escherichia+Shigella) kept as composite units and flagged"
+  panel: "common units only; per-sample re-closure over common units; label-free filter (prevalence >=0.10, mean TSS >=1e-4) on the pooled gut set; CLR (eps 1e-6)"
+  pooled_M1: "CLR ~ Case + Study (assay nested in Study, no assay term; rank recorded); CR1 by unit"
+  two_step_meta: "per double-arm study OLS (CR1/HC3) -> REML random-effects; report I2, tau2, Q; subgroups technology (16S/shotgun) and context (clinical AUD/ALD/cirrhosis vs population drinking); subgroup difference = Q_between on subgroup RE estimates"
+  both_technologies_supported: "pooled q<0.20 and 16S-only and shotgun-only M1 (same common panel) both q<0.20 within their own family with the same sign"
+  sensitivity: [drop PRJEB6337, shotgun MetaPhlAn 4 instead of Bracken]
+  study_context:
+    PRJDB4064: "clinical_AUD"
+    PRJNA525701: "clinical_AUD_ALD"
+    PRJNA690835: "clinical_ALD"
+    PRJNA867698: "clinical_AUD"
+    PRJEB6337: "clinical_alcoholic_cirrhosis"
+    PRJEB36820: "population_drinking"
+    PRJEB9576: "population_drinking"
+    PRJNA531203: "population_drinking"
+
+other:
+  shotgun_by_context: "PRJEB6337 within-study OLS vs M1 over the 3 population double-arm studies, same feature set as the main shotgun panel"
+  PRJEB6337_etiology: "alcoholic cirrhosis vs non-alcoholic cirrhosis, each vs Health (HC3, one family per contrast); classes: alcohol_specific = AC-vs-NAC q<0.20 and AC-vs-H q<0.20 same sign; cirrhosis_shared = AC-vs-H and NAC-vs-H q<0.20 same sign and AC-vs-NAC q>=0.20; uncertain = any other genus with q<0.20 in any contrast"
+  contributors: "HUMAnN KO stratified CPM (per study) and PICRUSt2 KO contrib (per dataset); genus share of each KO among genus-resolved contributions, by group; KOs K00001, K00128, K04072 and butyrate K00929 (buk), K00634 (ptb), K01034/K01035, K00248, K00074, K17865"
+  oral_power: "minimum detectable CLR effect (80% power, alpha 0.05 and BH-first-rank alpha 0.20/m) from the realised oral M1 standard errors; power at the median |beta| of gut_16S q<0.20 genera"
+
+figures: "PNG+PDF+SVG plus plotting data for every figure (comparison_vs_biomni/figures); MMUPHin-adjusted data for visualisation / MMUPHin meta only, never for formal inference"
