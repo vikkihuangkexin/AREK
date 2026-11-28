@@ -1,0 +1,301 @@
+pathway	name	ab_coef	ab_se	ab_p	ab_q	pr_logodds	pr_se	pr_q	fold	fold_ci_low	fold_ci_high	OR	direction	detect_case	detect_ref	category	top_genera
+VALSYN-PWY	L-valine biosynthesis	0.288879	0.078291	9.06447e-08	1.79167e-05				1.22169	1.09842	1.3588		higher	1	1	amino acid biosynthesis	Prevotella (86%); Roseburia (22%); Succinatimonas (10%)
+PWY-6277	superpathway of 5-aminoimidazole ribonucleotide biosynthesis	0.242624	0.0778112	6.07231e-07	4.75965e-05				1.18314	1.06445	1.31506		higher	1	1	nucleotide metabolism	Prevotella (92%); Roseburia (26%); Holdemanella (18%)
+PWY-6122	5-aminoimidazole ribonucleotide biosynthesis II	0.242624	0.0778112	6.15472e-07	4.75965e-05				1.18314	1.06445	1.31506		higher	1	1	nucleotide metabolism	Prevotella (92%); Roseburia (26%); Holdemanella (18%)
+ANAGLYCOLYSIS-PWY	glycolysis III (from glucose)	0.133187	0.056876	1.05912e-06	6.8663e-05				1.09671	1.01516	1.18482		higher	1	1	central carbon / energy metabolism / fermentation	Prevotella (106%); Roseburia (83%); Catenibacterium (25%)
+COMPLETE-ARO-PWY	superpathway of aromatic amino acid biosynthesis	0.115732	0.0539855	1.10985e-06	6.8663e-05				1.08352	1.0069	1.16598		higher	1	1	amino acid biosynthesis	Roseburia (73%); Succinatimonas (46%); Coprococcus (39%)
+ARO-PWY	chorismate biosynthesis I	0.118799	0.0551483	1.30232e-06	7.55344e-05				1.08583	1.00745	1.17031		higher	1	1	amino acid biosynthesis	Roseburia (74%); Prevotella (62%); Holdemanella (36%)
+PWY-6629	superpathway of L-tryptophan biosynthesis	0.155996	0.0648684	1.86953e-06	8.21508e-05				1.11419	1.0202	1.21684		higher	1	1	amino acid biosynthesis	Coprococcus (79%); Roseburia (42%); Streptococcus (26%)
+PWY-6151	S-adenosyl-L-methionine salvage I	0.233822	0.0824694	2.12521e-06	8.21508e-05				1.17595	1.05131	1.31536		higher	1	1	cofactor / vitamin biosynthesis	Prevotella (80%); Roseburia (27%); Holdemanella (20%)
+CALVIN-PWY	Calvin-Benson-Bassham cycle	0.19398	0.0740071	2.14243e-06	8.21508e-05				1.14392	1.03449	1.26491		higher	1	1	central carbon / energy metabolism / fermentation	Prevotella (111%); Roseburia (37%); Blautia (26%)
+HISTSYN-PWY	L-histidine biosynthesis	0.178775	0.0704229	2.17575e-06	8.21508e-05				1.13192	1.02865	1.24557		higher	1	1	amino acid biosynthesis	Prevotella (74%); Roseburia (48%); Faecalibacterium (45%)
+PWY-5097	L-lysine biosynthesis VI	0.203761	0.0776972	2.88305e-06	9.90914e-05				1.1517	1.03632	1.27991		higher	1	1	amino acid biosynthesis	Prevotella (122%); Coprococcus (26%); Roseburia (24%)
+PWY-3001	superpathway of L-isoleucine biosynthesis I	0.152548	0.0667371	3.16616e-06	0.000104936				1.11153	1.01519	1.21702		higher	1	1	amino acid biosynthesis	Streptococcus (24%); Blautia (21%); Haemophilus (8%)
+PWY-6385	peptidoglycan biosynthesis III (mycobacteria)	0.17411	0.0724351	3.66929e-06	0.000117417				1.12827	1.02253	1.24495		higher	1	1	cell wall / LPS / capsule	Prevotella (167%); Succinatimonas (21%); Roseburia (15%)
+PWY-7953	UDP-N-acetylmuramoyl-pentapeptide biosynthesis III (meso-diaminopimelate containing)	0.170485	0.0734058	4.97931e-06	0.000154027				1.12544	1.01862	1.24346		higher	1	1	cell wall / LPS / capsule	Prevotella (179%); Succinatimonas (21%); Roseburia (19%)
+TRNA-CHARGING-PWY	tRNA charging	0.204796	0.0832514	7.47548e-06	0.000213401				1.15252	1.02927	1.29053		higher	1	1	tRNA / other	Prevotella (104%); Faecalibacterium (32%); Succinatimonas (28%)
+PWY-6163	chorismate biosynthesis from 3-dehydroquinate	0.0973099	0.0575349	7.68513e-06	0.000213401				1.06978	0.989342	1.15675		higher	1	1	amino acid biosynthesis	Prevotella (118%); Roseburia (80%); Succinatimonas (34%)
+PWY-6387	UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)	0.181551	0.0787702	7.81857e-06	0.000213401				1.1341	1.01901	1.2622		higher	1	1	cell wall / LPS / capsule	Prevotella (150%); Succinatimonas (16%); Roseburia (14%)
+PWY-6121	5-aminoimidazole ribonucleotide biosynthesis I	0.0943748	0.0575738	8.34404e-06	0.000221236				1.0676	0.987279	1.15446		higher	1	1	nucleotide metabolism	Roseburia (101%); Holdemanella (69%); Faecalibacterium (47%)
+PWY-6386	UDP-N-acetylmuramoyl-pentapeptide biosynthesis II (lysine-containing)	0.169012	0.0761514	8.94648e-06	0.00023062				1.12429	1.01379	1.24683		higher	1	1	cell wall / LPS / capsule	Prevotella (139%); Succinatimonas (22%); Roseburia (15%)
+PEPTIDOGLYCANSYN-PWY	peptidoglycan biosynthesis I (meso-diaminopimelate containing)	0.182857	0.0804992	1.05704e-05	0.000265118				1.13513	1.01754	1.26631		higher	1	1	cell wall / LPS / capsule	Prevotella (154%); Succinatimonas (16%); Roseburia (15%)
+PWY-5686	UMP biosynthesis I	0.163594	0.0777335	1.54179e-05	0.000362925				1.12007	1.00782	1.24483		higher	1	1	nucleotide metabolism	Prevotella (144%); Faecalibacterium (25%); Succinatimonas (21%)
+PWY-7791	UMP biosynthesis III	0.163594	0.0777335	1.55247e-05	0.000362925				1.12007	1.00782	1.24483		higher	1	1	nucleotide metabolism	Prevotella (146%); Faecalibacterium (26%); Succinatimonas (20%)
+PWY-7790	UMP biosynthesis II	0.163594	0.0777335	1.56433e-05	0.000362925				1.12007	1.00782	1.24483		higher	1	1	nucleotide metabolism	Prevotella (146%); Faecalibacterium (25%); Succinatimonas (20%)
+PWY-6700	queuosine biosynthesis I (de novo)	0.190932	0.0861792	2.02133e-05	0.000436232				1.1415	1.01538	1.28329		higher	1	1	cofactor / vitamin biosynthesis	Prevotella (128%); Roseburia (39%); Faecalibacterium (17%)
+HSERMETANA-PWY	L-methionine biosynthesis III	0.248747	0.100758	2.52425e-05	0.000532386				1.18817	1.03617	1.36248		higher	1	1	amino acid biosynthesis	Roseburia (58%); Coprococcus (39%); Ruminococcus (28%)
+ILEUSYN-PWY	L-isoleucine biosynthesis I (from threonine)	0.300281	0.113612	2.62923e-05	0.000542207				1.23138	1.05526	1.4369		higher	1	1	amino acid biosynthesis	Prevotella (96%); Succinatimonas (15%); Coprococcus (13%)
+COA-PWY	coenzyme A biosynthesis I (prokaryotic)	0.14897	0.0799297	3.56046e-05	0.000703001				1.10878	0.994682	1.23596		higher	1	1	cofactor / vitamin biosynthesis	Prevotella (110%); Succinatimonas (37%); Holdemanella (32%)
+PWY-7851	coenzyme A biosynthesis II (eukaryotic)	0.150468	0.0807629	3.80704e-05	0.000736029				1.10993	0.994589	1.23865		higher	1	1	cofactor / vitamin biosynthesis	Prevotella (91%); Succinatimonas (44%); Holdemanella (37%)
+PWY-7977	L-methionine biosynthesis IV	0.196172	0.0924618	4.25804e-05	0.000781247				1.14565	1.01041	1.299		higher	1	1	amino acid biosynthesis	Prevotella (147%); Coprococcus (29%); Roseburia (26%)
+PANTOSYN-PWY	superpathway of coenzyme A biosynthesis I (bacteria)	0.10776	0.0698119	4.45034e-05	0.000794214				1.07755	0.980051	1.18476		higher	1	1	cofactor / vitamin biosynthesis	Roseburia (93%); Succinatimonas (81%); Coprococcus (62%)
+PWY-7221	guanosine ribonucleotides de novo biosynthesis	0.246187	0.105913	4.84067e-05	0.000833557				1.18607	1.02712	1.36962		higher	1	1	nucleotide metabolism	Prevotella (124%); Roseburia (19%); Succinatimonas (11%)
+BRANCHED-CHAIN-AA-SYN-PWY	superpathway of branched chain amino acid biosynthesis	0.272327	0.113243	5.55786e-05	0.000921017				1.20775	1.03553	1.40862		higher	1	1	amino acid biosynthesis	Prevotella (87%); Coprococcus (18%); Succinatimonas (14%)
+PWY-1042	glycolysis IV	0.221545	0.100565	5.78836e-05	0.000942385				1.16598	1.01708	1.33668		higher	1	1	central carbon / energy metabolism / fermentation	Prevotella (118%); Roseburia (40%); Coprococcus (22%)
+TRPSYN-PWY	L-tryptophan biosynthesis	0.189665	0.0939811	6.37507e-05	0.00102001				1.1405	1.00379	1.29582		higher	1	1	amino acid biosynthesis	Coprococcus (56%); Ruminococcus (36%); Prevotella (27%)
+PYRIDNUCSYN-PWY	NAD de novo biosynthesis I (from aspartate)	0.0800619	0.0651801	6.58037e-05	0.00103501				1.05706	0.967483	1.15494		higher	1	1	cofactor / vitamin biosynthesis	Coprococcus (149%); Ruminococcus (35%); Lactobacillus (22%)
+PWY-6527	stachyose degradation	0.338081	0.132858	7.40849e-05	0.00114585				1.26407	1.05532	1.51412		higher	1	1	carbohydrate degradation	Roseburia (53%); Coprococcus (51%); Catenibacterium (12%)
+NONMEVIPP-PWY	methylerythritol phosphate pathway I	0.0725474	0.0673911	0.000123513	0.00174673				1.05157	0.959571	1.15239		higher	1	1	terpenoid / isoprenoid biosynthesis	Succinatimonas (95%); Roseburia (89%); Prevotella (70%)
+PWY-2942	L-lysine biosynthesis III	0.116821	0.0795214	0.000124228	0.00174673				1.08434	0.973302	1.20805		higher	1	1	amino acid biosynthesis	Blautia (135%); Dorea (31%); Asaccharobacter (18%)
+PWY-8178	pentose phosphate pathway (non-oxidative branch) II	0.206176	0.106959	0.00018383	0.00247238				1.15363	0.997603	1.33405		higher	1	1	central carbon / energy metabolism / fermentation	Prevotella (71%); Roseburia (65%); Coprococcus (32%)
+PWY-5103	L-isoleucine biosynthesis III	0.305409	0.135979	0.000235289	0.00307533				1.23577	1.02732	1.48651		higher	1	1	amino acid biosynthesis	Prevotella (95%); Succinatimonas (17%); Coprococcus (14%)
+DTDPRHAMSYN-PWY	dTDP-β-L-rhamnose biosynthesis	0.373807	0.154399	0.000241554	0.00311336				1.29577	1.05058	1.59818		higher	1	1	cell wall / LPS / capsule	Prevotella (116%); Faecalibacterium (7%); Succinatimonas (5%)
+PWY-3841	folate transformations II (plants)	0.0597076	0.0722232	0.000391636	0.00454645				1.04225	0.944845	1.14971		higher	1	1	cofactor / vitamin biosynthesis	Roseburia (226%); Prevotella (138%); Succinatimonas (87%)
+PWY-6317	D-galactose degradation I (Leloir pathway)	0.179519	0.109596	0.000475317	0.00531439				1.13251	0.975836	1.31433		higher	1	1	carbohydrate degradation	Roseburia (88%); Holdemanella (36%); Coprococcus (31%)
+PWY-6897	thiamine diphosphate salvage II	0.206041	0.117941	0.000522243	0.00576954				1.15352	0.982737	1.35398		higher	1	1	cofactor / vitamin biosynthesis	Prevotella (94%); Faecalibacterium (21%); Bifidobacterium (16%)
+GLYOXYLATE-BYPASS	glyoxylate cycle	-2.57959	0.600496	0.000695004	0.00724679	-0.861897	0.669399	0.395426	0.167289	0.0739884	0.378243	0.42236	lower	0.25	0.575	central carbon / energy metabolism / fermentation	Escherichia (54%)
+PANTO-PWY	phosphopantothenate biosynthesis I	0.0566891	0.076274	0.000703222	0.007251				1.04008	0.937696	1.15363		higher	1	1	cofactor / vitamin biosynthesis	Roseburia (142%); Succinatimonas (119%); Coprococcus (109%)
+COA-PWY-1	superpathway of coenzyme A biosynthesis III (mammals)	0.0691684	0.0814288	0.000858364	0.00865828				1.04911	0.939241	1.17183		higher	1	1	cofactor / vitamin biosynthesis	Succinatimonas (102%); Holdemanella (97%); Faecalibacterium (78%)
+PWY-724	superpathway of L-lysine, L-threonine and L-methionine biosynthesis II	0.0346967	0.07074	0.000898639	0.00896706				1.02434	0.93048	1.12767		higher	1	1	amino acid biosynthesis	Roseburia (302%); Coprococcus (242%); Faecalibacterium (176%)
+NONOXIPENT-PWY	pentose phosphate pathway (non-oxidative branch) I	0.189646	0.120722	0.00100057	0.00977398				1.14048	0.967968	1.34375		higher	1	1	central carbon / energy metabolism / fermentation	Roseburia (71%); Prevotella (46%); Coprococcus (31%)
+THRESYN-PWY	superpathway of L-threonine biosynthesis	0.0361493	0.0747996	0.00129947	0.0123052				1.02537	0.926294	1.13505		higher	1	1	amino acid biosynthesis	Holdemanella (263%); Roseburia (227%); Faecalibacterium (123%)
+ASPASN-PWY	superpathway of L-aspartate and L-asparagine biosynthesis	0.251368	0.144132	0.00135122	0.0126659				1.19034	0.978653	1.44781		higher	1	1	amino acid biosynthesis	Prevotella (139%); Blautia (12%); Streptococcus (5%)
+GLUTORN-PWY	L-ornithine biosynthesis I	0.132993	0.108969	0.00158066	0.0146097				1.09657	0.945673	1.27154		higher	1	1	amino acid biosynthesis	Roseburia (84%); Faecalibacterium (43%); Ruminococcus (26%)
+1CMET2-PWY	folate transformations III (E. coli)	0.0244136	0.0725772	0.00159007	0.0146097				1.01707	0.921568	1.12246		higher	1	1	cofactor / vitamin biosynthesis	Blautia (413%); Roseburia (388%); Prevotella (224%)
+PWY-5941	glycogen degradation II	0.111278	0.102205	0.00167071	0.0152002				1.08019	0.940146	1.24108		higher	1	1	carbohydrate degradation	Roseburia (106%); Coprococcus (53%); Faecalibacterium (40%)
+PWY-5695	inosine 5'-phosphate degradation	0.0329976	0.076731	0.00183129	0.0164994				1.02314	0.921851	1.13555		higher	1	1	nucleotide metabolism	Prevotella (431%); Roseburia (141%); Ruminococcus (66%)
+PWY-7357	thiamine phosphate formation from pyrithiamine and oxythiamine (yeast)	0.124475	0.108288	0.00188289	0.0167599				1.09011	0.940976	1.26288		higher	1	1	cofactor / vitamin biosynthesis	Prevotella (113%); Roseburia (54%); Coprococcus (46%)
+RIBOSYN2-PWY	flavin biosynthesis I (bacteria and plants)	0.0297874	0.0779598	0.002123	0.0182421				1.02086	0.918267	1.13492		higher	1	1	cofactor / vitamin biosynthesis	Roseburia (337%); Blautia (292%); Coprococcus (276%)
+PWY-7111	pyruvate fermentation to isobutanol (engineered)	0.204936	0.141764	0.00301817	0.0241453				1.15264	0.950711	1.39745		higher	1	1	central carbon / energy metabolism / fermentation	Roseburia (79%); Prevotella (54%); Coprococcus (28%)
+PWY-8187	L-arginine degradation XIII (reductive Stickland reaction)	-0.970564	0.232702	0.00356212	0.0274058				0.510306	0.371991	0.70005		lower	1	1	amino acid degradation / fermentation	Collinsella (25%); Escherichia (11%); Lactobacillus (4%)
+ARGSYN-PWY	L-arginine biosynthesis I (via L-ornithine)	0.0804268	0.103861	0.00392434	0.0296081				1.05733	0.918186	1.21756		higher	1	1	amino acid biosynthesis	Roseburia (109%); Faecalibacterium (89%); Catenibacterium (38%)
+PWY-7237	myo-, chiro- and scyllo-inositol degradation	0.378557	0.210557	0.00523094	0.0376303	-1.34728	1.0458	0.395426	1.30004	0.976618	1.73057	0.259947	higher	0.8	0.725	carbohydrate degradation	Blautia (81%); Agathobaculum (79%)
+FERMENTATION-PWY	mixed acid fermentation	0.444409	0.238555	0.00559729	0.039651	-1.43673	1.96192	0.638639	1.36076	0.984076	1.88162	0.237705	higher	0.95	0.95	central carbon / energy metabolism / fermentation	Coprococcus (31%); Haemophilus (5%); Faecalibacterium (1%)
+PWY-6936	seleno-amino acid biosynthesis (plants)	0.269626	0.183542	0.00741775	0.0491691				1.2055	0.939447	1.54689		higher	1	1	amino acid biosynthesis	Roseburia (74%); Holdemanella (44%); Coprococcus (28%)
+PWY-7345	superpathway of anaerobic sucrose degradation	-0.866519	0.220879	0.00845111	0.0552298				0.548468	0.406283	0.740414		lower	1	1	carbohydrate degradation	Escherichia (47%)
+GLYCOGENSYNTH-PWY	glycogen biosynthesis I (from ADP-D-Glucose)	0.0866237	0.118763	0.00876016	0.0566987				1.06188	0.903658	1.24781		higher	1	1	carbohydrate biosynthesis / storage	Roseburia (115%); Faecalibacterium (78%); Holdemanella (45%)
+PWY-5100	pyruvate fermentation to acetate and lactate II	0.212606	0.167275	0.00901679	0.0573122				1.15878	0.923221	1.45444		higher	1	1	central carbon / energy metabolism / fermentation	Holdemanella (46%); Roseburia (39%); Coprococcus (23%)
+ARGSYNBSUB-PWY	L-arginine biosynthesis II (acetyl cycle)	0.0730211	0.115933	0.00997123	0.0625223				1.05192	0.898626	1.23136		higher	1	1	amino acid biosynthesis	Roseburia (110%); Coprococcus (66%); Faecalibacterium (59%)
+PWY-6731	starch degradation III	-1.15531	0.3363	0.0101355	0.0631259	1.43673	1.96237	0.638639	0.448968	0.28431	0.708989	4.2069	lower	1	0.975	carbohydrate degradation	Eubacterium (22%); Fusicatenibacter (14%); Lachnospira (11%)
+CITRULBIO-PWY	L-citrulline biosynthesis	-1.27557	0.413173	0.0171791	0.090686	-1.34728	1.04581	0.395426	0.413061	0.235632	0.724092	0.259947	lower	0.8	0.975	amino acid biosynthesis	Alistipes (36%); Escherichia (15%); Flavonifractor (7%)
+PWY-4984	urea cycle	-1.29884	0.422685	0.0171991	0.090686	-1.34728	1.04581	0.395426	0.406452	0.228885	0.721775	0.259947	lower	0.8	0.975	amino acid degradation / fermentation	Alistipes (48%); Flavonifractor (12%); Coprococcus (2%)
+PWY-6305	superpathway of putrescine biosynthesis	-1.02614	0.312486	0.0173074	0.0907418	-1.43673	1.96237	0.638639	0.491021	0.321164	0.750711	0.237705	lower	0.95	1	amino acid degradation / fermentation	Escherichia (26%)
+PWY-6609	adenine and adenosine salvage III	-0.0315696	0.0822861	0.0185248	0.0955057				0.978355	0.874876	1.09407		lower	1	1	nucleotide metabolism	Bacteroides (261%); Oscillibacter (87%); Blautia (66%)
+PWY-6823	molybdopterin biosynthesis	0.229603	0.197231	0.0196615	0.100711				1.17251	0.896906	1.53281		higher	1	1	cofactor / vitamin biosynthesis	Roseburia (64%); Holdemanella (37%); Faecalibacterium (21%)
+GLUCOSE1PMETAB-PWY	glucose and glucose-1-phosphate degradation	0.497895	0.300868	0.0197515	0.100711	-0.597837	0.636327	0.550713	1.41215	0.938348	2.1252	0.55	higher	0.35	0.6	carbohydrate degradation	Fusicatenibacter (-6%)
+PWY-6628	superpathway of L-phenylalanine biosynthesis	0.125713	0.156345	0.0225013	0.103388				1.09105	0.882261	1.34924		higher	1	1	amino acid biosynthesis	Streptococcus (72%)
+PWY-5136	fatty acid β-oxidation II (plant peroxisome)	-1.61216	0.583028	0.0259454	0.11254	-1.13271	0.69812	0.284076	0.327107	0.148147	0.72225	0.322157	lower	0.55	0.7	fatty acid / lipid metabolism	Escherichia (43%); Coprococcus (19%)
+P41-PWY	pyruvate fermentation to acetate and (S)-lactate I	0.197213	0.192624	0.0259521	0.11254				1.14648	0.882501	1.48943		higher	1	1	central carbon / energy metabolism / fermentation	Holdemanella (58%); Roseburia (47%); Bifidobacterium (14%)
+PWY-6902	chitin degradation II (Vibrio)	-1.13347	0.384969	0.0270277	0.114558	-1.43673	1.96237	0.638639	0.455818	0.27018	0.769007	0.237705	lower	0.95	1	carbohydrate degradation	Bacteroides (76%); Fusicatenibacter (6%); Catenibacterium (5%)
+PWY-6545	pyrimidine deoxyribonucleotides de novo biosynthesis III	-1.49078	0.526635	0.0270348	0.114558	-1.2088	0.654785	0.205479	0.35582	0.173983	0.727705	0.298554	lower	0.3	0.575	nucleotide metabolism	(no same-direction contributor)
+OANTIGEN-PWY	O-antigen building blocks biosynthesis (E. coli)	0.109909	0.158244	0.0293812	0.123374				1.07916	0.8704	1.33799		higher	1	1	cell wall / LPS / capsule	Succinatimonas (123%); Collinsella (94%); Bifidobacterium (71%)
+PWY-7560	methylerythritol phosphate pathway II	0.0844478	0.146259	0.0296698	0.123469				1.06028	0.869212	1.29335		higher	1	1	terpenoid / isoprenoid biosynthesis	Prevotella (243%); Blautia (140%); Phascolarctobacterium (13%)
+HISDEG-PWY	L-histidine degradation I	-1.07469	0.367629	0.0305387	0.125955				0.474774	0.288124	0.782339		lower	1	1	amino acid degradation / fermentation	Bacteroides (67%); Alistipes (20%); Oscillibacter (15%)
+PWY-7184	pyrimidine deoxyribonucleotides de novo biosynthesis I	-1.49563	0.544793	0.0314932	0.128551	-1.2088	0.654785	0.205479	0.354627	0.169174	0.743379	0.298554	lower	0.3	0.575	nucleotide metabolism	Escherichia (33%)
+PWY-5005	biotin biosynthesis II	-1.07033	0.369888	0.0329127	0.132597	-0.321788	0.806031	0.824829	0.476209	0.288109	0.787115	0.724852	lower	0.8	0.9	cofactor / vitamin biosynthesis	Blautia (47%); Phascolarctobacterium (34%); Megamonas (9%)
+P108-PWY	pyruvate fermentation to propanoate I	1.29588	0.6769	0.0353606	0.140835	-0.424719	0.654785	0.681575	2.45527	0.978847	6.1586	0.653953	higher	0.3	0.35	central carbon / energy metabolism / fermentation	(no same-direction contributor)
+PWY-7238	sucrose biosynthesis II	0.0142938	0.118438	0.0358856	0.142316				1.00996	0.859849	1.18627		higher	1	1	carbohydrate biosynthesis / storage	Roseburia (263%); Coprococcus (108%); Ruminococcus (83%)
+PWY-6123	inosine-5'-phosphate biosynthesis I	-0.0542475	0.0874556	0.0430851	0.159186				0.963097	0.855203	1.0846		lower	1	1	nucleotide metabolism	Bacteroides (383%); Streptococcus (52%); Dialister (41%)
+PWY-7211	superpathway of pyrimidine deoxyribonucleotides de novo biosynthesis	-1.28151	0.479412	0.0433309	0.159186	-1.44809	0.673645	0.128551	0.411365	0.214469	0.789022	0.235018	lower	0.25	0.55	nucleotide metabolism	(no same-direction contributor)
+PWY-7456	β-(1,4)-mannan degradation	0.148544	0.193441	0.046531	0.168675				1.10845	0.85228	1.44162		higher	1	1	carbohydrate degradation	Coprococcus (130%); Roseburia (33%)
+PWY-5130	2-oxobutanoate degradation I	-1.11812	0.426636	0.0491875	0.177134	-1.00537	0.857791	0.45033	0.460694	0.258041	0.822499	0.365909	lower	0.75	0.9	central carbon / energy metabolism / fermentation	Alistipes (95%)
+PWY-7013	(S)-propane-1,2-diol degradation	-1.0263	0.379194	0.0492463	0.177134	-0.412764	0.916941	0.786516	0.490967	0.293306	0.821833	0.661818	lower	0.85	0.7	carbohydrate degradation	Eubacterium (46%); Flavonifractor (13%); Escherichia (8%)
+FUCCAT-PWY	fucose degradation	-0.959925	0.349708	0.0499269	0.178831	-0.612726	1.1335	0.732416	0.514084	0.319668	0.826739	0.541872	lower	0.9	0.9	carbohydrate degradation	Escherichia (31%); Blautia (11%); Ruminococcus (1%)
+PWY66-399	gluconeogenesis III	-0.798272	0.271478	0.0528605	0.184415	1.91837e-16	2.46877	1	0.575038	0.397667	0.831521	1	lower	1	0.85	central carbon / energy metabolism / fermentation	(no same-direction contributor)
+POLYISOPRENSYN-PWY	polyisoprenoid biosynthesis (E. coli)	-0.946696	0.348653	0.0544327	0.188483	-1.05082	0.754358	0.360662	0.518819	0.323076	0.833159	0.34965	lower	0.65	0.925	terpenoid / isoprenoid biosynthesis	Escherichia (63%)
+ARGININE-SYN4-PWY	L-ornithine biosynthesis II	-1.13367	0.446392	0.0550531	0.189923	-0.831897	0.765085	0.483	0.455754	0.248514	0.835815	0.435223	lower	0.7	0.925	amino acid biosynthesis	Bacteroides (87%); Escherichia (7%); Parabacteroides (3%)
+FUC-RHAMCAT-PWY	superpathway of fucose and rhamnose degradation	-0.883108	0.323203	0.0595653	0.200277	-0.831897	0.765085	0.483	0.542198	0.349512	0.841112	0.435223	lower	0.7	0.85	carbohydrate degradation	
+PWY-5022	4-aminobutanoate degradation V	-1.95611	0.854649	0.0620544	0.202769	-2.2465	0.754358	0.024038	0.257723	0.0807037	0.823022	0.105769	lower	0.15	0.45	amino acid degradation / fermentation	
+PWY-7118	chitin deacetylation	-2.43969	1.10275	0.0630696	0.205363	-1.86727	0.823691	0.103388	0.184323	0.0412037	0.824561	0.154545	lower	0.1	0.475	tRNA / other	
+PWY0-1296	purine ribonucleosides degradation	-0.0180509	0.118707	0.0638159	0.205479				0.987566	0.840478	1.16039		lower	1	1	nucleotide metabolism	
+PWY-7199	pyrimidine deoxyribonucleosides salvage	-0.0398449	0.107217	0.0657286	0.20747				0.972759	0.840902	1.12529		lower	1	1	nucleotide metabolism	
+PWY0-1586	peptidoglycan maturation (meso-diaminopimelate containing)	-0.0596459	0.100126	0.0759778	0.22892				0.9595	0.837469	1.09931		lower	1	1	cell wall / LPS / capsule	
+SER-GLYSYN-PWY	superpathway of L-serine and glycine biosynthesis I	-0.0453993	0.110411	0.0808464	0.240466				0.969022	0.834044	1.12584		lower	1	1	amino acid biosynthesis	
+PWY-7312	dTDP-β-D-fucofuranose biosynthesis	2.41852	1.45066	0.0811576	0.240621	-2.47999	0.998545	0.075909	5.34621	0.744958	38.3672	0.0837438	higher	0.05	0.525	cell wall / LPS / capsule	
+PWY-6630	superpathway of L-tyrosine biosynthesis	0.249862	0.281765	0.0815338	0.240966				1.18909	0.810904	1.74366		higher	1	1	amino acid biosynthesis	
+GLYCOLYSIS-E-D	superpathway of glycolysis and the Entner-Doudoroff pathway	-0.763367	0.288267	0.0853604	0.248967	-1.43673	1.96237	0.638639	0.58912	0.398218	0.871539	0.237705	lower	0.95	1	central carbon / energy metabolism / fermentation	
+PWY-6124	inosine-5'-phosphate biosynthesis II	-0.0780249	0.0959267	0.0958308	0.26706				0.947354	0.831598	1.07922		lower	1	1	nucleotide metabolism	
+PWY-5981	CDP-diacylglycerol biosynthesis III	1.10168	0.792201	0.0990848	0.27448	-2.38292	0.738045	0.0118972	2.14604	0.731518	6.29582	0.0922804	higher	0.25	0.6	fatty acid / lipid metabolism	
+ARG+POLYAMINE-SYN	superpathway of arginine and polyamine biosynthesis	-0.688541	0.257826	0.101855	0.280479	-2.04945	1.87897	0.483	0.620481	0.437126	0.880746	0.128806	lower	0.9	0.95	amino acid biosynthesis	
+PWY-7315	dTDP-N-acetylthomosamine biosynthesis	0.779884	0.616872	0.103956	0.284076	0.197886	0.62965	0.864553	1.71699	0.742681	3.96949	1.21882	higher	0.6	0.575	cell wall / LPS / capsule	
+GLUDEG-I-PWY	GABA shunt	-1.17238	0.566394	0.113848	0.299493	-1.32687	0.696808	0.192653	0.44369	0.20554	0.957773	0.265306	lower	0.5	0.775	amino acid degradation / fermentation	
+PWY-5845	superpathway of menaquinol-9 biosynthesis	1.48876	1.05577	0.115214	0.299493	-2.28211	1.0014	0.103388	2.80648	0.66871	11.7784	0.102069	higher	0.05	0.525	cofactor / vitamin biosynthesis	
+PWY-7242	D-fructuronate degradation	0.102647	0.220639	0.116348	0.301594				1.07374	0.795644	1.44904		higher	1	1	tRNA / other	
+PWY-5659	GDP-mannose biosynthesis	0.0222329	0.17171	0.122193	0.302541				1.01553	0.804231	1.28234		higher	1	1	cell wall / LPS / capsule	
+THISYNARA-PWY	superpathway of thiamine diphosphate biosynthesis III (eukaryotes)	0.0353294	0.182371	0.125403	0.305284				1.02479	0.799895	1.31292		higher	1	1	cofactor / vitamin biosynthesis	
+PWY-5862	superpathway of demethylmenaquinol-9 biosynthesis	1.5405	1.12205	0.126356	0.305284	-2.28211	1.0014	0.103388	2.90895	0.633442	13.3588	0.102069	higher	0.05	0.525	cofactor / vitamin biosynthesis	
+METH-ACETATE-PWY	methanogenesis from acetate	0.156706	0.263542	0.128454	0.30644	-8.47388e-16	2.46877	1	1.11474	0.779253	1.59466	1	higher	1	0.825	central carbon / energy metabolism / fermentation	
+PENTOSE-P-PWY	pentose phosphate pathway	-0.736946	0.312586	0.13045	0.30961				0.600008	0.392397	0.917463		lower	1	1	central carbon / energy metabolism / fermentation	
+PWY-7400	L-arginine biosynthesis IV (archaebacteria)	-0.622767	0.239699	0.134864	0.317649	-1.43673	1.96237	0.638639	0.649424	0.468923	0.899404	0.237705	lower	0.95	1	amino acid biosynthesis	
+PWY-5188	tetrapyrrole biosynthesis I (from glutamate)	0.0968754	0.230147	0.137923	0.323213				1.06945	0.782297	1.46202		higher	1	1	cofactor / vitamin biosynthesis	
+PWY-7663	gondoate biosynthesis (anaerobic)	0.0682138	0.218107	0.15018	0.344969				1.04842	0.779556	1.41001		higher	1	1	tRNA / other	
+PWY-5973	cis-vaccenate biosynthesis	0.047054	0.204739	0.153242	0.349406				1.03315	0.782285	1.36447		higher	1	1	fatty acid / lipid metabolism	
+PWY0-1477	ethanolamine utilization	-0.963397	0.489672	0.154445	0.351286	-3.05482	1.81663	0.260714	0.512848	0.263677	0.99748	0.0471312	lower	0.75	0.925	central carbon / energy metabolism / fermentation	
+PWY-8131	5'-deoxyadenosine degradation II	-0.749756	0.342121	0.156252	0.352935	-2.46222	1.84529	0.377573	0.594704	0.373631	0.946583	0.0852459	lower	0.85	0.85	nucleotide metabolism	
+PWY-6901	superpathway of glucose and xylose degradation	-0.625168	0.261911	0.166476	0.36609				0.648344	0.454228	0.925418		lower	1	1	carbohydrate degradation	
+PWY-6284	superpathway of unsaturated fatty acids biosynthesis (E. coli)	0.195224	0.318806	0.167872	0.368288	-1.00537	0.857791	0.45033	1.1449	0.742449	1.76551	0.365909	higher	0.75	0.725	fatty acid / lipid metabolism	
+PWY-6549	L-glutamine biosynthesis III	0.0922254	0.24573	0.169111	0.369259	-2.04945	1.87897	0.483	1.06601	0.763444	1.4885	0.128806	higher	0.9	0.9	amino acid biosynthesis	
+PWY-I9	L-cysteine biosynthesis VI (from L-methionine)	-0.824836	0.41624	0.177036	0.377573	-2.406e-15	2.46949	1	0.564546	0.320708	0.993777	1	lower	1	0.95	amino acid biosynthesis	
+PWY-6531	mannitol cycle	-1.09428	0.612835	0.180007	0.377573	-1.63352	0.674777	0.0840356	0.468368	0.203706	1.07689	0.195241	lower	0.3	0.775	tRNA / other	
+PWY0-301	L-ascorbate degradation I (bacterial, anaerobic)	-1.39477	0.844914	0.198565	0.395426	-1.66938	0.827146	0.159186	0.380305	0.120675	1.19853	0.188364	lower	0.1	0.375	carbohydrate degradation	
+UDPNAGSYN-PWY	UDP-N-acetyl-D-glucosamine biosynthesis I	0.023187	0.211811	0.20104	0.399497				1.0162	0.762092	1.35504		higher	1	1	cell wall / LPS / capsule	
+P461-PWY	hexitol fermentation to lactate, formate, ethanol and acetate	-0.929248	0.526526	0.206528	0.40594	-3.29411	1.80972	0.209786	0.525132	0.256808	1.07381	0.037101	lower	0.7	0.85	carbohydrate degradation	
+PWY-6606	guanosine nucleotides degradation II	-0.588891	0.260052	0.206998	0.40594				0.664854	0.466971	0.94659		lower	1	1	nucleotide metabolism	
+PWY0-162	superpathway of pyrimidine ribonucleotides de novo biosynthesis	-0.619165	0.28696	0.211096	0.410686				0.651048	0.44086	0.961445		lower	1	1	nucleotide metabolism	
+PWY-7220	adenosine deoxyribonucleotides de novo biosynthesis II	-0.535943	0.22075	0.212733	0.412623				0.689708	0.510997	0.930918		lower	1	1	nucleotide metabolism	
+PWY-7883	anhydromuropeptides recycling II	-0.874656	0.487887	0.213381	0.412623	-0.586198	0.62965	0.550713	0.545384	0.281086	1.05819	0.556439	lower	0.45	0.65	tRNA / other	
+PWY-7222	guanosine deoxyribonucleotides de novo biosynthesis II	-0.535943	0.22075	0.213426	0.412623				0.689708	0.510997	0.930918		lower	1	1	nucleotide metabolism	
+POLYAMSYN-PWY	superpathway of polyamine biosynthesis I	-0.598267	0.279592	0.227282	0.432208	-2.04945	1.87897	0.483	0.660547	0.451792	0.965758	0.128806	lower	0.9	0.95	amino acid degradation / fermentation	
+PWY-7198	pyrimidine deoxyribonucleotides de novo biosynthesis IV	-0.597851	0.280348	0.228552	0.433735	1.32103e-15	2.46877	1	0.660737	0.451459	0.967029	1	lower	1	0.875	nucleotide metabolism	
+GALACTUROCAT-PWY	D-galacturonate degradation I	0.0232169	0.229271	0.236481	0.44783				1.01622	0.744243	1.3876		higher	1	1	carbohydrate degradation	
+PWY-5896	superpathway of menaquinol-10 biosynthesis	-1.427	0.923915	0.23973	0.45033	-1.34728	1.0458	0.395426	0.371903	0.105999	1.30484	0.259947	lower	0.05	0.25	cofactor / vitamin biosynthesis	
+PWY-5850	superpathway of menaquinol-6 biosynthesis	-1.427	0.923915	0.240108	0.45033	-1.34728	1.0458	0.395426	0.371903	0.105999	1.30484	0.259947	lower	0.05	0.25	cofactor / vitamin biosynthesis	
+PWY-5030	L-histidine degradation III	-0.718228	0.393841	0.244963	0.456476	-1.46359	0.833355	0.235862	0.607843	0.355974	1.03792	0.231405	lower	0.65	0.95	amino acid degradation / fermentation	
+PWY-5121	superpathway of geranylgeranyl diphosphate biosynthesis II (via MEP)	-0.632608	0.32454	0.251114	0.465353	-0.612726	1.13351	0.732416	0.645009	0.415032	1.00242	0.541872	lower	0.9	0.975	terpenoid / isoprenoid biosynthesis	
+GLUCUROCAT-PWY	superpathway of β-D-glucuronosides degradation	-0.0169641	0.201122	0.25123	0.465353				0.98831	0.752017	1.29885		lower	1	1	tRNA / other	
+PWY-6859	all-trans-farnesol biosynthesis	-0.812794	0.482127	0.252843	0.467407	-0.934829	0.702193	0.377573	0.569278	0.295706	1.09595	0.392653	lower	0.6	0.9	terpenoid / isoprenoid biosynthesis	
+PWY-7234	inosine-5'-phosphate biosynthesis III	-0.700039	0.392078	0.26096	0.479546	6.37342e-15	2.46949	1	0.615555	0.361355	1.04858	1	lower	1	0.975	nucleotide metabolism	
+PWY-5667	CDP-diacylglycerol biosynthesis I	-0.138885	0.0967173	0.269761	0.483				0.908221	0.796391	1.03575		lower	1	1	fatty acid / lipid metabolism	
+PWY0-1319	CDP-diacylglycerol biosynthesis II	-0.138885	0.0966928	0.272612	0.483				0.908221	0.796418	1.03572		lower	1	1	fatty acid / lipid metabolism	
+LACTOSECAT-PWY	lactose and galactose degradation I	0.0396805	0.263288	0.27382	0.483	-5.942e-16	2.46877	1	1.02789	0.718786	1.46991	1	higher	1	0.725	carbohydrate degradation	
+PWY0-1061	superpathway of L-alanine biosynthesis	0.163747	0.377602	0.274073	0.483	1.43673	1.96192	0.638639	1.12019	0.670657	1.87105	4.2069	higher	1	0.9	amino acid biosynthesis	
+BIOTIN-BIOSYNTHESIS-PWY	biotin biosynthesis I	-0.611162	0.326424	0.281319	0.48797	-0.412764	0.916956	0.786516	0.654669	0.42017	1.02004	0.661818	lower	0.85	0.95	cofactor / vitamin biosynthesis	
+HEXITOLDEGSUPER-PWY	superpathway of hexitol degradation (bacteria)	-1.08161	0.748094	0.283679	0.491146	-1.13271	0.69812	0.284076	0.4725	0.171007	1.30554	0.322157	lower	0.2	0.4	carbohydrate degradation	
+GALACTITOLCAT-PWY	galactitol degradation	-1.24523	0.90088	0.286465	0.494125	-1.13271	0.69812	0.284076	0.421841	0.124055	1.43445	0.322157	lower	0.2	0.4	carbohydrate degradation	
+PWY-6608	guanosine nucleotides degradation III	-0.543411	0.267011	0.287246	0.494553				0.686147	0.477392	0.986185		lower	1	1	nucleotide metabolism	
+PWY-8004	Entner-Doudoroff pathway I	-0.581759	0.30573	0.29136	0.500708	-1.43673	1.96237	0.638639	0.668149	0.441049	1.01218	0.237705	lower	0.95	1	central carbon / energy metabolism / fermentation	
+PWY-6519	8-amino-7-oxononanoate biosynthesis I	-0.621704	0.3473	0.296112	0.507332	-0.412764	0.916956	0.786516	0.649903	0.405448	1.04175	0.661818	lower	0.85	0.95	tRNA / other	
+P185-PWY	formaldehyde assimilation III (dihydroxyacetone cycle)	-0.598658	0.325124	0.296308	0.507332	-1.05082	0.754358	0.360662	0.660368	0.424577	1.02711	0.34965	lower	0.65	0.8	central carbon / energy metabolism / fermentation	
+FOLSYN-PWY	superpathway of tetrahydrofolate biosynthesis and salvage	0.124615	0.361078	0.301943	0.515064	-2.28211	1.0014	0.103388	1.09022	0.667529	1.78055	0.102069	higher	0.6	0.775	cofactor / vitamin biosynthesis	
+P124-PWY	Bifidobacterium shunt	0.214209	0.446177	0.303723	0.515064	2.79291e-16	0.710939	1	1.16007	0.632748	2.12685	1	higher	0.75	0.425	carbohydrate degradation	
+PWY-6612	superpathway of tetrahydrofolate biosynthesis	0.129445	0.371231	0.309306	0.521883	-2.28211	1.0014	0.103388	1.09387	0.660593	1.81134	0.102069	higher	0.6	0.775	cofactor / vitamin biosynthesis	
+PWY-7761	NAD salvage pathway II (PNC IV cycle)	0.0360013	0.282677	0.311535	0.524691				1.02527	0.698317	1.5053		higher	1	1	cofactor / vitamin biosynthesis	
+PWY-6961	L-ascorbate degradation II (bacterial, aerobic)	-1.92015	1.5836	0.31516	0.528876	-2.28211	1.0014	0.103388	0.264227	0.0307344	2.27159	0.102069	lower	0.05	0.325	carbohydrate degradation	
+PWY-2941	L-lysine biosynthesis II	-0.00527993	0.242872	0.31802	0.531752				0.996347	0.716327	1.38583		lower	1	1	amino acid biosynthesis	
+PWY4LZ-257	superpathway of fermentation (Chlamydomonas reinhardtii)	-0.929001	0.674579	0.324155	0.536423	-1.71891	0.702193	0.0799036	0.525222	0.210053	1.31328	0.179261	lower	0.4	0.7	central carbon / energy metabolism / fermentation	
+PWY-5484	glycolysis II (from fructose 6-phosphate)	-0.438588	0.184266	0.331809	0.545956				0.737857	0.574449	0.947746		lower	1	1	central carbon / energy metabolism / fermentation	
+PWY-6126	superpathway of adenosine nucleotides de novo biosynthesis II	-0.428542	0.176022	0.335934	0.546386				0.743012	0.584979	0.943739		lower	1	1	nucleotide metabolism	
+PWY-5690	TCA cycle II (plants and fungi)	-0.00422737	0.253656	0.339362	0.546386	-0.816761	0.649007	0.40594	0.997074	0.706424	1.40731	0.44186	lower	0.5	0.6	central carbon / energy metabolism / fermentation	
+PWY-5367	petroselinate biosynthesis	0.141334	0.408638	0.339724	0.546386	-1.02549	1.07676	0.546386	1.10292	0.633056	1.92154	0.358621	higher	0.85	0.75	tRNA / other	
+PWY-6507	4-deoxy-L-threo-hex-4-enopyranuronate degradation	-0.0298016	0.231725	0.34069	0.546386				0.979555	0.715001	1.342		lower	1	1	tRNA / other	
+P4-PWY	superpathway of L-lysine, L-threonine and L-methionine biosynthesis I	-0.622759	0.383884	0.345234	0.550713	-0.205795	0.642219	0.864553	0.649428	0.385507	1.09403	0.814	lower	0.6	0.525	amino acid biosynthesis	
+PHOSLIPSYN-PWY	superpathway of phospholipid biosynthesis I (bacteria)	-0.0187978	0.247422	0.349059	0.550713				0.987055	0.705273	1.38142		lower	1	1	fatty acid / lipid metabolism	
+SALVADEHYPOX-PWY	adenosine nucleotides degradation II	-0.532785	0.293842	0.349582	0.550713				0.691219	0.463707	1.03036		lower	1	1	nucleotide metabolism	
+PWY-6125	superpathway of guanosine nucleotides de novo biosynthesis II	-0.438352	0.192745	0.350269	0.550713				0.737977	0.567963	0.958884		lower	1	1	nucleotide metabolism	
+PWY0-781	aspartate superpathway	-0.616541	0.3818	0.350514	0.550713	-0.205795	0.642219	0.864553	0.652233	0.38827	1.09565	0.814	lower	0.6	0.525	tRNA / other	
+PWY-7229	superpathway of adenosine nucleotides de novo biosynthesis I	-0.400652	0.151105	0.35191	0.550713				0.757516	0.616932	0.930136		lower	1	1	nucleotide metabolism	
+PWY0-1479	tRNA processing	0.0116721	0.286273	0.36391	0.567602	1.43673	1.96237	0.638639	1.00812	0.683293	1.48737	4.2069	higher	1	0.975	tRNA / other	
+PWY-6703	preQ0 biosynthesis	-0.10439	0.160092	0.363926	0.567602				0.930198	0.748373	1.1562		lower	1	1	tRNA / other	
+HOMOSER-METSYN-PWY	L-methionine biosynthesis I	-0.693157	0.478175	0.365842	0.569633	-0.424719	0.654785	0.681575	0.618499	0.323003	1.18433	0.653953	lower	0.6	0.575	amino acid biosynthesis	
+P161-PWY	acetylene degradation (anaerobic)	-0.892341	0.700773	0.368005	0.572041	-2.0407	0.747511	0.0438624	0.538739	0.207926	1.39588	0.129938	lower	0.4	0.75	tRNA / other	
+PWY-6807	xyloglucan degradation II (exoglucanase)	-1.77582	1.65791	0.374969	0.58092	-1.6181	1.02686	0.299493	0.292028	0.0307061	2.77732	0.198276	lower	0.05	0.375	tRNA / other	
+PWY-7228	superpathway of guanosine nucleotides de novo biosynthesis I	-0.418312	0.181882	0.378711	0.58574				0.7483	0.58447	0.958052		lower	1	1	nucleotide metabolism	
+PWY-7323	superpathway of GDP-mannose-derived O-antigen building blocks biosynthesis	-0.484806	0.25931	0.380587	0.587233				0.714593	0.502413	1.01638		lower	1	1	cell wall / LPS / capsule	
+PWY-6147	6-hydroxymethyl-dihydropterin diphosphate biosynthesis I	0.00332908	0.287831	0.380942	0.587233	-1.43673	1.96237	0.638639	1.00231	0.677917	1.48193	0.237705	higher	0.95	1	cofactor / vitamin biosynthesis	
+METSYN-PWY	superpathway of L-homoserine and L-methionine biosynthesis	-0.664215	0.462155	0.382406	0.588512	-0.424719	0.654785	0.681575	0.631032	0.336799	1.18231	0.653953	lower	0.6	0.575	amino acid biosynthesis	
+PYRIDOXSYN-PWY	pyridoxal 5'-phosphate biosynthesis I	-0.665408	0.467083	0.383068	0.588555	-1.05082	0.754358	0.360662	0.63051	0.334276	1.18927	0.34965	lower	0.65	0.925	cofactor / vitamin biosynthesis	
+PWY0-1297	superpathway of purine deoxyribonucleosides degradation	-0.605934	0.400746	0.384487	0.588785	4.45224e-15	2.46877	1	0.657046	0.381196	1.13251	1	lower	1	0.9	nucleotide metabolism	
+MET-SAM-PWY	superpathway of S-adenosyl-L-methionine biosynthesis	-0.65015	0.453914	0.389001	0.593738	-0.424719	0.654785	0.681575	0.637214	0.343928	1.1806	0.653953	lower	0.6	0.575	cofactor / vitamin biosynthesis	
+PWY-7392	taxadiene biosynthesis (engineered)	-0.627716	0.43271	0.392499	0.596358	-0.934829	0.702193	0.377573	0.6472	0.359527	1.16505	0.392653	lower	0.6	0.9	tRNA / other	
+PWY-5347	superpathway of L-methionine biosynthesis (transsulfuration)	-0.647703	0.454467	0.392869	0.596358	-0.424719	0.654785	0.681575	0.638296	0.344253	1.18349	0.653953	lower	0.6	0.575	amino acid biosynthesis	
+PPGPPMET-PWY	ppGpp metabolism	-0.578524	0.375604	0.393288	0.596358	0.612726	1.1335	0.732416	0.669649	0.402007	1.11548	1.84545	lower	0.95	0.725	nucleotide metabolism	
+PWY-6906	chitin derivatives degradation	-0.722588	0.543204	0.394844	0.597741	-1.71891	0.702193	0.0799036	0.606009	0.28972	1.26759	0.179261	lower	0.2	0.775	carbohydrate degradation	
+PWY-5676	acetyl-CoA fermentation to butanoate II	-0.581766	0.395232	0.411209	0.61848	6.8966e-16	1.26627	1	0.668145	0.39055	1.14305	1	lower	0.95	0.9	central carbon / energy metabolism / fermentation	
+PWY-7858	(5Z)-dodecenoate biosynthesis II	0.503435	0.898526	0.413343	0.620467	-0.270818	0.738045	0.845824	1.41758	0.418217	4.80503	0.762755	higher	0.2	0.325	fatty acid / lipid metabolism	
+PWY-6353	purine nucleotides degradation II (aerobic)	-0.454245	0.240379	0.413868	0.620467				0.729892	0.526539	1.01178		lower	1	1	nucleotide metabolism	
+PWY-702	L-methionine biosynthesis II	-0.527539	0.3332	0.416345	0.62252	1.26791e-15	2.46949	1	0.693737	0.441164	1.09091	1	lower	1	0.975	amino acid biosynthesis	
+PWY0-1298	superpathway of pyrimidine deoxyribonucleosides degradation	-0.72984	0.580512	0.417005	0.62252	-1.46359	0.833338	0.235862	0.602971	0.27402	1.32681	0.231405	lower	0.65	0.825	nucleotide metabolism	
+PWY4FS-7	phosphatidylglycerol biosynthesis I (plastidic)	-0.0146372	0.294347	0.424445	0.626541				0.989906	0.663627	1.4766		lower	1	1	fatty acid / lipid metabolism	
+PWY4FS-8	phosphatidylglycerol biosynthesis II (non-plastidic)	-0.0146372	0.294344	0.425346	0.626541				0.989906	0.663629	1.4766		lower	1	1	fatty acid / lipid metabolism	
+PWY-7185	UTP and CTP dephosphorylation I	-0.901052	0.802963	0.428952	0.630851	-1.25021	0.669399	0.202769	0.535496	0.179884	1.59412	0.286445	lower	0.25	0.475	tRNA / other	
+PWY66-409	superpathway of purine nucleotide salvage	-0.503443	0.317339	0.436334	0.638639	4.45224e-15	2.46877	1	0.705421	0.458366	1.08564	1	lower	1	0.9	nucleotide metabolism	
+PWY-7210	pyrimidine deoxyribonucleotides biosynthesis from CTP	-0.849577	0.754008	0.437685	0.638639	-1.25021	0.669399	0.202769	0.554947	0.199238	1.54572	0.286445	lower	0.25	0.475	nucleotide metabolism	
+PWY-821	superpathway of sulfur amino acid biosynthesis (Saccharomyces cerevisiae)	-0.777028	0.667013	0.440911	0.638639	-1.32687	0.696808	0.192653	0.583568	0.235798	1.44425	0.265306	lower	0.2	0.525	amino acid biosynthesis	
+PWY-5913	partial TCA cycle (obligate autotrophs)	0.0611749	0.417495	0.454638	0.638639	-2.46222	1.84529	0.377573	1.04332	0.591678	1.83969	0.0852459	higher	0.85	0.875	central carbon / energy metabolism / fermentation	
+CENTFERM-PWY	pyruvate fermentation to butanoate	-0.486648	0.327205	0.481004	0.652974	-0.612726	1.1335	0.732416	0.713681	0.457559	1.11317	0.541872	lower	0.9	0.875	central carbon / energy metabolism / fermentation	
+ANAEROFRUCAT-PWY	homolactic fermentation	-0.368894	0.158105	0.481287	0.652974				0.774376	0.624693	0.959924		lower	1	1	carbohydrate degradation	
+PWY-7197	pyrimidine deoxyribonucleotide phosphorylation	-0.386645	0.189759	0.494256	0.667641				0.764906	0.591081	0.989851		lower	1	1	nucleotide metabolism	
+PWY-7208	superpathway of pyrimidine nucleobases salvage	-0.385304	0.189539	0.498181	0.67099				0.765618	0.591808	0.990475		lower	1	1	nucleotide metabolism	
+PWY-6590	superpathway of Clostridium acetobutylicum acidogenic fermentation	-0.46963	0.318797	0.503205	0.674818	-0.612726	1.1335	0.732416	0.72215	0.468308	1.11358	0.541872	lower	0.9	0.875	central carbon / energy metabolism / fermentation	
+PWY-841	superpathway of purine nucleotides de novo biosynthesis I	-0.346521	0.133875	0.507481	0.67957				0.786478	0.655689	0.943355		lower	1	1	nucleotide metabolism	
+PWY-5723	Rubisco shunt	-1.05215	1.1988	0.514033	0.681575	-1.66938	0.827146	0.159186	0.482247	0.0946143	2.45801	0.188364	lower	0.1	0.45	tRNA / other	
+COLANSYN-PWY	colanic acid building blocks biosynthesis	-0.33058	0.111708	0.518985	0.682423				0.795216	0.683244	0.92554		lower	1	1	cell wall / LPS / capsule	
+P441-PWY	superpathway of N-acetylneuraminate degradation	-0.488628	0.36535	0.52423	0.68656	-3.14575e-16	2.46877	1	0.712703	0.433855	1.17077	1	lower	1	0.85	carbohydrate degradation	
+P164-PWY	purine nucleobases degradation I (anaerobic)	-0.433021	0.279374	0.525904	0.68656	9.65341e-16	2.46877	1	0.740709	0.506771	1.08264	1	lower	1	0.725	nucleotide metabolism	
+PWY-5989	stearate biosynthesis II (bacteria and plants)	-0.454752	0.31692	0.530501	0.688345				0.729635	0.47437	1.12226		lower	1	1	fatty acid / lipid metabolism	
+PWY-6285	superpathway of fatty acids biosynthesis (E. coli)	0.268259	0.814391	0.53232	0.688345	-0.270818	0.738045	0.845824	1.20435	0.398334	3.64133	0.762755	higher	0.2	0.3	fatty acid / lipid metabolism	
+PWY-6803	phosphatidylcholine acyl editing	-0.951763	1.11729	0.539097	0.694836	-1.66938	0.827146	0.159186	0.517	0.11331	2.35893	0.188364	lower	0.1	0.5	amino acid degradation / fermentation	
+HEME-BIOSYNTHESIS-II	heme b biosynthesis I (aerobic)	-0.633499	0.615728	0.542056	0.696817	-1.4146	0.66259	0.132597	0.644611	0.279259	1.48795	0.243023	lower	0.35	0.65	cofactor / vitamin biosynthesis	
+P42-PWY	incomplete reductive TCA cycle	-0.509065	0.414694	0.542136	0.696817	-1.84281	0.743667	0.076152	0.702678	0.400017	1.23434	0.158371	lower	0.45	0.85	central carbon / energy metabolism / fermentation	
+PWY-7209	superpathway of pyrimidine ribonucleosides degradation	-0.517593	0.431929	0.547125	0.701287	-0.403681	0.637763	0.68656	0.698536	0.388457	1.25613	0.667857	lower	0.55	0.425	nucleotide metabolism	
+PWY-7328	superpathway of UDP-glucose-derived O-antigen building blocks biosynthesis	-0.125222	0.211242	0.548347	0.701884				0.916863	0.688125	1.22163		lower	1	1	cell wall / LPS / capsule	
+THISYN-PWY	superpathway of thiamine diphosphate biosynthesis I	-0.147032	0.175455	0.550886	0.703248				0.903107	0.711569	1.1462		lower	1	1	cofactor / vitamin biosynthesis	
+PWY-8073	lipid IVA biosynthesis (P. putida)	-0.51615	0.436661	0.551086	0.703248	-1.4545	0.743687	0.178831	0.699235	0.386354	1.2655	0.233516	lower	0.55	0.925	cell wall / LPS / capsule	
+NAGLIPASYN-PWY	lipid IVA biosynthesis (E. coli)	-0.51615	0.436661	0.551686	0.703248	-1.4545	0.743687	0.178831	0.699235	0.386354	1.2655	0.233516	lower	0.55	0.925	cell wall / LPS / capsule	
+PWY-5497	purine nucleobases degradation II (anaerobic)	-0.513845	0.447903	0.56426	0.715347	-1.66938	0.827163	0.159186	0.700353	0.381106	1.28703	0.188364	lower	0.6	0.95	nucleotide metabolism	
+PWY-1269	CMP-3-deoxy-D-manno-octulosonate biosynthesis	-0.0110127	0.422473	0.569872	0.720509				0.992396	0.559008	1.76178		lower	1	1	cell wall / LPS / capsule	
+PWY0-1415	superpathway of heme b biosynthesis from uroporphyrinogen-III	-0.824339	0.986437	0.570662	0.720509	-0.51011	0.720871	0.652219	0.564741	0.147854	2.15708	0.60043	lower	0.2	0.375	cofactor / vitamin biosynthesis	
+PYRIDNUCSAL-PWY	NAD salvage pathway I (PNC VI cycle)	-0.0118319	0.424023	0.574197	0.723987	-1.86727	0.823691	0.103388	0.991832	0.557515	1.76449	0.154545	lower	0.55	0.65	cofactor / vitamin biosynthesis	
+PWY-7115	C4 photosynthetic carbon assimilation cycle, NAD-ME type	-0.078049	0.314841	0.579764	0.730015	1.43673	1.96192	0.638639	0.947338	0.617651	1.453	4.2069	lower	1	0.825	cofactor / vitamin biosynthesis	
+PWY-5840	superpathway of menaquinol-7 biosynthesis	-0.574816	0.582571	0.589265	0.732416	-1.05082	0.754358	0.360662	0.671372	0.304254	1.48146	0.34965	lower	0.15	0.375	cofactor / vitamin biosynthesis	
+GLYCOCAT-PWY	glycogen degradation I	-0.491708	0.440951	0.591142	0.732416	-5.16709e-16	1.26627	1	0.711183	0.390671	1.29464	1	lower	0.95	0.975	carbohydrate degradation	
+PWY-5675	nitrate reduction V (assimilatory)	-0.883286	1.15646	0.592932	0.733654	-1.66938	0.827146	0.159186	0.542131	0.11266	2.60878	0.188364	lower	0.1	0.45	central carbon / energy metabolism / fermentation	
+PWY-621	sucrose degradation III (sucrose invertase)	-0.38468	0.254124	0.61036	0.750679				0.765949	0.542328	1.08178		lower	1	1	carbohydrate degradation	
+GLCMANNANAUT-PWY	superpathway of N-acetylglucosamine, N-acetylmannosamine and N-acetylneuraminate degradation	-0.158667	0.19608	0.633442	0.771436				0.895852	0.68635	1.1693		lower	1	1	carbohydrate degradation	
+PWY-7992	superpathway of menaquinol-8 biosynthesis III	0.00296969	0.543361	0.645749	0.78334	-0.270818	0.738045	0.845824	1.00206	0.478962	2.09646	0.762755	higher	0.2	0.3	cofactor / vitamin biosynthesis	
+PWY-6168	flavin biosynthesis III (fungi)	-0.0734451	0.394658	0.65042	0.786516	-2.11211	0.710939	0.0241453	0.950366	0.555949	1.6246	0.120983	lower	0.25	0.875	cofactor / vitamin biosynthesis	
+PWY-5918	superpathway of heme b biosynthesis from glutamate	-0.519563	0.581922	0.652192	0.786516	-1.05605	0.668031	0.299493	0.697583	0.316411	1.53795	0.347826	lower	0.25	0.475	cofactor / vitamin biosynthesis	
+GALACTARDEG-PWY	D-galactarate degradation I	-0.594971	0.76022	0.655994	0.788641	-1.2088	0.654785	0.205479	0.662058	0.235696	1.85969	0.298554	lower	0.3	0.75	carbohydrate degradation	
+GLUCARGALACTSUPER-PWY	superpathway of D-glucarate and D-galactarate degradation	-0.594971	0.76022	0.656068	0.788641	-1.2088	0.654785	0.205479	0.662058	0.235696	1.85969	0.298554	lower	0.3	0.75	carbohydrate degradation	
+P105-PWY	TCA cycle IV (2-oxoglutarate decarboxylase)	-0.530282	0.629121	0.664324	0.797532	-1.05605	0.668031	0.299493	0.692419	0.294562	1.62765	0.347826	lower	0.25	0.5	central carbon / energy metabolism / fermentation	
+PWY66-429	fatty acid biosynthesis initiation (mitochondria)	-0.197226	0.126636	0.668655	0.801695				0.872226	0.734364	1.03597		lower	1	1	fatty acid / lipid metabolism	
+PWY-1861	formaldehyde assimilation II (assimilatory RuMP Cycle)	-0.0676044	0.4556	0.685008	0.820242	-3.51304	1.80521	0.180865	0.954221	0.51385	1.77199	0.0298063	lower	0.65	0.65	tRNA / other	
+HEME-BIOSYNTHESIS-II-1	heme b biosynthesis V (aerobic)	-0.585027	0.897184	0.715488	0.846905	-0.664011	0.673645	0.536423	0.666637	0.197031	2.25551	0.514783	lower	0.25	0.425	cofactor / vitamin biosynthesis	
+PWY-6969	TCA cycle V (2-oxoglutarate synthase)	-0.169282	0.232065	0.718977	0.848869	-1.43673	1.96192	0.638639	0.889285	0.648811	1.21889	0.237705	lower	0.95	0.975	central carbon / energy metabolism / fermentation	
+PWY0-1261	anhydromuropeptides recycling I	-0.415581	0.452378	0.721803	0.849321	-3.05482	1.81663	0.260714	0.749717	0.405496	1.38615	0.0471312	lower	0.75	1	tRNA / other	
+PWY-6892	thiazole component of thiamine diphosphate biosynthesis I	-0.346123	0.257066	0.722106	0.849321				0.786695	0.554795	1.11553		lower	1	1	cofactor / vitamin biosynthesis	
+GLYCOLYSIS	glycolysis I (from glucose 6-phosphate)	-0.317736	0.177114	0.724042	0.84983				0.802328	0.630742	1.02059		lower	1	1	central carbon / energy metabolism / fermentation	
+PWY-241	C4 photosynthetic carbon assimilation cycle, NADP-ME type	-0.0989403	0.456796	0.735928	0.8623	-2.04945	1.87897	0.483	0.933719	0.501993	1.73674	0.128806	lower	0.9	0.8	central carbon / energy metabolism / fermentation	
+COBALSYN-PWY	superpathway of adenosylcobalamin salvage from cobinamide I	-0.330367	0.229806	0.741059	0.864553	1.43673	1.96237	0.638639	0.795334	0.582049	1.08677	4.2069	lower	1	0.975	cofactor / vitamin biosynthesis	
+PWY-4041	γ-glutamyl cycle	-0.374571	0.388919	0.757154	0.865029	-1.43673	1.96237	0.638639	0.771335	0.454751	1.30831	0.237705	lower	0.95	1	tRNA / other	
+PWY0-1241	ADP-L-glycero-β-D-manno-heptose biosynthesis	-0.129936	0.413767	0.765577	0.871725	-2.784	1.8274	0.305284	0.913872	0.520901	1.6033	0.0617907	lower	0.8	1	cell wall / LPS / capsule	
+PWY-7282	4-amino-2-methyl-5-diphosphomethylpyrimidine biosynthesis II	-0.347125	0.317745	0.770723	0.876509	-1.05082	0.754358	0.360662	0.786149	0.51054	1.21054	0.34965	lower	0.65	0.925	nucleotide metabolism	
+PWY-6470	peptidoglycan biosynthesis V (β-lactam resistance)	-0.339519	0.309426	0.782967	0.88592	2.0714e-15	2.46877	1	0.790305	0.519072	1.20327	1	lower	1	0.75	cell wall / LPS / capsule	
+PWY0-845	superpathway of pyridoxal 5'-phosphate biosynthesis and salvage	-0.372766	0.435403	0.785681	0.88592	-1.25662	0.747511	0.260714	0.772301	0.427455	1.39535	0.284615	lower	0.6	0.925	cofactor / vitamin biosynthesis	
+PWY3O-4107	NAD salvage pathway V (PNC V cycle)	-0.130357	0.471324	0.794875	0.89471	-1.86727	0.823691	0.103388	0.913605	0.48158	1.7332	0.154545	lower	0.55	0.65	cofactor / vitamin biosynthesis	
+SO4ASSIM-PWY	assimilatory sulfate reduction I	-0.393623	0.552772	0.801115	0.899875	-1.05082	0.754358	0.360662	0.761216	0.359221	1.61307	0.34965	lower	0.65	0.775	central carbon / energy metabolism / fermentation	
+GLUCONEO-PWY	gluconeogenesis I	-0.205159	0.190007	0.801936	0.899875				0.867443	0.67009	1.12292		lower	1	1	central carbon / energy metabolism / fermentation	
+PWY-6292	superpathway of L-cysteine biosynthesis (mammalian)	-0.330178	0.311938	0.807833	0.903325	-1.43673	1.96237	0.638639	0.795439	0.520664	1.21522	0.237705	lower	0.95	1	amino acid biosynthesis	
+PWY-5384	sucrose degradation IV (sucrose phosphorylase)	-0.30714	0.255457	0.835601	0.925343				0.808242	0.571238	1.14358		lower	1	1	carbohydrate degradation	
+PWY-6607	guanosine nucleotides degradation I	-0.173677	0.392558	0.839587	0.928649	-0.664011	0.673645	0.536423	0.88658	0.520118	1.51124	0.514783	lower	0.6	0.6	nucleotide metabolism	
+PWY-6588	pyruvate fermentation to acetone	-0.156434	0.484288	0.8419	0.930099	-1.84281	0.743667	0.076152	0.89724	0.464697	1.7324	0.158371	lower	0.45	0.7	central carbon / energy metabolism / fermentation	
+PWY1ZNC-1	assimilatory sulfate reduction IV	-0.331378	0.420596	0.854217	0.939457	-1.34728	1.0458	0.395426	0.794777	0.448834	1.40736	0.259947	lower	0.8	0.75	central carbon / energy metabolism / fermentation	
+SULFATE-CYS-PWY	superpathway of sulfate assimilation and cysteine biosynthesis	-0.34227	0.493827	0.858391	0.942706	-1.05082	0.754358	0.360662	0.788799	0.403273	1.54289	0.34965	lower	0.65	0.775	amino acid biosynthesis	
+GOLPDLCAT-PWY	superpathway of glycerol degradation to 1,3-propanediol	-0.303202	0.288198	0.864785	0.947839	1.43673	1.96192	0.638639	0.810452	0.547879	1.19886	4.2069	lower	1	0.8	central carbon / energy metabolism / fermentation	
+PRPP-PWY	superpathway of histidine, purine, and pyrimidine biosynthesis	-0.423108	0.95679	0.865108	0.947839	-1.02549	1.07676	0.546386	0.745816	0.203286	2.73625	0.358621	lower	0.05	0.2	nucleotide metabolism	
+FASYN-ELONG-PWY	fatty acid elongation -- saturated	-0.198619	0.34803	0.874686	0.956662	-0.612726	1.13351	0.732416	0.871385	0.543082	1.39815	0.541872	lower	0.9	0.975	fatty acid / lipid metabolism	
+PWY-6595	superpathway of guanosine nucleotides degradation (plants)	-0.191556	0.392642	0.875222	0.956662	-0.664011	0.673645	0.536423	0.875661	0.513653	1.4928	0.514783	lower	0.6	0.6	nucleotide metabolism	
+PWY-5154	L-arginine biosynthesis III (via N-acetyl-L-citrulline)	-0.205935	0.314527	0.880009	0.959633				0.866977	0.565497	1.32918		lower	1	1	amino acid biosynthesis	
+PWY-5189	tetrapyrrole biosynthesis II (from glycine)	-0.178436	0.511467	0.883758	0.962591	-0.816761	0.649007	0.40594	0.883661	0.441073	1.77036	0.44186	lower	0.5	0.55	cofactor / vitamin biosynthesis	
+PWY-6895	superpathway of thiamine diphosphate biosynthesis II	-0.315928	0.429924	0.885375	0.963221	-2.04945	1.87897	0.483	0.803334	0.447953	1.44065	0.128806	lower	0.9	0.825	cofactor / vitamin biosynthesis	
+PWY-5971	palmitate biosynthesis (type II fatty acid synthase)	-0.207143	0.353053	0.895756	0.973345	-1.00537	0.857791	0.45033	0.866251	0.536211	1.39943	0.365909	lower	0.75	0.725	fatty acid / lipid metabolism	
+PWY-5345	superpathway of L-methionine biosynthesis (by sulfhydrylation)	-0.315282	0.475765	0.897668	0.973345	-1.05082	0.754358	0.360662	0.803694	0.421095	1.53391	0.34965	lower	0.65	0.775	amino acid biosynthesis	
+PWY-7664	oleate biosynthesis IV (anaerobic)	-0.209148	0.345504	0.897827	0.973345	-0.612726	1.13351	0.732416	0.865048	0.540986	1.38323	0.541872	lower	0.9	0.975	fatty acid / lipid metabolism	
+PWY0-862	(5Z)-dodecenoate biosynthesis I	-0.210098	0.350133	0.901353	0.97489	-2.56103e-16	1.26627	1	0.864479	0.537241	1.39104	1	lower	0.95	0.975	fatty acid / lipid metabolism	
+PWY-7117	C4 photosynthetic carbon assimilation cycle, PEPCK type	-0.198718	0.448984	0.902965	0.975496	-2.04945	1.87897	0.483	0.871325	0.473447	1.60357	0.128806	lower	0.9	0.8	central carbon / energy metabolism / fermentation	
+GLUCARDEG-PWY	D-glucarate degradation I	-0.355838	0.871504	0.907516	0.979273	-1.64866	0.742456	0.113343	0.781415	0.239154	2.5532	0.192308	lower	0.15	0.625	carbohydrate degradation	
+POLYAMINSYN3-PWY	superpathway of polyamine biosynthesis II	-0.29062	0.358876	0.918642	0.990011	-0.729034	0.709477	0.515064	0.817551	0.502078	1.33125	0.482375	lower	0.65	0.65	amino acid degradation / fermentation	
+ORNDEG-PWY	superpathway of ornithine degradation	-0.294202	0.427802	0.925031	0.992403	-0.729034	0.709477	0.515064	0.815523	0.456063	1.4583	0.482375	lower	0.65	0.65	amino acid degradation / fermentation	
+PWY-7383	anaerobic energy metabolism (invertebrates, cytosol)	-0.279973	0.307891	0.932559	0.99597	1.91837e-16	2.46877	1	0.823606	0.542073	1.25136	1	lower	1	0.85	central carbon / energy metabolism / fermentation	
+HEMESYN2-PWY	heme b biosynthesis II (oxygen-independent)	-0.211063	0.512785	0.934052	0.99597	-1.64866	0.742456	0.113343	0.8639	0.430438	1.73387	0.192308	lower	0.5	0.8	cofactor / vitamin biosynthesis	
+DAPLYSINESYN-PWY	L-lysine biosynthesis I	-0.28122	0.35558	0.938646	0.996871	-5.12639e-16	2.46877	1	0.822895	0.507628	1.33396	1	lower	1	0.875	amino acid biosynthesis	
+PWY-5837	2-carboxy-1,4-naphthoquinol biosynthesis	-0.317363	0.821226	0.938855	0.996871	-0.934829	0.702193	0.377573	0.802535	0.262982	2.44908	0.392653	lower	0.2	0.525	cofactor / vitamin biosynthesis	
+PWY0-166	superpathway of pyrimidine deoxyribonucleotides de novo biosynthesis (E. coli)	-0.155865	1.25722	0.938864	0.996871	-1.86727	0.823691	0.103388	0.897594	0.162665	4.95296	0.154545	lower	0.1	0.425	nucleotide metabolism	
+PWY-5861	superpathway of demethylmenaquinol-8 biosynthesis I	-0.301628	0.700736	0.945997	1	-0.934829	0.702193	0.377573	0.811337	0.313151	2.10208	0.392653	lower	0.2	0.525	cofactor / vitamin biosynthesis	
+PWY-6572	chondroitin sulfate degradation I (bacterial)	-0.226882	0.540485	0.960887	1	-0.729034	0.709477	0.515064	0.85448	0.41002	1.78073	0.482375	lower	0.2	0.475	central carbon / energy metabolism / fermentation	
+TCA	TCA cycle I (prokaryotic)	-0.223579	0.684991	0.965313	1	-1.25662	0.747511	0.260714	0.856438	0.337706	2.17197	0.284615	lower	0.15	0.5	central carbon / energy metabolism / fermentation	
+PWY-7356	thiamine diphosphate salvage IV (yeast)	-0.240452	0.337024	0.968797	1	-2.04945	1.87897	0.483	0.84648	0.535509	1.33803	0.128806	lower	0.9	0.925	cofactor / vitamin biosynthesis	
+RHAMCAT-PWY	L-rhamnose degradation I	-0.246924	0.202469	0.973636	1				0.842691	0.640042	1.1095		lower	1	1	carbohydrate degradation	
+PWY-6282	palmitoleate biosynthesis I (from (5Z)-dodec-5-enoate)	-0.264752	0.351622	0.975062	1	-0.612726	1.13351	0.732416	0.832342	0.516224	1.34204	0.541872	lower	0.9	0.975	fatty acid / lipid metabolism	
+GALACT-GLUCUROCAT-PWY	superpathway of hexuronide and hexuronate degradation	-0.245755	0.38177	0.983461	1	-0.861897	0.669399	0.395426	0.843374	0.502075	1.41668	0.42236	lower	0.55	0.85	carbohydrate degradation	
+PWY-6270	isoprene biosynthesis I	-0.256579	0.138173	0.984025	1				0.83707	0.693805	1.00992		lower	1	1	terpenoid / isoprenoid biosynthesis	
+PWY-5838	superpathway of menaquinol-8 biosynthesis I	-0.265869	0.655937	0.985365	1	-0.934829	0.702193	0.377573	0.831698	0.341154	2.02759	0.392653	lower	0.2	0.525	cofactor / vitamin biosynthesis	
+PWY-5505	L-glutamate and L-glutamine biosynthesis	-0.257571	0.360388	0.991501	1	-1.02549	1.07676	0.546386	0.836495	0.512658	1.3649	0.358621	lower	0.85	0.975	amino acid biosynthesis	
+DENOVOPURINE2-PWY	superpathway of purine nucleotides de novo biosynthesis II	-0.243973	0.936638	0.992033	1	-1.02549	1.07676	0.546386	0.844417	0.23655	3.01433	0.358621	lower	0.05	0.2	nucleotide metabolism	
+PWY-5899	superpathway of menaquinol-13 biosynthesis	-0.253712	0.691998	1	1	-0.934829	0.702193	0.377573	0.838735	0.327592	2.14742	0.392653	lower	0.2	0.525	cofactor / vitamin biosynthesis	
+PWY-5898	superpathway of menaquinol-12 biosynthesis	-0.253712	0.691998	1	1	-0.934829	0.702193	0.377573	0.838735	0.327592	2.14742	0.392653	lower	0.2	0.525	cofactor / vitamin biosynthesis	
+PWY-5897	superpathway of menaquinol-11 biosynthesis	-0.253712	0.691998	1	1	-0.934829	0.702193	0.377573	0.838735	0.327592	2.14742	0.392653	lower	0.2	0.525	cofactor / vitamin biosynthesis	
+PWY-5265	peptidoglycan biosynthesis II (staphylococci)					-0.197886	0.62965	0.864553				0.820463	lower	0.4	0.225	cell wall / LPS / capsule	
+PWY-561	superpathway of glyoxylate cycle and fatty acid degradation					-3.71883	1.80236	0.15066				0.0242623	lower	0	0.4	fatty acid / lipid metabolism	
+PWY-622	starch biosynthesis					0.218924	0.66259	0.864553				1.24474	lower	0.7	0.325	carbohydrate biosynthesis / storage	
+TCA-GLYOX-BYPASS	superpathway of glyoxylate bypass and TCA					-3.71883	1.80236	0.15066				0.0242623	lower	0	0.45	central carbon / energy metabolism / fermentation	

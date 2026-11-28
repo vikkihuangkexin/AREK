@@ -1,0 +1,47 @@
+unit	beta_ALD	q_ALD	beta_POP	q_POP	pattern
+Alistipes	-2.26352	0.000875713	-0.715804	0.185344	both, same direction
+Faecalibacterium	-1.85482	0.000875713	0.529289	0.263704	ALD only
+Ligilactobacillus	1.98052	0.000875713	-0.545435	0.628051	ALD only
+Veillonella	2.31018	0.000875713	-0.0217432	0.962645	ALD only
+Streptococcus	1.30365	0.0010414	-0.467808	0.628051	ALD only
+Butyricimonas	-2.34886	0.0010414	0.415854	0.623147	ALD only
+Oscillibacter	-1.7334	0.00165814	-0.279004	0.503755	ALD only
+Subdoligranulum	-2.301	0.00421236	0.134855	0.745737	ALD only
+Lacticaseibacillus	0.946509	0.00626773			ALD only
+Adlercreutzia	-1.53003	0.00751223	-0.216767	0.82227	ALD only
+Limosilactobacillus	1.47396	0.00993698	-0.7519	0.503755	ALD only
+Bacillus	0.915313	0.0108562	0.390723	0.205695	ALD only
+Fusobacterium	2.47442	0.0136373	0.250595	0.421626	ALD only
+Cupriavidus	1.2655	0.0187017			ALD only
+Herbaspirillum	1.32579	0.0224466			ALD only
+Barnesiella	-1.62091	0.0224466	-0.225896	0.681472	ALD only
+Atopobium	1.27977	0.0224466			ALD only
+Lachnospira	-1.66324	0.024313	0.798089	0.205695	ALD only
+Erysipelatoclostridium	1.58422	0.0253592	0.0350114	0.91607	ALD only
+Coprococcus	-1.67512	0.0263528	0.814259	0.185344	both, opposite
+Ralstonia	1.55831	0.0371596	0.440921	0.205695	ALD only
+Megasphaera	1.49666	0.0408521	-0.286174	0.78024	ALD only
+Monoglobus	-1.33029	0.0408521	0.206808	0.707051	ALD only
+Campylobacter	1.02369	0.0431944	0.228463	0.663932	ALD only
+Anaerostipes	-0.941584	0.0589884	-0.0990491	0.865082	ALD only
+Rhodococcus	0.674184	0.0589884	-0.192602	0.503755	ALD only
+Acinetobacter	1.18776	0.0589884	0.514897	0.132897	both, same direction
+Dorea	-1.18215	0.0589884	0.316315	0.393099	ALD only
+Phascolarctobacterium	-1.26532	0.062451	0.982757	0.503755	ALD only
+Microbacterium	1.21012	0.062451	-0.403002	0.253757	ALD only
+Leptotrichia	0.704507	0.0657375			ALD only
+Coprobacter	-0.82042	0.10199	-0.754926	0.263704	ALD only
+Romboutsia	-1.00737	0.103048	-0.0915707	0.896634	ALD only
+Odoribacter	-1.12792	0.103048	-0.844841	0.205695	ALD only
+Paraprevotella	-1.19674	0.134799	-0.433618	0.681731	ALD only
+Phocaeicola	0.315404	0.158473	-0.590268	0.503755	ALD only
+Roseburia	-1.03878	0.158773	0.333123	0.503755	ALD only
+Akkermansia	-0.787857	0.184345	-1.35065	0.205695	ALD only
+Escherichia-Shigella	0.769842	0.191202	-1.49685	0.185344	both, opposite
+Lactobacillus	0.593609	0.192717			ALD only
+Parabacteroides	-0.643947	0.192717	-0.836138	0.253757	ALD only
+Actinomyces	0.68033	0.199446	-0.628754	0.185344	both, opposite
+Abiotrophia	0.670936	0.199446			ALD only
+Lachnoclostridium	-0.910054	0.199446	-0.0998935	0.78024	ALD only
+Enterococcus	0.753717	0.199446	0.139953	0.733729	ALD only
+Chryseobacterium	0.705958	0.239374	0.389867	0.132897	POP only

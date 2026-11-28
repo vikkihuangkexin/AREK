@@ -1,0 +1,37 @@
+table	comparison	kind	q	direction	N_common	K_target_sig	n_query_sig	observed	expected	ratio	p_hypergeom
+pathway	A_all	main	0.2	up	252	24	50	3	4.762	0.63	0.8939
+pathway	A_all	main	0.2	down	252	38	53	16	7.992	2.002	0.001106
+pathway	A_all	main	0.2	both significant (any direction)	252	62	103	23	25.34	0.9076	0.8006
+pathway	A_all	main	0.05	up	252	12	23	1	1.095	0.913	0.6914
+pathway	A_all	main	0.05	down	252	22	27	6	2.357	2.545	0.01923
+pathway	A_all	main	0.05	both significant (any direction)	252	34	50	7	6.746	1.038	0.5315
+pathway	B_ALD	main	0.2	up	238	52	32	10	6.992	1.43	0.1258
+pathway	B_ALD	main	0.2	down	238	82	7	6	2.412	2.488	0.007442
+pathway	B_ALD	main	0.2	both significant (any direction)	238	134	39	17	21.96	0.7742	0.9727
+pathway	B_ALD	main	0.05	up	238	31	18	1	2.345	0.4265	0.9267
+pathway	B_ALD	main	0.05	down	238	68	3	3	0.8571	3.5	0.02259
+pathway	B_ALD	main	0.05	both significant (any direction)	238	99	21	4	8.735	0.4579	0.9944
+pathway	X1	explor	0.2	up	252	58	30	8	6.905	1.159	0.3805
+pathway	X1	explor	0.2	down	252	83	26	15	8.563	1.752	0.005455
+pathway	X1	explor	0.2	both significant (any direction)	252	141	56	26	31.33	0.8298	0.9622
+pathway	X1	explor	0.05	up	252	35	11	2	1.528	1.309	0.4676
+pathway	X1	explor	0.05	down	252	68	13	5	3.508	1.425	0.2541
+pathway	X1	explor	0.05	both significant (any direction)	252	103	24	8	9.81	0.8155	0.8433
+pathway	X2a	explor	0.2	up	252	30	71	1	8.452	0.1183	1
+pathway	X2a	explor	0.2	down	252	26	31	5	3.198	1.563	0.1995
+pathway	X2a	explor	0.2	both significant (any direction)	252	56	102	17	22.67	0.75	0.9728
+pathway	X2a	explor	0.05	up	252	11	60	0	2.619	0	1
+pathway	X2a	explor	0.05	down	252	13	8	2	0.4127	4.846	0.05778
+pathway	X2a	explor	0.05	both significant (any direction)	252	24	68	4	6.476	0.6176	0.9311
+pathway	X2b	explor	0.2	up	238	32	71	0	9.546	0	1
+pathway	X2b	explor	0.2	down	238	7	28	3	0.8235	3.643	0.03711
+pathway	X2b	explor	0.2	both significant (any direction)	238	39	99	10	16.22	0.6164	0.9927
+pathway	X2b	explor	0.05	up	238	18	60	0	4.538	0	1
+pathway	X2b	explor	0.05	down	238	3	6	1	0.07563	13.22	0.07404
+pathway	X2b	explor	0.05	both significant (any direction)	238	21	66	2	5.824	0.3434	0.9923
+pathway	X3	explor	0.2	up	252	58	70	28	16.11	1.738	0.0001121
+pathway	X3	explor	0.2	down	252	83	83	39	27.34	1.427	0.0008098
+pathway	X3	explor	0.2	both significant (any direction)	252	141	153	80	85.61	0.9345	0.944
+pathway	X3	explor	0.05	up	252	35	53	13	7.361	1.766	0.01386
+pathway	X3	explor	0.05	down	252	68	59	22	15.92	1.382	0.03267
+pathway	X3	explor	0.05	both significant (any direction)	252	103	112	38	45.78	0.8301	0.9839

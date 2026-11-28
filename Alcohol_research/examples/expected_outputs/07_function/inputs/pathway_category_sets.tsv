@@ -1,0 +1,358 @@
+pathway	category
+1CMET2-PWY	cofactor / vitamin biosynthesis
+ANAEROFRUCAT-PWY	carbohydrate degradation
+ANAGLYCOLYSIS-PWY	central carbon / energy metabolism / fermentation
+ARG+POLYAMINE-SYN	amino acid biosynthesis
+ARGININE-SYN4-PWY	amino acid biosynthesis
+ARGSYN-PWY	amino acid biosynthesis
+ARGSYNBSUB-PWY	amino acid biosynthesis
+ARO-PWY	amino acid biosynthesis
+ASPASN-PWY	amino acid biosynthesis
+BIOTIN-BIOSYNTHESIS-PWY	cofactor / vitamin biosynthesis
+BRANCHED-CHAIN-AA-SYN-PWY	amino acid biosynthesis
+CALVIN-PWY	central carbon / energy metabolism / fermentation
+CENTFERM-PWY	central carbon / energy metabolism / fermentation
+CITRULBIO-PWY	amino acid biosynthesis
+COA-PWY	cofactor / vitamin biosynthesis
+COA-PWY-1	cofactor / vitamin biosynthesis
+COBALSYN-PWY	cofactor / vitamin biosynthesis
+CODH-PWY	cofactor / vitamin biosynthesis
+COLANSYN-PWY	cell wall / LPS / capsule
+COMPLETE-ARO-PWY	amino acid biosynthesis
+DAPLYSINESYN-PWY	amino acid biosynthesis
+DARABCATK12-PWY	carbohydrate degradation
+DENOVOPURINE2-PWY	nucleotide metabolism
+DTDPRHAMSYN-PWY	cell wall / LPS / capsule
+ECASYN-PWY	cell wall / LPS / capsule
+FAO-PWY	fatty acid / lipid metabolism
+FASYN-ELONG-PWY	fatty acid / lipid metabolism
+FASYN-INITIAL-PWY	fatty acid / lipid metabolism
+FERMENTATION-PWY	central carbon / energy metabolism / fermentation
+FOLSYN-PWY	cofactor / vitamin biosynthesis
+FUC-RHAMCAT-PWY	carbohydrate degradation
+FUCCAT-PWY	carbohydrate degradation
+GALACT-GLUCUROCAT-PWY	carbohydrate degradation
+GALACTARDEG-PWY	carbohydrate degradation
+GALACTITOLCAT-PWY	carbohydrate degradation
+GALACTUROCAT-PWY	carbohydrate degradation
+GLCMANNANAUT-PWY	carbohydrate degradation
+GLUCARDEG-PWY	carbohydrate degradation
+GLUCARGALACTSUPER-PWY	carbohydrate degradation
+GLUCONEO-PWY	central carbon / energy metabolism / fermentation
+GLUCOSE1PMETAB-PWY	carbohydrate degradation
+GLUCUROCAT-PWY	tRNA / other
+GLUDEG-I-PWY	amino acid degradation / fermentation
+GLUTORN-PWY	amino acid biosynthesis
+GLYCOCAT-PWY	carbohydrate degradation
+GLYCOGENSYNTH-PWY	carbohydrate biosynthesis / storage
+GLYCOL-GLYOXDEG-PWY	tRNA / other
+GLYCOLYSIS	central carbon / energy metabolism / fermentation
+GLYCOLYSIS-E-D	central carbon / energy metabolism / fermentation
+GLYOXYLATE-BYPASS	central carbon / energy metabolism / fermentation
+GOLPDLCAT-PWY	central carbon / energy metabolism / fermentation
+HEME-BIOSYNTHESIS-II	cofactor / vitamin biosynthesis
+HEME-BIOSYNTHESIS-II-1	cofactor / vitamin biosynthesis
+HEMESYN2-PWY	cofactor / vitamin biosynthesis
+HEXITOLDEGSUPER-PWY	carbohydrate degradation
+HISDEG-PWY	amino acid degradation / fermentation
+HISTSYN-PWY	amino acid biosynthesis
+HOMOSER-METSYN-PWY	amino acid biosynthesis
+HSERMETANA-PWY	amino acid biosynthesis
+ILEUSYN-PWY	amino acid biosynthesis
+KDO-NAGLIPASYN-PWY	cell wall / LPS / capsule
+LACTOSECAT-PWY	carbohydrate degradation
+LIPASYN-PWY	tRNA / other
+MET-SAM-PWY	cofactor / vitamin biosynthesis
+METH-ACETATE-PWY	central carbon / energy metabolism / fermentation
+METHGLYUT-PWY	tRNA / other
+METSYN-PWY	amino acid biosynthesis
+NAD-BIOSYNTHESIS-II	cofactor / vitamin biosynthesis
+NAGLIPASYN-PWY	cell wall / LPS / capsule
+NONMEVIPP-PWY	terpenoid / isoprenoid biosynthesis
+NONOXIPENT-PWY	central carbon / energy metabolism / fermentation
+OANTIGEN-PWY	cell wall / LPS / capsule
+ORNDEG-PWY	amino acid degradation / fermentation
+P105-PWY	central carbon / energy metabolism / fermentation
+P108-PWY	central carbon / energy metabolism / fermentation
+P124-PWY	carbohydrate degradation
+P125-PWY	tRNA / other
+P161-PWY	tRNA / other
+P164-PWY	nucleotide metabolism
+P185-PWY	central carbon / energy metabolism / fermentation
+P221-PWY	tRNA / other
+P23-PWY	central carbon / energy metabolism / fermentation
+P4-PWY	amino acid biosynthesis
+P41-PWY	central carbon / energy metabolism / fermentation
+P42-PWY	central carbon / energy metabolism / fermentation
+P441-PWY	carbohydrate degradation
+P461-PWY	carbohydrate degradation
+P562-PWY	carbohydrate degradation
+PANTO-PWY	cofactor / vitamin biosynthesis
+PANTOSYN-PWY	cofactor / vitamin biosynthesis
+PENTOSE-P-PWY	central carbon / energy metabolism / fermentation
+PEPTIDOGLYCANSYN-PWY	cell wall / LPS / capsule
+PHOSLIPSYN-PWY	fatty acid / lipid metabolism
+POLYAMINSYN3-PWY	amino acid degradation / fermentation
+POLYAMSYN-PWY	amino acid degradation / fermentation
+POLYISOPRENSYN-PWY	terpenoid / isoprenoid biosynthesis
+PPGPPMET-PWY	nucleotide metabolism
+PRPP-PWY	nucleotide metabolism
+PWY-1042	central carbon / energy metabolism / fermentation
+PWY-1269	cell wall / LPS / capsule
+PWY-1622	tRNA / other
+PWY-181	central carbon / energy metabolism / fermentation
+PWY-1861	tRNA / other
+PWY-241	central carbon / energy metabolism / fermentation
+PWY-2941	amino acid biosynthesis
+PWY-2942	amino acid biosynthesis
+PWY-3001	amino acid biosynthesis
+PWY-3841	cofactor / vitamin biosynthesis
+PWY-4041	tRNA / other
+PWY-4984	amino acid degradation / fermentation
+PWY-5005	cofactor / vitamin biosynthesis
+PWY-5022	amino acid degradation / fermentation
+PWY-5030	amino acid degradation / fermentation
+PWY-5097	amino acid biosynthesis
+PWY-5100	central carbon / energy metabolism / fermentation
+PWY-5101	amino acid biosynthesis
+PWY-5103	amino acid biosynthesis
+PWY-5121	terpenoid / isoprenoid biosynthesis
+PWY-5130	central carbon / energy metabolism / fermentation
+PWY-5136	fatty acid / lipid metabolism
+PWY-5138	fatty acid / lipid metabolism
+PWY-5154	amino acid biosynthesis
+PWY-5180	aromatic compound / xenobiotic degradation
+PWY-5188	cofactor / vitamin biosynthesis
+PWY-5189	cofactor / vitamin biosynthesis
+PWY-5265	cell wall / LPS / capsule
+PWY-5345	amino acid biosynthesis
+PWY-5347	amino acid biosynthesis
+PWY-5367	tRNA / other
+PWY-5384	carbohydrate degradation
+PWY-5419	aromatic compound / xenobiotic degradation
+PWY-5484	central carbon / energy metabolism / fermentation
+PWY-5494	central carbon / energy metabolism / fermentation
+PWY-5497	nucleotide metabolism
+PWY-5505	amino acid biosynthesis
+PWY-561	fatty acid / lipid metabolism
+PWY-5659	cell wall / LPS / capsule
+PWY-5667	fatty acid / lipid metabolism
+PWY-5675	central carbon / energy metabolism / fermentation
+PWY-5676	central carbon / energy metabolism / fermentation
+PWY-5686	nucleotide metabolism
+PWY-5690	central carbon / energy metabolism / fermentation
+PWY-5695	nucleotide metabolism
+PWY-5705	carbohydrate degradation
+PWY-5723	tRNA / other
+PWY-5837	cofactor / vitamin biosynthesis
+PWY-5838	cofactor / vitamin biosynthesis
+PWY-5840	cofactor / vitamin biosynthesis
+PWY-5845	cofactor / vitamin biosynthesis
+PWY-5850	cofactor / vitamin biosynthesis
+PWY-5855	cofactor / vitamin biosynthesis
+PWY-5860	cofactor / vitamin biosynthesis
+PWY-5861	cofactor / vitamin biosynthesis
+PWY-5862	cofactor / vitamin biosynthesis
+PWY-5896	cofactor / vitamin biosynthesis
+PWY-5897	cofactor / vitamin biosynthesis
+PWY-5898	cofactor / vitamin biosynthesis
+PWY-5899	cofactor / vitamin biosynthesis
+PWY-5913	central carbon / energy metabolism / fermentation
+PWY-5918	cofactor / vitamin biosynthesis
+PWY-5941	carbohydrate degradation
+PWY-5971	fatty acid / lipid metabolism
+PWY-5973	fatty acid / lipid metabolism
+PWY-5981	fatty acid / lipid metabolism
+PWY-5989	fatty acid / lipid metabolism
+PWY-6121	nucleotide metabolism
+PWY-6122	nucleotide metabolism
+PWY-6123	nucleotide metabolism
+PWY-6124	nucleotide metabolism
+PWY-6125	nucleotide metabolism
+PWY-6126	nucleotide metabolism
+PWY-6147	cofactor / vitamin biosynthesis
+PWY-6151	cofactor / vitamin biosynthesis
+PWY-6163	amino acid biosynthesis
+PWY-6165	amino acid biosynthesis
+PWY-6168	cofactor / vitamin biosynthesis
+PWY-621	carbohydrate degradation
+PWY-622	carbohydrate biosynthesis / storage
+PWY-6269	cofactor / vitamin biosynthesis
+PWY-6270	terpenoid / isoprenoid biosynthesis
+PWY-6277	nucleotide metabolism
+PWY-6282	fatty acid / lipid metabolism
+PWY-6284	fatty acid / lipid metabolism
+PWY-6285	fatty acid / lipid metabolism
+PWY-6292	amino acid biosynthesis
+PWY-6305	amino acid degradation / fermentation
+PWY-6317	carbohydrate degradation
+PWY-6353	nucleotide metabolism
+PWY-6383	tRNA / other
+PWY-6385	cell wall / LPS / capsule
+PWY-6386	cell wall / LPS / capsule
+PWY-6387	cell wall / LPS / capsule
+PWY-6396	tRNA / other
+PWY-6435	aromatic compound / xenobiotic degradation
+PWY-6467	cell wall / LPS / capsule
+PWY-6470	cell wall / LPS / capsule
+PWY-6471	cell wall / LPS / capsule
+PWY-6478	cell wall / LPS / capsule
+PWY-6507	tRNA / other
+PWY-6519	tRNA / other
+PWY-6527	carbohydrate degradation
+PWY-6531	tRNA / other
+PWY-6545	nucleotide metabolism
+PWY-6549	amino acid biosynthesis
+PWY-6562	amino acid degradation / fermentation
+PWY-6572	central carbon / energy metabolism / fermentation
+PWY-6588	central carbon / energy metabolism / fermentation
+PWY-6590	central carbon / energy metabolism / fermentation
+PWY-6595	nucleotide metabolism
+PWY-6606	nucleotide metabolism
+PWY-6607	nucleotide metabolism
+PWY-6608	nucleotide metabolism
+PWY-6609	nucleotide metabolism
+PWY-6612	cofactor / vitamin biosynthesis
+PWY-6628	amino acid biosynthesis
+PWY-6629	amino acid biosynthesis
+PWY-6630	amino acid biosynthesis
+PWY-6700	cofactor / vitamin biosynthesis
+PWY-6703	tRNA / other
+PWY-6731	carbohydrate degradation
+PWY-6749	cell wall / LPS / capsule
+PWY-6803	amino acid degradation / fermentation
+PWY-6807	tRNA / other
+PWY-6823	cofactor / vitamin biosynthesis
+PWY-6859	terpenoid / isoprenoid biosynthesis
+PWY-6891	cofactor / vitamin biosynthesis
+PWY-6892	cofactor / vitamin biosynthesis
+PWY-6895	cofactor / vitamin biosynthesis
+PWY-6897	cofactor / vitamin biosynthesis
+PWY-6901	carbohydrate degradation
+PWY-6902	carbohydrate degradation
+PWY-6906	carbohydrate degradation
+PWY-6922	amino acid biosynthesis
+PWY-6936	amino acid biosynthesis
+PWY-6961	carbohydrate degradation
+PWY-6969	central carbon / energy metabolism / fermentation
+PWY-7013	carbohydrate degradation
+PWY-702	amino acid biosynthesis
+PWY-7094	fatty acid / lipid metabolism
+PWY-7111	central carbon / energy metabolism / fermentation
+PWY-7115	cofactor / vitamin biosynthesis
+PWY-7117	central carbon / energy metabolism / fermentation
+PWY-7118	tRNA / other
+PWY-7184	nucleotide metabolism
+PWY-7185	tRNA / other
+PWY-7196	nucleotide metabolism
+PWY-7197	nucleotide metabolism
+PWY-7198	nucleotide metabolism
+PWY-7199	nucleotide metabolism
+PWY-7208	nucleotide metabolism
+PWY-7209	nucleotide metabolism
+PWY-7210	nucleotide metabolism
+PWY-7211	nucleotide metabolism
+PWY-7220	nucleotide metabolism
+PWY-7221	nucleotide metabolism
+PWY-7222	nucleotide metabolism
+PWY-7228	nucleotide metabolism
+PWY-7229	nucleotide metabolism
+PWY-7234	nucleotide metabolism
+PWY-7237	carbohydrate degradation
+PWY-7238	carbohydrate biosynthesis / storage
+PWY-724	amino acid biosynthesis
+PWY-7242	tRNA / other
+PWY-7254	central carbon / energy metabolism / fermentation
+PWY-7282	nucleotide metabolism
+PWY-7312	cell wall / LPS / capsule
+PWY-7315	cell wall / LPS / capsule
+PWY-7316	cell wall / LPS / capsule
+PWY-7323	cell wall / LPS / capsule
+PWY-7328	cell wall / LPS / capsule
+PWY-7345	carbohydrate degradation
+PWY-7356	cofactor / vitamin biosynthesis
+PWY-7357	cofactor / vitamin biosynthesis
+PWY-7371	tRNA / other
+PWY-7374	tRNA / other
+PWY-7377	tRNA / other
+PWY-7383	central carbon / energy metabolism / fermentation
+PWY-7392	tRNA / other
+PWY-7399	tRNA / other
+PWY-7400	amino acid biosynthesis
+PWY-7456	carbohydrate degradation
+PWY-7560	terpenoid / isoprenoid biosynthesis
+PWY-7663	tRNA / other
+PWY-7664	fatty acid / lipid metabolism
+PWY-7688	cell wall / LPS / capsule
+PWY-7761	cofactor / vitamin biosynthesis
+PWY-7790	nucleotide metabolism
+PWY-7791	nucleotide metabolism
+PWY-7805	tRNA / other
+PWY-7807	tRNA / other
+PWY-7851	cofactor / vitamin biosynthesis
+PWY-7858	fatty acid / lipid metabolism
+PWY-7883	tRNA / other
+PWY-7953	cell wall / LPS / capsule
+PWY-7977	amino acid biosynthesis
+PWY-7992	cofactor / vitamin biosynthesis
+PWY-8004	central carbon / energy metabolism / fermentation
+PWY-801	tRNA / other
+PWY-8011	amino acid biosynthesis
+PWY-8073	cell wall / LPS / capsule
+PWY-8131	nucleotide metabolism
+PWY-8178	central carbon / energy metabolism / fermentation
+PWY-8187	amino acid degradation / fermentation
+PWY-8190	amino acid degradation / fermentation
+PWY-821	amino acid biosynthesis
+PWY-822	tRNA / other
+PWY-841	nucleotide metabolism
+PWY-I9	amino acid biosynthesis
+PWY0-1061	amino acid biosynthesis
+PWY0-1241	cell wall / LPS / capsule
+PWY0-1261	tRNA / other
+PWY0-1296	nucleotide metabolism
+PWY0-1297	nucleotide metabolism
+PWY0-1298	nucleotide metabolism
+PWY0-1319	fatty acid / lipid metabolism
+PWY0-1415	cofactor / vitamin biosynthesis
+PWY0-1477	central carbon / energy metabolism / fermentation
+PWY0-1479	tRNA / other
+PWY0-1533	tRNA / other
+PWY0-1586	cell wall / LPS / capsule
+PWY0-162	nucleotide metabolism
+PWY0-166	nucleotide metabolism
+PWY0-301	carbohydrate degradation
+PWY0-781	tRNA / other
+PWY0-845	cofactor / vitamin biosynthesis
+PWY0-862	fatty acid / lipid metabolism
+PWY1ZNC-1	central carbon / energy metabolism / fermentation
+PWY3O-4107	cofactor / vitamin biosynthesis
+PWY490-3	central carbon / energy metabolism / fermentation
+PWY4FS-7	fatty acid / lipid metabolism
+PWY4FS-8	fatty acid / lipid metabolism
+PWY4LZ-257	central carbon / energy metabolism / fermentation
+PWY66-389	tRNA / other
+PWY66-399	central carbon / energy metabolism / fermentation
+PWY66-409	nucleotide metabolism
+PWY66-429	fatty acid / lipid metabolism
+PYRIDNUCSAL-PWY	cofactor / vitamin biosynthesis
+PYRIDNUCSYN-PWY	cofactor / vitamin biosynthesis
+PYRIDOXSYN-PWY	cofactor / vitamin biosynthesis
+REDCITCYC	central carbon / energy metabolism / fermentation
+RHAMCAT-PWY	carbohydrate degradation
+RIBOSYN2-PWY	cofactor / vitamin biosynthesis
+RUMP-PWY	tRNA / other
+SALVADEHYPOX-PWY	nucleotide metabolism
+SER-GLYSYN-PWY	amino acid biosynthesis
+SO4ASSIM-PWY	central carbon / energy metabolism / fermentation
+SULFATE-CYS-PWY	amino acid biosynthesis
+TCA	central carbon / energy metabolism / fermentation
+TCA-GLYOX-BYPASS	central carbon / energy metabolism / fermentation
+THISYN-PWY	cofactor / vitamin biosynthesis
+THISYNARA-PWY	cofactor / vitamin biosynthesis
+THRESYN-PWY	amino acid biosynthesis
+TRNA-CHARGING-PWY	tRNA / other
+TRPSYN-PWY	amino acid biosynthesis
+UDPNAGSYN-PWY	cell wall / LPS / capsule
+URSIN-PWY	tRNA / other
+VALSYN-PWY	amino acid biosynthesis

@@ -1,0 +1,91 @@
+comparison	level	panel	n_group1	n_group2	n_q020	reason	double_arm
+ALD_vs_AUD	family	merged panel (main)	309	330	25		PRJNA525701
+ALD_vs_AUD	family	16S only	309	330	25		PRJNA525701
+ALD_vs_AUD	family	shotgun only	309	330		design rank deficient	
+ALD_vs_AUD	genus	merged panel (main)	309	330	44		PRJNA525701
+ALD_vs_AUD	genus	16S only	309	330	44		PRJNA525701
+ALD_vs_AUD	genus	shotgun only	309	330		design rank deficient	
+ALD_vs_HEALTH	family	merged panel (main)	309	2156	31		PRJEB6337;PRJNA525701;PRJNA690835
+ALD_vs_HEALTH	family	16S only	309	2156	32		PRJNA525701;PRJNA690835
+ALD_vs_HEALTH	family	shotgun only	309	2156	35		PRJEB6337
+ALD_vs_HEALTH	genus	merged panel (main)	309	2156	51		PRJEB6337;PRJNA525701;PRJNA690835
+ALD_vs_HEALTH	genus	16S only	309	2156	36		PRJNA525701;PRJNA690835
+ALD_vs_HEALTH	genus	shotgun only	309	2156	56		PRJEB6337
+AUD_vs_HEALTH	family	merged panel (main)	330	2156	14		PRJDB4064;PRJNA525701;PRJNA867698
+AUD_vs_HEALTH	family	16S only	330	2156	13		PRJDB4064;PRJNA525701;PRJNA867698
+AUD_vs_HEALTH	family	shotgun only	330	2156		design rank deficient	
+AUD_vs_HEALTH	genus	merged panel (main)	330	2156	6		PRJDB4064;PRJNA525701;PRJNA867698
+AUD_vs_HEALTH	genus	16S only	330	2156	4		PRJDB4064;PRJNA525701;PRJNA867698
+AUD_vs_HEALTH	genus	shotgun only	330	2156		design rank deficient	
+AUD_vs_POP	family	merged panel (main)	330	252	25		PRJNA613834
+AUD_vs_POP	family	16S only	330	252		no 16S samples of both groups	
+AUD_vs_POP	family	shotgun only	330	252	25		PRJNA613834
+AUD_vs_POP	genus	merged panel (main)	330	252	37		PRJNA613834
+AUD_vs_POP	genus	16S only	330	252		no 16S samples of both groups	
+AUD_vs_POP	genus	shotgun only	330	252	37		PRJNA613834
+POP_vs_HEALTH	family	merged panel (main)	252	2156	22		PRJEB36820;PRJEB9576;PRJNA531203
+POP_vs_HEALTH	family	16S only	252	2156		no 16S samples of both groups	
+POP_vs_HEALTH	family	shotgun only	252	2156	22		PRJEB36820;PRJEB9576;PRJNA531203
+POP_vs_HEALTH	genus	merged panel (main)	252	2156	28		PRJEB36820;PRJEB9576;PRJNA531203
+POP_vs_HEALTH	genus	16S only	252	2156		no 16S samples of both groups	
+POP_vs_HEALTH	genus	shotgun only	252	2156	28		PRJEB36820;PRJEB9576;PRJNA531203
+oral_POP_vs_HEALTH	family	oral 16S	438	161	0		PRJNA434300;PRJNA434312
+oral_POP_vs_HEALTH	genus	oral 16S	438	161	0		PRJNA434300;PRJNA434312
+AUD_vs_HEALTH	genus	batch-corrected (MMUPHin) + Study			7		
+ALD_vs_HEALTH	genus	batch-corrected (MMUPHin) + Study			53		
+POP_vs_HEALTH	genus	batch-corrected (MMUPHin) + Study			24		
+ALD_vs_AUD	genus	batch-corrected (MMUPHin) + Study			46		
+AUD_vs_POP	genus	batch-corrected (MMUPHin) + Study			37		
+oral_POP_vs_HEALTH	genus	batch-corrected (MMUPHin) + Study			0		
+AUD_vs_HEALTH	family	batch-corrected (MMUPHin) + Study			7		
+ALD_vs_HEALTH	family	batch-corrected (MMUPHin) + Study			34		
+POP_vs_HEALTH	family	batch-corrected (MMUPHin) + Study			22		
+ALD_vs_AUD	family	batch-corrected (MMUPHin) + Study			25		
+AUD_vs_POP	family	batch-corrected (MMUPHin) + Study			26		
+oral_POP_vs_HEALTH	family	batch-corrected (MMUPHin) + Study			0		
+AUD_vs_POP	genus	indirect via HEALTH (main)			9		
+AUD_vs_POP	genus	indirect, batch-corrected			7		
+AUD_vs_POP	genus	direct ~ Group + technology (exploratory)			69		
+AUD_vs_POP	genus	within-study			37		
+ALD_vs_POP	genus	indirect via HEALTH (main)			50		
+ALD_vs_POP	genus	indirect, batch-corrected			52		
+ALD_vs_POP	genus	direct ~ Group + technology (exploratory)			62		
+ALD_vs_AUD	genus	indirect via HEALTH (main)			6		
+ALD_vs_AUD	genus	indirect, batch-corrected			11		
+ALD_vs_AUD	genus	within-study			44		
+AUD_vs_POP	family	indirect via HEALTH (main)			10		
+AUD_vs_POP	family	indirect, batch-corrected			7		
+AUD_vs_POP	family	direct ~ Group + technology (exploratory)			42		
+AUD_vs_POP	family	within-study			25		
+ALD_vs_POP	family	indirect via HEALTH (main)			29		
+ALD_vs_POP	family	indirect, batch-corrected			34		
+ALD_vs_POP	family	direct ~ Group + technology (exploratory)			42		
+ALD_vs_AUD	family	indirect via HEALTH (main)			6		
+ALD_vs_AUD	family	indirect, batch-corrected			6		
+ALD_vs_AUD	family	within-study			25		
+ALD_vs_HEALTH	PICRUSt2 pathway	~ Group + Study (main)	68	77	47	up 37 / down 10; prevalence 0	
+AUD_vs_POP	HUMAnN pathway	~ Group (direct, exploratory)	67	252	166	up 87 / down 79; prevalence 50	
+AUD_vs_POP	HUMAnN pathway	~ Group + Study (main)	67	252	90	up 39 / down 51; prevalence 12	
+ALD_vs_AUD	PICRUSt2 pathway	~ Group + Study (main)	68	263	185	up 84 / down 101; prevalence 8	
+AUD_vs_HEALTH	PICRUSt2 pathway	~ Group + Study (main)	263	77	63	up 32 / down 31; prevalence 0	
+ALD_vs_HEALTH	PICRUSt2 pathway	~ Group + (1|Study)	68	77	119	up 71 / down 48; prevalence 0	
+ALD_vs_POP	HUMAnN pathway	~ Group (direct, exploratory)	239	252	179	up 93 / down 86; prevalence 88	
+ALD_vs_HEALTH	PICRUSt2 KO	~ Group + Study (main)	68	77	430	up 158 / down 272; prevalence 0	
+ALD_vs_AUD	PICRUSt2 pathway	~ Group + (1|Study)	68	263	203	up 99 / down 104; prevalence 11	
+AUD_vs_HEALTH	PICRUSt2 pathway	~ Group + (1|Study)	263	77	52	up 19 / down 33; prevalence 3	
+AUD_vs_POP	HUMAnN KO	~ Group + Study (main)	67	252	320	up 193 / down 127; prevalence 7	
+AUD_vs_POP	HUMAnN KO	~ Group (direct, exploratory)	67	252	884	up 457 / down 427; prevalence 111	
+ALD_vs_AUD	PICRUSt2 KO	~ Group + Study (main)	68	263	1545	up 475 / down 1070; prevalence 0	
+AUD_vs_HEALTH	PICRUSt2 KO	~ Group + Study (main)	263	77	844	up 252 / down 592; prevalence 0	
+ALD_vs_HEALTH	PICRUSt2 KO	~ Group + (1|Study)	68	77	784	up 261 / down 523; prevalence 0	
+ALD_vs_HEALTH	HUMAnN pathway	~ Group + Study (main)	239	2079	164	up 69 / down 95; prevalence 64	
+POP_vs_HEALTH	HUMAnN pathway	~ Group + Study (main)	252	2079	112	up 77 / down 35; prevalence 24	
+ALD_vs_POP	HUMAnN KO	~ Group (direct, exploratory)	239	252	827	up 378 / down 449; prevalence 432	
+ALD_vs_AUD	PICRUSt2 KO	~ Group + (1|Study)	68	263	1662	up 557 / down 1105; prevalence 0	
+AUD_vs_HEALTH	PICRUSt2 KO	~ Group + (1|Study)	263	77	1001	up 287 / down 714; prevalence 0	
+ALD_vs_HEALTH	HUMAnN pathway	~ Group + (1|Study)	239	2079	187	up 86 / down 101; prevalence 90	
+POP_vs_HEALTH	HUMAnN pathway	~ Group + (1|Study)	252	2079	72	up 63 / down 9; prevalence 1	
+ALD_vs_HEALTH	HUMAnN KO	~ Group + Study (main)	239	2079	616	up 328 / down 288; prevalence 201	
+POP_vs_HEALTH	HUMAnN KO	~ Group + Study (main)	252	2079	474	up 212 / down 262; prevalence 173	
+ALD_vs_HEALTH	HUMAnN KO	~ Group + (1|Study)	239	2079	527	up 283 / down 244; prevalence 179	
+POP_vs_HEALTH	HUMAnN KO	~ Group + (1|Study)	252	2079	248	up 65 / down 183; prevalence 25	

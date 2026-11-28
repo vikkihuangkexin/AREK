@@ -1,0 +1,98 @@
+{
+  "family:ALD_vs_HEALTH": {
+    "double_arm": [
+      "PRJEB6337",
+      "PRJNA690835"
+    ],
+    "double_arm_studies": "PRJEB6337;PRJNA690835",
+    "k": 4,
+    "n": 125,
+    "n_case": 58,
+    "n_clusters": 125,
+    "n_double_arm": 2,
+    "n_ref": 67,
+    "n_studies": 3,
+    "n_testable": 51,
+    "n_units": 125,
+    "reason": "",
+    "resid_df": 121,
+    "se_rule": "auto",
+    "units_case": 58,
+    "units_ref": 67
+  },
+  "family:ALD_vs_POP": {
+    "n": 78,
+    "reason": "no study contains both groups (direct comparison not estimable)"
+  },
+  "family:AUD_vs_HEALTH": {
+    "reason": "group AUD absent from the example data"
+  },
+  "family:POP_vs_HEALTH": {
+    "double_arm": [
+      "PRJEB36820"
+    ],
+    "double_arm_studies": "PRJEB36820",
+    "k": 4,
+    "n": 87,
+    "n_case": 20,
+    "n_clusters": 87,
+    "n_double_arm": 1,
+    "n_ref": 67,
+    "n_studies": 3,
+    "n_testable": 53,
+    "n_units": 87,
+    "reason": "",
+    "resid_df": 83,
+    "se_rule": "auto",
+    "units_case": 20,
+    "units_ref": 67
+  },
+  "genus:ALD_vs_HEALTH": {
+    "double_arm": [
+      "PRJEB6337",
+      "PRJNA690835"
+    ],
+    "double_arm_studies": "PRJEB6337;PRJNA690835",
+    "k": 4,
+    "n": 125,
+    "n_case": 58,
+    "n_clusters": 125,
+    "n_double_arm": 2,
+    "n_ref": 67,
+    "n_studies": 3,
+    "n_testable": 84,
+    "n_units": 125,
+    "reason": "",
+    "resid_df": 121,
+    "se_rule": "auto",
+    "units_case": 58,
+    "units_ref": 67
+  },
+  "genus:ALD_vs_POP": {
+    "n": 78,
+    "reason": "no study contains both groups (direct comparison not estimable)"
+  },
+  "genus:AUD_vs_HEALTH": {
+    "reason": "group AUD absent from the example data"
+  },
+  "genus:POP_vs_HEALTH": {
+    "double_arm": [
+      "PRJEB36820"
+    ],
+    "double_arm_studies": "PRJEB36820",
+    "k": 4,
+    "n": 87,
+    "n_case": 20,
+    "n_clusters": 87,
+    "n_double_arm": 1,
+    "n_ref": 67,
+    "n_studies": 3,
+    "n_testable": 73,
+    "n_units": 87,
+    "reason": "",
+    "resid_df": 83,
+    "se_rule": "auto",
+    "units_case": 20,
+    "units_ref": 67
+  }
+}

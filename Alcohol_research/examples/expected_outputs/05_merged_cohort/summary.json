@@ -1,0 +1,56 @@
+{
+  "concordance": {
+    "families_q020": 19,
+    "families_q020_with_same_direction_member": 17
+  },
+  "family": {
+    "M0_q020": 19,
+    "M1_q020": 22,
+    "M1b_note": "no within-study technical variation in the example studies: M1b = M1",
+    "M1b_q020": 22,
+    "MMUPHin_q020": 23,
+    "design": {
+      "double_arm_studies": "PRJEB36820;PRJEB6337;PRJNA690835",
+      "k": 4,
+      "n": 145,
+      "n_case": 78,
+      "n_clusters": 145,
+      "n_double_arm": 3,
+      "n_ref": 67,
+      "n_studies": 3,
+      "n_units": 145,
+      "reason": "",
+      "resid_df": 141,
+      "units_case": 78,
+      "units_ref": 67
+    },
+    "tech_dropped": [],
+    "tech_indicators": [],
+    "units_tested": 51
+  },
+  "genus": {
+    "M0_q020": 31,
+    "M1_q020": 42,
+    "M1b_note": "no within-study technical variation in the example studies: M1b = M1",
+    "M1b_q020": 42,
+    "MMUPHin_q020": 36,
+    "design": {
+      "double_arm_studies": "PRJEB36820;PRJEB6337;PRJNA690835",
+      "k": 4,
+      "n": 145,
+      "n_case": 78,
+      "n_clusters": 145,
+      "n_double_arm": 3,
+      "n_ref": 67,
+      "n_studies": 3,
+      "n_units": 145,
+      "reason": "",
+      "resid_df": 141,
+      "units_case": 78,
+      "units_ref": 67
+    },
+    "tech_dropped": [],
+    "tech_indicators": [],
+    "units_tested": 84
+  }
+}

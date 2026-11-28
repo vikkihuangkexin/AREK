@@ -1,0 +1,7 @@
+comparison	kind	label	query	target	threshold	tested_query	tested_target	common	features_only_query	features_only_target	both_up	both_down	both_opposite	only_query	only_target	neither
+A_all	main	all alcohol-related vs HEALTH	PICRUSt2_ALL	HUMAnN_ALL	q020	296	303	250	46	53	1	5	6	148	10	80
+A_all	main	all alcohol-related vs HEALTH	PICRUSt2_ALL	HUMAnN_ALL	q005	296	303	250	46	53	0	2	0	120	3	125
+B_ALD	main	ALD vs HEALTH	PICRUSt2_ALD_vs_HEALTH	HUMAnN_ALD_vs_HEALTH	q020	296	304	250	46	54	1	43	0	116	11	79
+B_ALD	main	ALD vs HEALTH	PICRUSt2_ALD_vs_HEALTH	HUMAnN_ALD_vs_HEALTH	q005	296	304	250	46	54	0	30	0	92	5	123
+X2b	exploratory	shotgun POP vs HEALTH -> 16S ALD vs HEALTH	HUMAnN_POP_vs_HEALTH	PICRUSt2_ALD_vs_HEALTH	q020	296	296	245	51	51	0	4	65	19	86	71
+X2b	exploratory	shotgun POP vs HEALTH -> 16S ALD vs HEALTH	HUMAnN_POP_vs_HEALTH	PICRUSt2_ALD_vs_HEALTH	q005	296	296	245	51	51	0	0	47	13	72	113

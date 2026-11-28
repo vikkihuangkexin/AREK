@@ -1,0 +1,4 @@
+metric	beta	se	t	df	p	ci_low	ci_high	method	reason	q	stratum	rarefaction_depth
+Shannon	-0.179658	0.0804634	-2.23279	71	0.0287168	-0.340098	-0.0192187	OLS_CR1_unit		0.0861505	gut_shotgun	3386164
+GiniSimpson	-0.0339212	0.0182279	-1.86094	71	0.0668925	-0.0702667	0.00242429	OLS_CR1_unit		0.100339	gut_shotgun	3386164
+Observed	-42.9167	37.8408	-1.13414	71	0.260552	-118.369	32.5358	OLS_CR1_unit		0.260552	gut_shotgun	3386164

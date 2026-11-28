@@ -1,0 +1,145 @@
+	silva_families	crosswalk_status	contaminant_flag
+Acetobacteraceae	Acetobacteraceae	exact	
+Acholeplasmataceae	Acholeplasmataceae	exact	
+Acidaminococcaceae	Acidaminococcaceae	exact	
+Acidobacteriaceae	Acidobacteriaceae_(Subgroup_1)	renamed_one_to_one	
+Acidothermaceae	Acidothermaceae	exact	
+Actinomycetaceae	Actinomycetaceae	exact	
+Aerococcaceae	Aerococcaceae	exact	
+Aeromonadaceae	Aeromonadaceae	exact	
+Akkermansiaceae	Akkermansiaceae	exact	
+Alcaligenaceae	Alcaligenaceae	exact	
+Alicyclobacillaceae	Alicyclobacillaceae	exact	
+Alteromonadaceae	Alteromonadaceae	exact	
+Anaerolineaceae	Anaerolineaceae	exact	
+Arcobacteraceae	Arcobacteraceae	exact	
+Atopobiaceae	Atopobiaceae	exact	
+Azospirillaceae	Azospirillaceae	exact	
+Bacillaceae	Bacillaceae	exact	core
+Bacteroidaceae	Bacteroidaceae;Bacteroidales_Incertae_Sedis	many_to_one_summed	
+Barnesiellaceae	Barnesiellaceae	exact	
+Bdellovibrionaceae	Bdellovibrionaceae	exact	
+Bifidobacteriaceae	Bifidobacteriaceae	exact	
+Brachyspiraceae	Brachyspiraceae	exact	
+Bryobacteraceae	Bryobacteraceae	exact	
+Budviciaceae	Budviciaceae	exact	
+Burkholderiaceae	Burkholderiaceae	exact	core
+Caldilineaceae	Caldilineaceae	exact	
+Campylobacteraceae	Campylobacteraceae	exact	
+Cardiobacteriaceae	Cardiobacteriaceae	exact	
+Carnobacteriaceae	Carnobacteriaceae	exact	
+Caulobacteraceae	Caulobacteraceae	exact	
+Cellvibrionaceae	Cellvibrionaceae	exact	
+Chitinophagaceae	Chitinophagaceae	exact	
+Christensenellaceae	Christensenellaceae	exact	
+Comamonadaceae	Comamonadaceae	exact	core
+Conexibacteraceae	Solirubrobacteraceae	renamed_one_to_one	
+Coriobacteriaceae	Coriobacteriaceae	exact	
+Coxiellaceae	Diplorickettsiaceae	renamed_one_to_one	
+Crocinitomicaceae	Crocinitomicaceae	exact	
+Cyclobacteriaceae	Cyclobacteriaceae	exact	
+Deinococcaceae	Deinococcaceae	exact	core
+Desulfovibrionaceae	Desulfovibrionaceae	exact	
+Devosiaceae	Devosiaceae	exact	core
+Dietziaceae	Dietziaceae	exact	core
+Dysgonomonadaceae	Dysgonomonadaceae	exact	
+Eggerthellaceae	Coriobacteriales_Incertae_Sedis;Eggerthellaceae	many_to_one_summed	
+Elusimicrobiaceae	Elusimicrobiaceae	exact	
+Enterobacteriaceae	Enterobacteriaceae	exact	
+Enterococcaceae	Enterococcaceae;Vagococcaceae	many_to_one_summed	
+Eubacteriaceae	Eubacteriaceae	exact	
+Flavobacteriaceae	Flavobacteriaceae	exact	
+Fulvivirgaceae	Microscillaceae	renamed_one_to_one	
+Fusobacteriaceae	Fusobacteriaceae	exact	
+Gemmataceae	Gemmataceae	exact	
+Gemmatimonadaceae	Gemmatimonadaceae	exact	
+Geodermatophilaceae	Geodermatophilaceae	exact	
+Hafniaceae	Hafniaceae	exact	
+Halobacteroidaceae	Halobacteroidaceae	exact	
+Halomonadaceae	Halomonadaceae	exact	
+Helicobacteraceae	Helicobacteraceae	exact	
+Hymenobacteraceae	Hymenobacteraceae	exact	
+Hyphomonadaceae	Hyphomonadaceae	exact	
+Iamiaceae	Iamiaceae	exact	
+Ilumatobacteraceae	Ilumatobacteraceae	exact	
+Intrasporangiaceae	Intrasporangiaceae	exact	
+Isosphaeraceae	Isosphaeraceae	exact	
+Kiloniellaceae	Kiloniellaceae	exact	
+Kofleriaceae	Haliangiaceae	renamed_one_to_one	
+Lachnospiraceae	Lachnospiraceae	exact	
+Lactobacillaceae	Lactobacillaceae	exact	
+Legionellaceae	Legionellaceae	exact	
+Leptolyngbyaceae	Leptolyngbyaceae	exact	
+Leptotrichiaceae	Leptotrichiaceae	exact	
+Limnochordaceae	Limnochordaceae	exact	
+Listeriaceae	Listeriaceae	exact	core
+Methanobacteriaceae	Methanobacteriaceae	exact	
+Methanomicrobiaceae	Methanomicrobiaceae	exact	
+Methylophilaceae	Methylophilaceae	exact	
+Microbacteriaceae	Microbacteriaceae	exact	core
+Micrococcaceae	Micrococcaceae	exact	
+Micromonosporaceae	Micromonosporaceae	exact	
+Moraxellaceae	Moraxellaceae	exact	core
+Morganellaceae	Morganellaceae	exact	
+Mucispirillaceae	Deferribacteraceae	renamed_one_to_one	
+Muribaculaceae	Muribaculaceae	exact	
+Mycobacteriaceae	Mycobacteriaceae	exact	
+Mycoplasmataceae	Mycoplasmataceae	exact	
+Myxococcaceae	Myxococcaceae	exact	
+Neisseriaceae	Neisseriaceae	exact	
+Nitrosomonadaceae	Nitrosomonadaceae	exact	
+Nitrospiraceae	Nitrospiraceae	exact	
+Nocardiaceae	Nocardiaceae	exact	core
+Oceanospirillaceae	Nitrincolaceae	renamed_one_to_one	
+Odoribacteraceae	Marinifilaceae	renamed_one_to_one	
+Orbaceae	Orbaceae	exact	
+Oxalobacteraceae	Oxalobacteraceae	exact	core
+Paenibacillaceae	Brevibacillaceae	renamed_one_to_one	core
+Paludibacteraceae	Paludibacteraceae	exact	
+Pasteurellaceae	Pasteurellaceae	exact	
+Peptococcaceae	Peptococcaceae	exact	
+Peptostreptococcaceae	Peptostreptococcaceae	exact	
+Phreatobacteraceae	Rhizobiales_Incertae_Sedis	renamed_one_to_one	
+Phycisphaeraceae	Phycisphaeraceae	exact	
+Planococcaceae	Planococcaceae	exact	
+Pleomorphomonadaceae	Pleomorphomonadaceae	exact	
+Polyangiaceae	Polyangiaceae	exact	
+Porphyromonadaceae	Porphyromonadaceae	exact	
+Prevotellaceae	Prevotellaceae	exact	
+Prolixibacteraceae	Prolixibacteraceae	exact	
+Propionibacteriaceae	Propionibacteriaceae	exact	
+Pseudomonadaceae	Pseudomonadaceae	exact	core
+Pseudonocardiaceae	Pseudonocardiaceae	exact	
+Puniceicoccaceae	Puniceicoccaceae	exact	
+Rhizobiaceae	Rhizobiaceae	exact	core
+Rhodanobacteraceae	Rhodanobacteraceae	exact	
+Rhodobacteraceae	Rhodobacteraceae	exact	
+Rhodospirillaceae	Defluviicoccaceae	renamed_one_to_one	
+Rikenellaceae	Rikenellaceae	exact	
+Roseiflexaceae	Roseiflexaceae	exact	
+Rubrobacteraceae	Rubrobacteriaceae	renamed_one_to_one	
+Sandaracinaceae	Sandaracinaceae	exact	
+Selenomonadaceae	Selenomonadaceae	exact	
+Shewanellaceae	Shewanellaceae	exact	
+Sphingobacteriaceae	Sphingobacteriaceae	exact	
+Sphingomonadaceae	Sphingomonadaceae	exact	
+Sporichthyaceae	Sporichthyaceae	exact	
+Staphylococcaceae	Staphylococcaceae	exact	
+Steroidobacteraceae	Steroidobacteraceae	exact	
+Streptococcaceae	Streptococcaceae	exact	
+Streptomycetaceae	Streptomycetaceae	exact	
+Succinivibrionaceae	Succinivibrionaceae	exact	
+Sutterellaceae	Sutterellaceae	exact	
+Synergistaceae	Synergistaceae	exact	
+Syntrophomonadaceae	Syntrophomonadaceae	exact	
+Tannerellaceae	Tannerellaceae	exact	
+Thermoactinomycetaceae	Thermoactinomycetaceae	exact	
+Thermomonosporaceae	Thermomonosporaceae	exact	
+Thiobacillaceae	Hydrogenophilaceae	renamed_one_to_one	
+Treponemataceae	Spirochaetaceae	renamed_one_to_one	
+Trueperaceae	Trueperaceae	exact	
+Veillonellaceae	Veillonellaceae	exact	
+Vibrionaceae	Vibrionaceae	exact	
+Vicinamibacteraceae	Vicinamibacteraceae	exact	
+Weeksellaceae	Weeksellaceae	exact	core
+Xanthomonadaceae	Xanthomonadaceae	exact	core
