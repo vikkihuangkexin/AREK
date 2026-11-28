@@ -1,0 +1,14 @@
+# Placeholders used in the archived production scripts (<module>/production/). Copy to paths.yaml and fill in for
+# your site, or export them as environment variables. The example pipeline (run_example.py, tests/) needs none of them.
+ALCOHOL_ROOT: /path/to/alcohol_project        # holds Results/, Scripts/, database/
+DATA_ROOT: /path/to/data_root                 # parent of ALCOHOL_ROOT (other site data)
+DATA_MOUNT: /path/to/data_mount               # file system checked for free space by the scheduler
+CONDA_ROOT: /path/to/miniconda3               # conda installation (environments listed in envs/)
+R_LIBS_ROOT: /path/to/R_libs                  # separate R library for MaAsLin 3 / ALDEx2 / LinDA / fgsea
+DB_ROOT: /path/to/kraken2_standard_8gb        # Kraken2 Standard-8 2022-12-09 (inspect.txt used for superkingdoms)
+HPC_WORK: /path/on/hpc/work                   # HPC $WORK (HUMAnN databases, environments)
+HPC_SCRATCH: /path/on/hpc/scratch             # HPC $SCRATCH (batch inputs / outputs)
+HPC_HOME: /path/on/hpc/home
+HPC_SSH_ALIAS: my-hpc                         # Host alias of an SSH ControlMaster in your ~/.ssh/config
+TMPDIR: /tmp
+# Account-specific values are written as <hpc_user>, <hpc_allocation>, <hpc_project_number>, <user>, <server_host>, <email>.

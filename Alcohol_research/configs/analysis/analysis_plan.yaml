@@ -1,0 +1,103 @@
+# Alcohol 4603 cohort analysis plan. Written 2026-11-16 after step 1 (cohort freeze) and BEFORE any outcome statistic.
+# Project-priority rules from the user (2026-11-16) override the generic prompt where they conflict.
+run_root: ${ALCOHOL_ROOT}/Results/COHORT_ANALYSIS_20261116T1708Z
+formal_input: ${ALCOHOL_ROOT}/Results/COHORT_MERGED_20261116   # MD5SUMS verified, read-only
+historical_only: [${ALCOHOL_ROOT}/AREK_VUE/AREK_data, ${ALCOHOL_ROOT}/Analysis_v3/01_results]
+seed: 20261116            # fixed from the run date; every random procedure derives from it (seed + module offset)
+resources: {max_cores: 16, memguard: respected, stop_processes: by_PID_only}
+
+strata: [gut_16S, gut_shotgun, oral_16S]   # analysed separately; no cross-platform merge (genus crosswalk dedup rule not yet set)
+
+comparisons:
+  primary: alcohol_vs_health          # in_main_comparison == yes; oral reference = Health_cohort_control (161)
+  secondary: [AUD_vs_health, ALD_vs_health]
+  supplementary: [AUD_or_ALD_vs_health, cirrhosis_vs_fatty_liver_ALD]
+  not_comparable: [ALD_vs_nonALD, cirrhosis_vs_noncirrhotic_ALD_incl_hepatitis, strict_nondrinker_or_dose_trend, AGP]
+  labels_source: cohort_metadata_final.tsv only (merged_group, alcohol_phenotype); no inference from other sources
+  ALD_phenotypes: [ALD_full_spectrum, alcoholic_cirrhosis, alcoholic_hepatitis, alcoholic_hepatitis_severe, alcoholic_fatty_liver, ALD_unspecified]
+  M2_clinical_interactions: not_estimable   # no age/sex/BMI/smoking/lab fields in cohort_metadata_final.tsv
+
+independence_unit: subject_id (fallback sample_id when missing; flagged)
+one_sample_per_unit_rule: no baseline/timepoint field exists; keep the sample with the lexicographically smallest sample_id per unit (label-free, deterministic)
+
+panels:
+  main:
+    gut_16S: {table: gut_16S/16S_v6/taxonomy/genus_counts.tsv, units: counts}
+    oral_16S: {table: oral_16S/16S_v6/taxonomy/genus_counts.tsv, units: counts}
+    gut_shotgun: {table: gut_shotgun/bracken/genus_counts.tsv, units: Bracken estimated reads}
+  sensitivity:
+    16S_v5: {gut_16S: gut_16S/16S_v5/taxonomy/genus_counts.tsv, oral_16S: oral_16S/16S_v5/taxonomy/genus_counts.tsv}
+    metaphlan4: {gut_shotgun: gut_shotgun/metaphlan4/genus_relab_percent.tsv (harmonised names; relative abundance, no counts)}
+  domain_restriction:
+    16S: keep d__Bacteria and d__Archaea; drop Unassigned, unknown domain, o__Chloroplast, f__Mitochondria (host organelles) before TSS
+    bracken: keep taxids whose superkingdom (rank D in the Kraken2 Standard-8 inspect.txt, ${DB_ROOT}/inspect.txt) is Bacteria or Archaea; drop Eukaryota (incl. host) and viruses before TSS
+    metaphlan4: keep k__Bacteria and k__Archaea
+  untested_composition_members: 16S lineages unassigned at genus (ending 'g__') stay in TSS/CLR denominator but are not tested
+  placeholder_flag: SILVA placeholder genera (uncultured, UCG-, _group, Incertae Sedis, family/order names at genus rank) and MetaPhlAn GGB/unclassified are tested but flagged
+
+preprocessing:
+  filter: {prevalence_min: 0.10, mean_TSS_min: 1.0e-4, computed_on: all samples of the comparison x stratum analysis set (label-free), denominator: measured samples}
+  clr: TSS on the domain-restricted table -> keep filtered features -> zeros replaced by 1e-6 -> reclose over kept features -> ln -> row-centre
+  no_batch_correction_for_inference: true   # Study enters the model; batch-corrected data only for diagnostics (not used)
+  structural_NA: none in the frozen per-stratum tables (one measurement schema per stratum); missing samples never zero-filled
+
+M1:
+  model: CLR_j ~ Case + C(Study)
+  se_primary: CR1 clustered by independence unit (>= 20 clusters required); HC3 only when clusters < 20, recorded as a different method
+  gates: {min_units_per_arm: 5, min_residual_df: 10, min_double_arm_studies: 1}
+  multiplicity: BH within fixed family = comparison x stratum x panel x level x feature type; NA p-values excluded from m and reported as NA with reason
+  q_levels: [0.05, 0.10, 0.20]
+  wild_bootstrap_t: {role: independent sensitivity, type: wild cluster (unit) Rademacher, null_imposed: true, B: 9999, seed: seed+1, separate p and BH q}
+  M0: {model: CLR ~ Case, role: descriptive}
+  diagnostics: [rank, residual df, Case variance after Study (identifying variation), leverage of Case]
+  random_effects_supplement:
+    LMM: CLR ~ Case + (1|Study), REML (statsmodels MixedLM); assumption study effects independent of group; borrows single-arm studies
+    MMUPHin_lm_meta: 'batch=Study, normalization=TSS, transform=AST, analysis=LM, rma_method=REML; only batches with both arms contribute'
+    reporting: supplementary results emphasised only when direction agrees with M1
+  within_study: double-arm studies with >= 3 units per arm; CLR from the pooled panel (same reference); CR1 by unit if >= 20 clusters else HC3
+  LOSO: drop each Study in turn (all studies); estimable only if M1 gates pass and >= 1 double-arm study remains; non-estimable LOSO not counted
+  source_support_priority: q < 0.20 AND >= 2 estimable double-arm studies with the pooled direction AND >= 80% of estimable LOSO keep direction
+  candidate_set_for_robustness_outputs: q < 0.20 (BH, primary CR1/HC3)
+
+sensitivity_analyses:   # all on the primary comparison per stratum unless stated; each its own family
+  health_A_only: reference restricted to health_evidence_tier == A
+  health_A_C_cohort: reference = tier A + C + Health_cohort_control (gut has no cohort-control group)
+  add_back_disease_cases: 'Alcohol_OtherDisease added to the Case arm (NonAlcohol_Disease stays out: neither case nor healthy reference)'
+  16S_v5: v5 genus table instead of v6 (16S strata)
+  exclude_low_depth: drop qc_flag low_depth_16S / low_depth_shotgun / excluded_low_depth_16S
+  exclude_V3V4_fwd: drop 16S_subregion == V3V4_fwd (11, gut_16S)
+  metaphlan4_instead_of_bracken: gut_shotgun genus panel from MetaPhlAn 4
+  one_sample_per_unit: rule above
+  exclude_short_read_flag: drop short_read_flag == 1 (taxonomy; function already excludes them)
+  double_arm_only: restrict to double-arm studies (prompt F)
+
+diversity:
+  alpha: {metrics: [Shannon, Simpson (1 - sum p^2), Observed_genera], level: genus, depth: Observed after rarefying to the 10th percentile of sample totals within the stratum analysis set (seed+2), Shannon/Simpson on TSS}
+  alpha_test: same M1 (metric ~ Case + Study, CR1)
+  beta: {BrayCurtis: TSS genus (domain-restricted, all genera), Aitchison: Euclidean on the CLR panel}
+  PERMANOVA: {fn: vegan::adonis2, formula: dist ~ Study + Case, by: terms, permutations: 9999, permutation_scheme: free within Study blocks, data: one sample per unit, Lingoes: not applied (adonis2 handles non-Euclidean; betadisper uses PCoA with negative-eigenvalue handling), sensitivity: double-arm studies only}
+  betadisper: {type: median, bias.adjust: TRUE, test: permutest 9999 within Study blocks; not adjusted for covariates}
+
+function:
+  16S: 'PICRUSt2 v6 (2.6.3) KO and MetaCyc pathway (gut_16S, oral_16S); NSTI sensitivity: drop samples with weighted NSTI > 0.15 where available'
+  shotgun: HUMAnN 3.9 KO_cpm and MetaCyc_pathway_cpm (special rows excluded)
+  filter: 'same as genera (prevalence >= 0.10, mean TSS >= 1e-4); features-detected counts not used for conclusions (A3: subsample misses < 1e-4 features)'
+  model: M1 on CLR, BH per family = comparison x stratum x method x feature type
+  cross_method: direction agreement for identical KO / MetaCyc ids (PICRUSt2 vs HUMAnN), descriptive only, not independent validation
+  contributions: PICRUSt2 contrib (per dataset, double-arm datasets) for function candidates, exploratory
+  FAPROTAX: 'not run (tool not installed); MICOM: not run (no completed model run in the frozen input; no new full run started)'
+
+prediction:
+  tasks: {primary: alcohol_vs_health per stratum, supplementary: [AUD_vs_health gut_16S, ALD_vs_health gut_16S]}
+  outer_cv: leave-one-study-out; all samples of a unit in the same fold; AUROC per test study only when it holds both classes
+  inner_cv: GroupKFold by Study (>= 3 training studies) else by unit, 5 folds
+  models: {elastic_net_logistic: {l1_ratio: [0.1, 0.5, 0.9], C: [0.01, 0.1, 1, 10]}, random_forest: {n_estimators: 500, max_features: [sqrt, 0.1], min_samples_leaf: [1, 5, 10]}}
+  panels: [full filtered CLR panel (filter recomputed in training), training-internal M1 q < 0.20 genera]
+  controls: [prior_only, technical (log10 depth), missingness_only (fraction of zero genera)]
+  metrics: [AUROC, AUPRC, F1, balanced_accuracy, sensitivity, specificity, confusion, calibration (Brier, slope/intercept)]
+  rejection: none (threshold 0.5 on probability); coverage reported
+
+PAM_partitions: not run (no validated prior partition input in the frozen data)
+reporting_rules:
+  - all non-significant results reported; NA keeps reason
+  - no change of method because of P values or prediction scores; triggers for adjustments logged in reports/adjustment_log.tsv

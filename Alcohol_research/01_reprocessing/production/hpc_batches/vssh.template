@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Serial access to the HPC login node over an existing SSH ControlMaster (one operation at a time, flock).
+# No new connection is opened when the master is down. Set HPC_SSH_ALIAS to the Host alias of your own ~/.ssh/config.
+# Usage: vssh '<remote command>'   |   vssh --rsync <rsync args...>
+: "${HPC_SSH_ALIAS:?set HPC_SSH_ALIAS}"; : "${RUN_DIR:?set RUN_DIR}"
+exec 9>"$RUN_DIR/state/hpc_ops.lock"; flock 9
+ssh -O check "$HPC_SSH_ALIAS" 2>/dev/null || { echo "HPC_MASTER_DOWN" >&2; exit 255; }
+if [[ "${1:-}" == "--rsync" ]]; then shift; exec rsync "$@"; fi
+exec ssh -o BatchMode=yes -o ControlMaster=no "$HPC_SSH_ALIAS" "$@"

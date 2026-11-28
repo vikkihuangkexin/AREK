@@ -1,0 +1,46 @@
+type	order	category	pattern_or_pathway
+rule	1	cell wall / LPS / capsule	peptidoglycan|lipid IV|Kdo|lipopolysaccharide|O-antigen|teichoic|muramoyl|ADP-L-glycero|common antigen|colanic|dTDP-|CMP-|GDP-|UDP-N-acetyl|UDP-sugar|mycolate|polymyxin|lipid A
+rule	2	nucleotide metabolism	purine|pyrimidine|nucleotide|nucleoside|inosine|adenosine(?! ?cobal)|guanosine|deoxyribonucleotid|\bUMP\b|uridine|cytidine|ppGpp|5-aminoimidazole
+rule	3	cofactor / vitamin biosynthesis	folate|tetrahydrofolate|thiamin|riboflavin|flavin|\bNAD\b|NAD\(P\)|pyridoxal|pyridoxine|cobalamin|cobyrinate|biotin|pantothenate|coenzyme A|menaquinol|ubiquinol|ubiquinone|heme|siroheme|tetrapyrrole|porphyrin|lipoate|molybd|queuosine|pterin|pteridine|phylloquinol|vitamin|cofactor|coenzyme|NADH|glutathione|S-adenosyl|mycothiol|tetrahydromethanopterin|factor 420|coenzyme M|F420
+rule	4	amino acid biosynthesis	(L-)?(lysine|arginine|ornithine|citrulline|methionine|threonine|isoleucine|valine|leucine|histidine|tryptophan|phenylalanine|tyrosine|serine|glycine|cysteine|glutamate|glutamine|aspartate|asparagine|proline|alanine|homoserine|chorismate|branched[- ]chain amino acid|aromatic amino acid|amino acid).*biosynthesis|biosynthesis.*(L-)?(lysine|arginine|ornithine|citrulline|methionine|threonine|isoleucine|valine|leucine|histidine|tryptophan|phenylalanine|tyrosine|serine|glycine|cysteine|glutamate|glutamine|aspartate|asparagine|proline|alanine|homoserine|chorismate|branched[- ]chain amino acid|aromatic amino acid|amino acid)
+rule	5	amino acid degradation / fermentation	(L-)?(lysine|arginine|ornithine|citrulline|methionine|threonine|isoleucine|valine|leucine|histidine|tryptophan|phenylalanine|tyrosine|serine|glycine|cysteine|glutamate|glutamine|aspartate|asparagine|proline|alanine|homoserine|chorismate|branched[- ]chain amino acid|aromatic amino acid|amino acid).*(degradation|fermentation|utilization)|(degradation|fermentation) .*(L-)?(lysine|arginine|ornithine|citrulline|methionine|threonine|isoleucine|valine|leucine|histidine|tryptophan|phenylalanine|tyrosine|serine|glycine|cysteine|glutamate|glutamine|aspartate|asparagine|proline|alanine|homoserine|chorismate|branched[- ]chain amino acid|aromatic amino acid|amino acid)|Stickland|4-aminobutanoate|GABA|urea cycle|creatinine|putrescine|spermidine|polyamine|taurine|choline|betaine|carnitine
+rule	6	fatty acid / lipid metabolism	fatty acid|lipid|phospholipid|phosphatidyl|CDP-diacylglycerol|palmit|oleate|stearate|vaccenate|dodec|mycolate|glycerol|sterol|cardiolipin|β-oxidation|beta-oxidation
+rule	7	carbohydrate biosynthesis / storage	(sucrose|glycogen|starch|trehalose|glucan|mannan|cellulose|galactan) .*biosynthesis|biosynthesis of .*(glycogen|sucrose)
+rule	8	terpenoid / isoprenoid biosynthesis	methylerythritol|mevalonate|isopren|farnes|geranyl|polyprenyl|terpen|carotenoid
+rule	9	carbohydrate degradation	(glucose|galactose|lactose|sucrose|starch|glycogen|fucose|rhamnose|mannan|mannose|galactitol|mannitol|sorbitol|hexitol|glucuronate|galacturonate|xylose|arabinose|ribose|fructose|maltose|trehalose|melibiose|raffinose|cellulose|chitin|sugar|glucarate|galactarate|gluconate|N-acetylglucosamine|sialate|pectin|xylan|inositol|N-acetylneuraminate|hexuronide|hexuronate|allantoin|glycerate|1,2-propanediol|polysaccharide|stachyose|inulin|levan|β-D-glucuronide|D-galacturonate).*(degradation|utilization|catabolism|fermentation)|(degradation|utilization) of .*(sugar|saccharide)|Bifidobacterium shunt|homolactic|heterolactic|Leloir
+rule	10	central carbon / energy metabolism / fermentation	energy metabolism|glycolysis|gluconeogenesis|TCA|tricarboxylic|glyoxylate|pentose phosphate|Calvin|Entner|pyruvate|fermentation|acetyl-CoA|acetate|lactate|butanoate|butyrate|propanoate|succinate|formate|hydrogen|respiration|methanogenesis|NAD/NADH|Wood-Ljungdahl|reductive|glycerol-3-phosphate|ethanol|acetone|2-oxoglutarate|photosynth|nitrate|sulfate|sulfur|ATP
+rule	11	aromatic compound / xenobiotic degradation	catechol|protocatechuate|benzoate|toluene|phenylacetate|hydroxyphenylacetate|nitrobenzene|chloro|xylene|phenol|naphthalene|aromatic compound|gallate|vanillin|cinnamate|salicylate|anthranilate|toluate|3-phenylpropanoate|dichloro
+rule	12	tRNA / other	tRNA|.
+manual_override		fatty acid / lipid metabolism	PWY-7094
+manual_override		tRNA / other	PWY0-1479
+manual_override		cofactor / vitamin biosynthesis	HEME-BIOSYNTHESIS-II
+manual_override		cofactor / vitamin biosynthesis	HEME-BIOSYNTHESIS-II-1
+manual_override		cofactor / vitamin biosynthesis	PWY-6147
+manual_override		cofactor / vitamin biosynthesis	PWY-7539
+manual_override		terpenoid / isoprenoid biosynthesis	PWY-6859
+manual_override		carbohydrate degradation	PWY0-301
+manual_override		carbohydrate degradation	GALACTITOLCAT-PWY
+manual_override		central carbon / energy metabolism / fermentation	PWY-5913
+manual_override		carbohydrate degradation	P122-PWY
+manual_override		carbohydrate degradation	ANAEROFRUCAT-PWY
+manual_override		carbohydrate degradation	P124-PWY
+manual_override		central carbon / energy metabolism / fermentation	PWY-6588
+manual_override		amino acid degradation / fermentation	PWY-5677
+manual_override		amino acid degradation / fermentation	P162-PWY
+manual_override		carbohydrate degradation	PWY-6961
+manual_override		carbohydrate degradation	PWY-7013
+manual_override		central carbon / energy metabolism / fermentation	GOLPDLCAT-PWY
+manual_override		cofactor / vitamin biosynthesis	PWY-5837
+manual_override		nucleotide metabolism	PWY-6609
+manual_override		nucleotide metabolism	PWY-6608
+manual_override		nucleotide metabolism	SALVADEHYPOX-PWY
+manual_override		cofactor / vitamin biosynthesis	PWY-5838
+manual_override		cofactor / vitamin biosynthesis	PWY-5840
+manual_override		cofactor / vitamin biosynthesis	PWY-5850
+manual_override		cofactor / vitamin biosynthesis	PWY-5860
+manual_override		cofactor / vitamin biosynthesis	PWY-5861
+manual_override		cofactor / vitamin biosynthesis	PWY-5862
+manual_override		cofactor / vitamin biosynthesis	PWY-5896
+manual_override		cofactor / vitamin biosynthesis	PWY-5897
+manual_override		cofactor / vitamin biosynthesis	PWY-5898
+manual_override		cofactor / vitamin biosynthesis	PWY-5899
