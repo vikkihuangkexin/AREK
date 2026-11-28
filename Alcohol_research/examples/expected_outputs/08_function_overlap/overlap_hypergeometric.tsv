@@ -1,0 +1,13 @@
+comparison	kind	threshold	direction	N_common	K_target_sig	n_query_sig	observed	expected	ratio	p_hypergeom
+A_all	main	q020	up	250	7	63	1	1.764	0.566893	0.872718
+A_all	main	q020	down	250	15	97	5	5.82	0.859107	0.761158
+A_all	main	q005	up	250	1	38	0	0.152	0	1
+A_all	main	q005	down	250	4	84	2	1.344	1.4881	0.412174
+B_ALD	main	q020	up	250	8	63	1	2.016	0.496032	0.905717
+B_ALD	main	q020	down	250	47	97	43	18.236	2.35797	8.13571e-17
+B_ALD	main	q005	up	250	1	38	0	0.152	0	1
+B_ALD	main	q005	down	250	34	84	30	11.424	2.62605	1.57765e-12
+X2b	exploratory	q020	up	245	62	69	0	17.4612	0	1
+X2b	exploratory	q020	down	245	93	19	4	7.21224	0.554612	0.970748
+X2b	exploratory	q005	up	245	37	58	0	8.75918	0	1
+X2b	exploratory	q005	down	245	82	2	0	0.669388	0	1

@@ -1,0 +1,8 @@
+check	scope	result
+HUMAnN 10M-read subsample vs full depth	20 specimens re-run at full depth on the HPC	pathway per-specimen Spearman median 0.9839 (min 0.9532); KO median 0.97; features >= 1e-3 relative abundance detected in the subsample 99.94% (KO)
+HUMAnN software / architecture check (pilot specimen)	server bowtie2 2.2.3 vs 2.5.4 vs HPC 2.5.4, same input	gate passed: True (per-specimen Spearman >= 0.99 and detected-feature difference < 1%; DIAMOND step 1035 s, limit 3636 s)
+Bracken read-length rule	PRJEB76661 re-estimated with the study-matched read length	155 specimens; genus Bray-Curtis old vs new median 0.00091, max 0.00597
+16S v5 vs v6 pipeline	M1 candidate genera, within-study direction	v5 and v6 directions agree for 93 of 94 estimable study x genus pairs
+Cohort merge validation	sample sets, sha256 of sources, duplicates, NaN / negative values, TSS sums, study-specific rules	287 of 287 checks passed
+PICRUSt2 contaminant-genus removal	Salter 2014 core list + Bacillus, Acinetobacter, Taonella contributions removed	significant pathways in the overall comparison (FE main model): 151 before -> 117 after removal
+Model implementation	vectorised OLS with CR1 / HC3 robust SE	identical to statsmodels cluster / HC3 estimates (self-check logged in production)

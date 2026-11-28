@@ -1,0 +1,43 @@
+family	family_M1_beta	family_M1_q	member_units_tested	member_units_q020	member_units_q020_same_direction	q020_members
+Rikenellaceae	-1.92613	0.000144843	1	1	1	Alistipes
+Odoribacteraceae	-1.70561	0.000956751	2	2	2	Butyricimonas;Odoribacter
+Desulfovibrionaceae	-1.34319	0.0013613	1	0	0	
+Barnesiellaceae	-1.61196	0.0013613	2	2	2	Barnesiella;Coprobacter
+Christensenellaceae	-1.43492	0.0126975	1	0	0	
+Eggerthellaceae	-1.02197	0.0141063	2	1	1	Adlercreutzia
+Akkermansiaceae	-1.09965	0.0141063	1	1	1	Akkermansia
+Bacillaceae	0.597404	0.0174492	1	1	1	Bacillus
+Burkholderiaceae	1.17917	0.0179466	2	2	2	Cupriavidus;Ralstonia
+Fusobacteriaceae	1.6184	0.020489	1	1	1	Fusobacterium
+Tannerellaceae	-0.861259	0.0267664	1	1	1	Parabacteroides
+Streptococcaceae	0.649919	0.0693038	2	1	1	Streptococcus
+Oxalobacteraceae	0.732773	0.0797587	1	1	1	Herbaspirillum
+Lactobacillaceae	0.889142	0.0797587	5	4	4	Ligilactobacillus;Lacticaseibacillus;Limosilactobacillus;Lactobacillus
+Moraxellaceae	0.645667	0.101755	1	1	1	Acinetobacter
+Campylobacteraceae	0.601375	0.101755	1	1	1	Campylobacter
+Atopobiaceae	0.666875	0.101755	1	1	1	Atopobium
+Veillonellaceae	0.775697	0.115344	3	2	2	Veillonella;Megasphaera
+Staphylococcaceae	0.523181	0.126685	1	1	1	Staphylococcus
+Acidaminococcaceae	-0.684453	0.221617	2	0	0	
+Weeksellaceae	0.482993	0.226864	1	1	1	Chryseobacterium
+Microbacteriaceae	0.513176	0.249208	1	1	1	Microbacterium
+Nocardiaceae	0.290913	0.277785	1	1	1	Rhodococcus
+Lachnospiraceae	-0.223793	0.283208	10	5	5	Anaerostipes;Lachnospira;Coprococcus;Dorea;Lachnoclostridium
+Bacteroidaceae	-0.310612	0.290233	2	0	0	
+Caulobacteraceae	0.467354	0.295673	1	0	0	
+Pasteurellaceae	0.588986	0.321194	2	1	1	Haemophilus
+Enterococcaceae	0.367607	0.389613	1	1	1	Enterococcus
+Coriobacteriaceae	-0.495108	0.389613	1	0	0	
+Selenomonadaceae	-0.588919	0.419527	1	0	0	
+Methanobacteriaceae	-0.250576	0.50177	1	0	0	
+Acetobacteraceae	0.170681	0.50177	1	0	0	
+Peptostreptococcaceae	-0.276381	0.52343	1	1	1	Romboutsia
+Actinomycetaceae	0.21165	0.581588	1	0	0	
+Pseudomonadaceae	0.164993	0.648031	1	0	0	
+Bifidobacteriaceae	0.263913	0.655664	1	0	0	
+Streptomycetaceae	-0.100805	0.699067	1	0	0	
+Succinivibrionaceae	0.12617	0.713474	1	0	0	
+Prevotellaceae	-0.304688	0.720813	2	1	1	Paraprevotella
+Enterobacteriaceae	-0.0285897	0.957521	2	0	0	
+Chitinophagaceae	-0.0279523	0.957521	1	0	0	
+Sutterellaceae	0.0061325	0.987543	1	0	0	

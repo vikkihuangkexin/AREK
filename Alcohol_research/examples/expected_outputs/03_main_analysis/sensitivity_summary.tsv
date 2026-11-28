@@ -1,0 +1,4 @@
+stratum	sensitivity	n	features_tested	q020_main	q020_sensitivity	q020_both_same_direction	beta_correlation
+gut_16S	prevalence_0.20	65	115	59	55	53	1
+gut_shotgun	prevalence_0.20	80	99	25	25	25	1
+gut_shotgun	drop_population_drinkers	60	96	25	47	22	0.850523

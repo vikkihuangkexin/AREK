@@ -1,0 +1,112 @@
+{
+  "gut_16S": {
+    "beta": [
+      {
+        "dispersion_F": 2.971691246180217,
+        "dispersion_mean_dist_case": 0.5094634564897891,
+        "dispersion_mean_dist_ref": 0.4700907107022601,
+        "dispersion_p": 0.129,
+        "distance": "Bray-Curtis",
+        "permanova_F": 2.9281700574310285,
+        "permanova_R2": 0.044414550788839664,
+        "permanova_df_case": 1,
+        "permanova_df_resid": 63,
+        "permanova_n": 65,
+        "permanova_p": 0.004,
+        "permanova_permutations": 999,
+        "stratum": "gut_16S"
+      },
+      {
+        "dispersion_F": 9.390711226507129,
+        "dispersion_mean_dist_case": 35.16369144807382,
+        "dispersion_mean_dist_ref": 32.344681942479916,
+        "dispersion_p": 0.005,
+        "distance": "Aitchison",
+        "permanova_F": 3.5676883306931133,
+        "permanova_R2": 0.053594895964685606,
+        "permanova_df_case": 1,
+        "permanova_df_resid": 63,
+        "permanova_n": 65,
+        "permanova_p": 0.001,
+        "permanova_permutations": 999,
+        "stratum": "gut_16S"
+      }
+    ],
+    "design": {
+      "double_arm_studies": "PRJNA690835",
+      "k": 2,
+      "n": 65,
+      "n_case": 38,
+      "n_clusters": 65,
+      "n_double_arm": 1,
+      "n_ref": 27,
+      "n_studies": 1,
+      "n_units": 65,
+      "reason": "",
+      "resid_df": 63,
+      "units_case": 38,
+      "units_ref": 27
+    },
+    "features_tested": 126,
+    "q020": 59,
+    "q020_down": 30,
+    "q020_up": 29,
+    "rarefaction_depth": 24343,
+    "source_support": 0
+  },
+  "gut_shotgun": {
+    "beta": [
+      {
+        "dispersion_F": 7.650556411249686,
+        "dispersion_mean_dist_case": 0.46241894227593433,
+        "dispersion_mean_dist_ref": 0.41232915366457085,
+        "dispersion_p": 0.009,
+        "distance": "Bray-Curtis",
+        "permanova_F": 1.5838869255595682,
+        "permanova_R2": 0.014337784429033102,
+        "permanova_df_case": 1,
+        "permanova_df_resid": 77,
+        "permanova_n": 80,
+        "permanova_p": 0.148,
+        "permanova_permutations": 999,
+        "stratum": "gut_shotgun"
+      },
+      {
+        "dispersion_F": 5.991837987787856,
+        "dispersion_mean_dist_case": 16.06847306628517,
+        "dispersion_mean_dist_ref": 14.641235582311742,
+        "dispersion_p": 0.042,
+        "distance": "Aitchison",
+        "permanova_F": 3.0710405338527322,
+        "permanova_R2": 0.028245939476175142,
+        "permanova_df_case": 1,
+        "permanova_df_resid": 77,
+        "permanova_n": 80,
+        "permanova_p": 0.001,
+        "permanova_permutations": 999,
+        "stratum": "gut_shotgun"
+      }
+    ],
+    "design": {
+      "double_arm_studies": "PRJEB36820;PRJEB6337",
+      "k": 3,
+      "n": 80,
+      "n_case": 40,
+      "n_clusters": 80,
+      "n_double_arm": 2,
+      "n_ref": 40,
+      "n_studies": 2,
+      "n_units": 80,
+      "reason": "",
+      "resid_df": 77,
+      "units_case": 40,
+      "units_ref": 40
+    },
+    "features_tested": 99,
+    "q020": 25,
+    "q020_down": 13,
+    "q020_up": 12,
+    "rarefaction_depth": 3386164,
+    "source_support": 20
+  }
+}
